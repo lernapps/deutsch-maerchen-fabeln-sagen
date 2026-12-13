@@ -74,6 +74,8 @@ export interface Texte {
   falschGattung: string;
   /** Meldung, solange eine Karte frei liegt. */
   unbeantwortet: string;
+  /** Zusatz, wenn mehr als eine Karte falsch liegt, mit {n} (Zahl aller falschen Karten, mindestens 2). */
+  weitere?: string | undefined;
 }
 
 export type Modus = "stelle-merkmal" | "merkmal-gattung";
@@ -251,6 +253,9 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   if (answer === undefined || answer === null) return undefined;
   const id = ersteFalsche(task, answer);
   if (id === undefined) return undefined;
+  const rest = task.karten.filter((k) => !(task.richtig[k] ?? []).includes(answer[k] ?? "")).length - 1;
+  const zusatz =
+    rest > 0 && props.texte.weitere !== undefined ? ` ${fuellen(props.texte.weitere, { n: rest + 1 })}` : "";
   const karte = karteVon(props, id);
   if (karte === undefined) return undefined;
   if (task.modus === "stelle-merkmal") {
@@ -258,14 +263,16 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
     const zuordnung = karte.zeigt.find((z) => z.gattung === g);
     const gattung = gattungVon(props, g ?? "");
     const merkmal = gattung?.merkmale.find((m) => m.id === zuordnung?.merkmal);
-    return fuellen(props.texte.falschMerkmal, {
-      karte: karte.text,
-      grund: zuordnung?.grund ?? "",
-      frage: merkmal?.frage ?? "",
-      gattung: gattung?.name ?? "",
-    });
+    return (
+      fuellen(props.texte.falschMerkmal, {
+        karte: karte.text,
+        grund: zuordnung?.grund ?? "",
+        frage: merkmal?.frage ?? "",
+        gattung: gattung?.name ?? "",
+      }) + zusatz
+    );
   }
-  return fuellen(props.texte.falschGattung, { karte: karte.text, unterschied: karte.unterschied ?? "" });
+  return fuellen(props.texte.falschGattung, { karte: karte.text, unterschied: karte.unterschied ?? "" }) + zusatz;
 }
 
 /** Die Blätter der Anzeige: die genannten Gattungen (durch Komma getrennt), auf Wunsch nur mit einigen Merkmalen. */

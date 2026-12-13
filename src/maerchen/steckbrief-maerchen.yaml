@@ -28,14 +28,14 @@ blocks:
         options:
           - text: "„Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“"
             correct: true
-            info: "„Vor Zeiten“ sagt nur: irgendwann. Dazu kommen drei Söhne, und die Drei ist eine Märchenzahl."
+            info: "„Vor Zeiten“ sagt nur: irgendwann. Und drei Söhne: Die Drei ist eine Märchenzahl."
           - text: "„Am Dienstag besuchte die Klasse 5b das Rathaus.“"
             correct: false
-            info: Hier stehen ein genauer Tag und ein echter Ort. So beginnt ein Bericht, der sachlich über etwas Wirkliches informiert.
+            info: Ein genauer Tag und ein echter Ort. So beginnt ein Bericht.
           - text: "„Igel fressen vor allem Käfer, Würmer und Schnecken.“"
             correct: false
-            info: Dieser Satz informiert über Tiere, wie in einem Sachbuch. Er erzählt keine Geschichte.
-        explanation: "Ein Märchen spielt irgendwann und irgendwo, und es hat seine eigenen Zahlen. Beim Toaster oben hast du es sofort gemerkt: „Es war einmal“, Zauberei und die Drei. Auf dieser Seite lernst du alle Merkmale kennen."
+            info: Dieser Satz informiert wie ein Sachbuch. Er erzählt keine Geschichte.
+        explanation: "Beim Toaster hast du es an drei Dingen gemerkt: „Es war einmal“, Zauberei und die Drei. Auf dieser Seite lernst du alle Merkmale kennen."
   - type: section
     id: steckbrief
     title: Der Steckbrief
@@ -47,10 +47,14 @@ blocks:
           Textstelle zeigen, welches Merkmal sie verrät.
 
           Der Steckbrief hat fünf Felder. Jedes Feld ist eine Frage, die du an eine Geschichte stellst. Die Antwort
-          darunter sagt, wie es im Märchen meistens ist.
+          darunter sagt, wie es im Märchen meistens ist. Das Zeichen ◆ steht für das Märchen. Später bekommen auch
+          andere Textarten einen Steckbrief, jede mit ihrem eigenen Zeichen.
+
+          Ein Wort brauchst du gleich: **wunderbar** heißt hier nicht „toll“. Wunderbar ist, was es in Wirklichkeit
+          nicht gibt, zum Beispiel ein Tier, das spricht.
       - type: definition
         term: Märchen
-        explanation: Eine alte, erfundene Geschichte, in der Zauberei möglich ist. Sie spielt irgendwann und irgendwo, und am Ende siegt meist das Gute.
+        explanation: Eine alte, erfundene Geschichte, die man sich schon vor langer Zeit erzählt hat. Die Brüder Grimm haben viele Märchen gesammelt und aufgeschrieben.
       - type: definition
         term: Merkmal
         explanation: Etwas, woran man eine Sache erkennt. Ein Merkmal des Märchens ist zum Beispiel der Anfang „Es war einmal“.
@@ -63,25 +67,25 @@ blocks:
         nojs: |
           **Märchen**
 
-          - Wie fängt es an, wie hört es auf? Oft mit festen Formeln: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss.
-          - Wann und wo spielt es? Irgendwann und irgendwo. Es gibt keinen echten Ort und keine genaue Zeit.
-          - Wer handelt? Gute und böse Figuren mit festen Rollen, oft Königskinder, arme Leute, Hexen oder Zwerge.
-          - Was ist wunderbar? Zauberei gehört dazu: Tiere und Dinge sprechen, Wünsche gehen in Erfüllung.
+          - Wie fängt es an, wie hört es auf? Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss.
+          - Wann und wo spielt es? Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit.
+          - Wer handelt? Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere.
+          - Was ist wunderbar? Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung.
           - Welche Zahlen und Wiederholungen gibt es? Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal.
       - type: note
         title: Merke
         blocks:
           - type: text
             text: |
-              Eine Textstelle verrät ihr Merkmal durch ein Wort. „Es war einmal“ zeigt den Anfang. „Hinter den sieben
-              Bergen“ zeigt zwei Felder: einen Ort, den es nicht gibt, und die Märchenzahl Sieben. Such immer das Wort,
-              das dir die Antwort gibt.
+              Eine Textstelle verrät ihr Merkmal durch ein paar Wörter. „Es war einmal“ zeigt den Anfang. Manche
+              Stellen passen zu zwei Feldern: „Hinter den sieben Bergen“ nennt einen Ort, den es nicht gibt, und die
+              Märchenzahl Sieben. Dann ist jedes der beiden Felder richtig.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: text
-        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Eine Karte, die schon liegt, kannst du antippen, dann geht sie zurück.
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Auf einem Feld dürfen mehrere Karten liegen, ein Feld darf leer bleiben. Eine Karte, die schon liegt, schickst du durch Antippen zurück.
       - type: vue-component
         id: sm-steckbrief
         component: Steckbrief
@@ -102,25 +106,26 @@ blocks:
             falschMerkmal: "Schau dir „{karte}“ noch einmal an. {grund} Frag dich: {frage}"
             falschGattung: "Schau dir „{karte}“ noch einmal an. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+            weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
           accepted:
             - seed: 1
               answer:
                 m-zwei-toechter: figuren
-                m-frosch: wunderbares
+                m-tischlein: wunderbares
                 m-dreimal-klopfen: zahlen
                 m-hinter-dem-meer: ort-zeit
-                m-als-wuenschen: wunderbares
+                m-als-wuenschen: ort-zeit
                 m-hochzeit: anfang-schluss
           rejected:
             - seed: 1
               answer:
-                m-zwei-toechter: figuren
-                m-frosch: wunderbares
+                m-zwei-toechter: wunderbares
+                m-tischlein: wunderbares
                 m-dreimal-klopfen: zahlen
-                m-hinter-dem-meer: figuren
+                m-hinter-dem-meer: ort-zeit
                 m-als-wuenschen: ort-zeit
-                m-hochzeit: wunderbares
+                m-hochzeit: anfang-schluss
       - type: matching
         id: sm-zuordnen
         text: Welche Frage des Steckbriefs beantwortet jede Textstelle am deutlichsten?
@@ -135,26 +140,26 @@ blocks:
             right: Was ist wunderbar?
           - left: "„Dreimal fragte sie, dreimal schwieg er.“"
             right: Welche Zahlen und Wiederholungen gibt es?
-        explanation: "Das verräterische Wort ist jedes Mal ein anderes: der Schluss „bis an ihr Ende“, der namenlose „finstere Tannenwald“, die „faule Schwester“ als böse Figur, der Baum, der „sprechen“ kann, und das „dreimal“."
+        explanation: "Die verräterischen Wörter: „bis an ihr Ende“, der „finstere Tannenwald“ ohne Namen, die „faule Schwester“, der Baum, der „sprechen“ kann, und „dreimal“."
       - type: single-choice
         id: sm-fehler
         text: "Tim legt „Mitten in einem großen, dunklen Wald stand ein kleines Haus“ auf das Feld „Wer handelt?“, weil ein Haus darin vorkommt. Was hat er übersehen?"
         options:
           - text: Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt.
             correct: true
-            info: "Handeln können nur Figuren. „In einem großen, dunklen Wald“ beantwortet die Frage „Wann und wo spielt es?“."
+            info: Handeln können nur Figuren. Der Wald ist ein Ort.
           - text: Ein Haus im Wald ist wunderbar, darum gehört es zu „Was ist wunderbar?“.
             correct: false
-            info: Ein Haus im Wald gibt es auch in Wirklichkeit. Ungewöhnlich ist noch nicht wunderbar. Wunderbar ist Zauberei.
+            info: Ein Haus im Wald gibt es auch in Wirklichkeit. Das ist nicht wunderbar.
           - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an?“.
             correct: false
-            info: Ein Märchenanfang hat eine feste Formel wie „Es war einmal“. Die fehlt hier.
-        explanation: Such immer das Wort, das die Frage beantwortet. Hier ist es „in einem großen, dunklen Wald“, ein Ort ohne Namen.
+            info: "Ein Märchenanfang klingt wie „Es war einmal“. Das fehlt hier."
+        explanation: Hier antworten die Wörter „in einem großen, dunklen Wald“, ein Ort ohne Namen.
       - type: true-false
         id: sm-echter-ort
         text: "Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen."
         answer: true
-        explanation: "Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Die anderen Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen, und es sind vier Tiere, die zusammenhalten. Ein einzelnes Merkmal entscheidet nicht allein."
+        explanation: "Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Andere Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen. Ein Merkmal allein entscheidet nicht."
       - type: single-choice
         id: sm-zahlen
         text: "Der älteste Sohn und der zweite Sohn sind unfreundlich zu dem grauen Männlein und kommen nicht weiter. Jetzt zieht der jüngste Sohn los. Was passiert wahrscheinlich?"
@@ -164,11 +169,11 @@ blocks:
             info: "Im Märchen geschieht vieles dreimal, und beim dritten Mal ändert sich etwas. Das Gute wird belohnt."
           - text: Er ist auch unfreundlich und kommt auch nicht weiter.
             correct: false
-            info: "Dann wäre die Geschichte hier zu Ende. Im Märchen bringt meist das dritte Mal die Wende."
+            info: Im Märchen bringt meist das dritte Mal die Wende.
           - text: Er bleibt lieber zu Hause.
             correct: false
-            info: "Dann hätte das Märchen keinen Helden. Der jüngste Sohn ist oft gerade der, der es schafft."
-        explanation: Zwei Felder helfen dir beim Vorhersagen. Bei den Zahlen geschieht vieles dreimal. Bei den Figuren wird das Gute belohnt.
+            info: Dann hätte das Märchen keinen Helden.
+        explanation: Zwei Felder helfen beim Vorhersagen. Vieles geschieht dreimal, und das Gute wird belohnt.
       - type: single-choice
         id: sm-wunderbar
         text: "Welche Textstelle gehört in das Feld „Was ist wunderbar?“?"
@@ -182,6 +187,6 @@ blocks:
           - text: "„Die Bäckerin backte einen Kuchen, so groß wie ein Wagenrad.“"
             correct: false
             info: Ein sehr großer Kuchen ist erstaunlich, aber kein Zauber. Wunderbar ist, was in Wirklichkeit gar nicht geht.
-        explanation: Wunderbar ist alles, was in Wirklichkeit nicht geht, im Märchen aber selbstverständlich ist, etwa ein Rabe, der zum Menschen wird.
+        explanation: Wunderbar ist, was in Wirklichkeit nicht geht, etwa ein Rabe, der zum Menschen wird.
       - type: text
         text: Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust du dir die Figuren genauer an. Wer ist der Held, wer der Gegenspieler, und wer hilft?

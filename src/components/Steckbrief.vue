@@ -8,7 +8,7 @@
 // Antwort mit answer, sobald jede Karte liegt; „Prüfen“, Rückmeldung und „Lösung zeigen“ zeichnet der Explainer.
 // Die Anzeige ohne Übung ist die eigene Komponente SteckbriefAnzeige.vue, weil eine Komponente, die answer meldet,
 // immer eine Übung ist.
-import { computed, ref } from "vue";
+import { computed, nextTick, ref, watch } from "vue";
 import { BEIDE, generate, gattungVon, karteVon, type Answer } from "./Steckbrief.ts";
 import { fuellen } from "./Zufall.ts";
 
@@ -58,6 +58,7 @@ const props = defineProps<{
     falschMerkmal: string;
     falschGattung: string;
     unbeantwortet: string;
+    weitere?: string;
   };
   /** Die Aufgabennummer, die der Explainer gibt. */
   seed: number;
@@ -70,6 +71,28 @@ const task = computed(() => generate(props.seed, props));
 const gelegt = ref<Record<string, string>>({});
 const gewaehlt = ref<string | undefined>(undefined);
 const meldung = ref("");
+const wurzel = ref<HTMLElement | null>(null);
+
+// nach dem Prüfen gilt die Rückmeldung des Explainers, nicht mehr die letzte Meldung des Legens
+watch(
+  () => props.checked,
+  (geprueft) => {
+    if (geprueft) meldung.value = "";
+  },
+);
+
+/** Setzt den Fokus nach dem Legen auf die nächste freie Karte, sonst auf die Karte `id`. */
+function fokus(id?: string): void {
+  void nextTick(() => {
+    const el = wurzel.value;
+    if (el === null) return;
+    const ziel =
+      (id === undefined ? null : el.querySelector<HTMLElement>(`[data-karte="${CSS.escape(id)}"]`)) ??
+      el.querySelector<HTMLElement>(".steckbrief-vorrat button") ??
+      el.querySelector<HTMLElement>(".steckbrief-gelegt");
+    ziel?.focus();
+  });
+}
 
 const text = (id: string) => karteVon(props, id)?.text ?? id;
 const frei = computed(() => task.value.karten.filter((id) => gelegt.value[id] === undefined));
@@ -125,6 +148,7 @@ function ablegen(feldId: string): void {
   gewaehlt.value = undefined;
   meldung.value = fuellen(props.texte.gelegt, { karte: text(id), ziel: zielName(feldId) });
   melden();
+  fokus();
 }
 
 function zuruecklegen(id: string): void {
@@ -133,6 +157,7 @@ function zuruecklegen(id: string): void {
   gelegt.value = rest;
   meldung.value = fuellen(props.texte.zurueck, { karte: text(id) });
   melden();
+  fokus(id);
 }
 
 function feldName(feldId: string): string {
@@ -141,13 +166,24 @@ function feldName(feldId: string): string {
 </script>
 
 <template>
-  <div class="steckbrief" :class="{ 'steckbrief-geprueft': checked }" @keydown.escape="gewaehlt = undefined">
+  <div
+    ref="wurzel"
+    class="steckbrief"
+    :class="{ 'steckbrief-geprueft': checked }"
+    @keydown.escape="gewaehlt = undefined"
+  >
     <p>{{ aufgabe }}</p>
     <div class="steckbrief-vorrat" role="group" :aria-label="texte.vorrat">
       <p class="steckbrief-label">{{ texte.vorrat }}</p>
       <ul>
         <li v-for="id in frei" :key="id">
-          <button type="button" class="steckbrief-karte" :aria-pressed="gewaehlt === id" @click="waehlen(id)">
+          <button
+            type="button"
+            class="steckbrief-karte"
+            :data-karte="id"
+            :aria-pressed="gewaehlt === id"
+            @click="waehlen(id)"
+          >
             „{{ text(id) }}“
           </button>
         </li>

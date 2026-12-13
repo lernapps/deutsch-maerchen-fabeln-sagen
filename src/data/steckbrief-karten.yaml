@@ -106,14 +106,14 @@
       merkmal: wunderbares
       grund: "„ein kleines graues Männlein“ ist oft ein Zauberwesen, das plötzlich auftaucht und hilft."
 - id: m-hexe
-  text: Die Hexe wohnte in einem Häuschen aus Brot und Zucker.
+  text: Die böse Hexe konnte Menschen in Tiere verwandeln.
   zeigt:
     - gattung: maerchen
       merkmal: figuren
-      grund: "„die Hexe“ ist die böse Gegenspielerin, eine feste Märchenfigur."
+      grund: "„die böse Hexe“ ist die Gegenspielerin, eine typische Märchenfigur."
     - gattung: maerchen
       merkmal: wunderbares
-      grund: "„die Hexe“ kann zaubern. Zauberei ist wunderbar."
+      grund: "„Menschen in Tiere verwandeln“ geht nur mit Zauberei. Das ist wunderbar."
 # Märchen: Wunderbares
 - id: m-spieglein
   text: "Spieglein, Spieglein an der Wand, wer ist die Schönste im ganzen Land?"
@@ -130,6 +130,9 @@
     - gattung: maerchen
       merkmal: wunderbares
       grund: "„ein Frosch … sprach“: Im Märchen können Tiere sprechen."
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„ein Frosch“ handelt hier. Auch Tiere sind Märchenfiguren."
 - id: m-tischlein
   text: "Sie sagte: ‚Tischlein, deck dich!‘, und schon stand das Essen da."
   zeigt:

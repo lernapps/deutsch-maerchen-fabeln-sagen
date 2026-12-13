@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-maerchen-fabeln-sagen, first version
@@ -232,8 +232,8 @@ page, which a link. -->
 - [x] Steckbrief (K-06) bauen: Steckbrief.vue/.ts/.test.ts mit stelle-merkmal, merkmal-gattung, anzeigen; Daten src/data/steckbriefe.yaml (Märchen, Sage, Fabel, Lügengeschichte); viele Seeds im Test
 - [x] Kapitel 1 anlegen mit Wiederholung handlung-erschliessen und der Musterseite steckbrief-maerchen: Einstieg, Steckbrief, Steckbrief-Übung, matching und weitere Fragen, scope
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Figurenkarte und Handlungstreppe (K-05) bauen: felder, eigenschaft, ordnen mit Fuß und Höhepunkt, Anzeige, Erweiterung lehre; Daten figuren.yaml, fabeln.yaml; Tests

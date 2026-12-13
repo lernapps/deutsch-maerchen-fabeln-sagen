@@ -6,16 +6,16 @@
   merkmale:
     - id: anfang-schluss
       frage: Wie fängt es an, wie hört es auf?
-      merksatz: "Oft mit festen Formeln: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss."
+      merksatz: "Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss."
     - id: ort-zeit
       frage: Wann und wo spielt es?
       merksatz: Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit.
     - id: figuren
       frage: Wer handelt?
-      merksatz: Gute und böse Figuren mit festen Rollen, oft Königskinder, arme Leute, Hexen oder Zwerge.
+      merksatz: Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere.
     - id: wunderbares
       frage: Was ist wunderbar?
-      merksatz: "Zauberei gehört dazu: Tiere und Dinge sprechen, Wünsche gehen in Erfüllung."
+      merksatz: "Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung."
     - id: zahlen
       frage: Welche Zahlen und Wiederholungen gibt es?
       merksatz: "Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal."
