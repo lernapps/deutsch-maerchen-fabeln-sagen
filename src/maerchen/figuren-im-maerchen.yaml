@@ -23,7 +23,7 @@ blocks:
             info: Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
           - text: Sie ist die Heldin.
             correct: false
-            info: Die Heldin ist das Mädchen. Um seine Not geht es in der Geschichte.
+            info: Die Heldin ist die Figur, die ein Problem hat. Die alte Frau hat keins, sie weiß schon Bescheid.
           - text: Sie ist die Gegenspielerin.
             correct: false
             info: Eine Gegenspielerin will der Heldin schaden. Die alte Frau tut das Gegenteil.
@@ -141,7 +141,7 @@ blocks:
             info: Wer verspottet wird, ist nicht böse. Gegenspieler wollen anderen schaden. Davon steht hier nichts.
           - text: Er ist ein Helfer der älteren Brüder.
             correct: false
-            info: Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn ist selbst eine Hauptfigur.
+            info: Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
         explanation: Der jüngste, ärmste oder kleinste ist im Märchen oft der Held. Das gehört zu den festen Rollen.
       - type: text
         text: Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der nächsten Seite liest du ein ganzes Märchen und findest darin jedes Merkmal.

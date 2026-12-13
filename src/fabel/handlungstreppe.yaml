@@ -130,7 +130,7 @@ blocks:
             info: Die Taube rettet die Ameise, und später rettet die Ameise die Taube. Daraus folgt die Lehre.
           - text: Kleine Tiere sollten nicht in die Nähe von Wasser gehen.
             correct: false
-            info: Der Bach ist nur eine Einzelheit am Anfang. Es geht darum, dass beide einander helfen.
+            info: Der Bach ist nur eine Einzelheit am Anfang. Eine Lehre folgt aus der ganzen Handlung, nicht aus einem Ort.
           - text: Jeder muss allein mit seinen Problemen fertig werden.
             correct: false
             info: "Die Ameise kommt nur mit Hilfe aus dem Wasser: „wirft ihr ein Blatt ins Wasser“. Die Handlung zeigt das Gegenteil."
@@ -144,7 +144,7 @@ blocks:
             info: Die Ameise antwortet auf das, was die Taube getan hat. Das ist die Reaktion.
           - text: Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser.
             correct: false
-            info: Hier handelt die Taube zuerst. Das ist die Aktion, auf die die Ameise antwortet.
+            info: Hier handelt die Taube zuerst. Das ist die Aktion, keine Antwort auf etwas.
           - text: Eine Ameise fällt in einen Bach und droht zu ertrinken.
             correct: false
             info: Das ist die Lage am Anfang, die Ausgangslage. Hier handelt noch niemand.

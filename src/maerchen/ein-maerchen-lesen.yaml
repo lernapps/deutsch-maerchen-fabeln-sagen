@@ -135,7 +135,7 @@ blocks:
             info: "„aber sie weiß das Wort nicht“ steht im Text. Der Zauber gehorcht nur dem richtigen Wort."
           - text: Der Topf ist kaputtgegangen.
             correct: false
-            info: Davon steht nichts im Text. Der Topf funktioniert, sobald das Mädchen das Wort sagt.
+            info: Davon steht nichts im Text. Lies noch einmal, was die Mutter weiß und was nicht.
           - text: Die alte Frau hat es verboten.
             correct: false
             info: Die alte Frau kommt nur am Anfang vor. Sie verbietet nichts.
