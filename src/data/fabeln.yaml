@@ -4,7 +4,7 @@
 # nennt die Stelle, die ihr widerspricht, oder sagt, dass sie nur zu einer Einzelheit passt.
 - id: fuchs-rabe
   titel: Der Fuchs und der Rabe
-  quelle: Nacherzählung nach Äsop, für diese App geschrieben
+  quelle: Nacherzählung nach Äsop und La Fontaine, für diese App geschrieben
   schritte:
     - id: fr-1
       text: Ein Rabe sitzt mit einem Stück Käse im Schnabel auf einem Ast. Unten steht ein hungriger Fuchs.

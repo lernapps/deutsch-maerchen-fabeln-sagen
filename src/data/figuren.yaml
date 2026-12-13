@@ -17,10 +17,10 @@
       text: arbeitet von früh bis spät und klagt nie
       feld: eigenschaften
       grund: "Aus ihrem Handeln erschließt du, wie sie ist: fleißig und geduldig. Das ist eine Eigenschaft."
-    - id: a-grab
-      text: besucht jeden Tag das Grab ihrer Mutter
+    - id: a-freundlich
+      text: bleibt freundlich, auch wenn alle sie auslachen
       feld: eigenschaften
-      grund: "Daraus erschließt du, wie sie ist: treu. Das ist eine Eigenschaft."
+      grund: "Daraus erschließt du, wie sie ist: freundlich und geduldig. Das ist eine Eigenschaft."
     - id: a-fest
       text: möchte so gern mit auf das Fest des Königs
       feld: wuensche

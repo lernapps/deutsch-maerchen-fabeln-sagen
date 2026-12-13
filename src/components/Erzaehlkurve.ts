@@ -129,7 +129,8 @@ export function generate(seed: number, props: Props): Task {
       quelle: plan?.id ?? "",
       karten: mischen(plan?.woerter ?? [], next),
       richtig: {},
-      folgen: [],
+      // die Reihenfolge der Daten: ein guter Beispielplan für die Lösung
+      folgen: [[...(plan?.woerter ?? [])]],
     };
   }
   const g = waehle(props.geschichten ?? [], props.auswahl, next);
@@ -173,7 +174,7 @@ export function check(task: Task, answer: Answer | undefined): boolean {
 export function solution(task: Task): Answer {
   if (task.modus === "planen") {
     // das erste Wort in die Einleitung, das letzte in den Schluss, das vorletzte an den Höhepunkt, der Rest dazwischen
-    const w = task.karten;
+    const w = task.folgen[0] ?? task.karten;
     const zonen: Record<string, string> = {};
     w.forEach((wort, i) => {
       zonen[wort] =

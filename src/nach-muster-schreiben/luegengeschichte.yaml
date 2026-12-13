@@ -7,7 +7,7 @@ scope: |
   ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die
   Übertreibungen steigern sich, bis etwas ganz Unmögliches passiert, das ist der Höhepunkt. Will die Geschichte wahr
   sein? Ja, der Erzähler beteuert, alles sei wahr. Berühmt sind die Lügengeschichten des Barons von Münchhausen, die
-  Gottfried August Bürger 1786 aufgeschrieben hat. Beispiel ist „Das Pferd auf dem Kirchturm“, eine für diese App
+  Gottfried August Bürger 1786 auf Deutsch veröffentlicht und erweitert hat. Beispiel ist „Das Pferd auf dem Kirchturm“, eine für diese App
   geschriebene Nacherzählung nach Bürger. Auf der Erzählkurve liegt der glaubwürdige Anfang in der Einleitung, die
   steigenden Übertreibungen im Spannungsaufbau, das ganz Unmögliche am Höhepunkt und die Auflösung mit der Beteuerung im
   Schluss.
@@ -40,8 +40,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die berühmtesten Lügengeschichten erzählt der Baron von Münchhausen. Gottfried August Bürger hat sie 1786
-          aufgeschrieben. Der Steckbrief der **Lügengeschichte** hat das Zeichen ■.
+          Die berühmtesten Lügengeschichten erzählt der Baron von Münchhausen. Den Baron gab es wirklich, die Geschichten
+          aber sind erfunden. Gottfried August Bürger hat sie 1786 auf Deutsch veröffentlicht und erweitert. Der Steckbrief der **Lügengeschichte** hat das Zeichen ■.
       - type: definition
         term: Lügengeschichte
         explanation: Eine Geschichte, in der jemand ganz unmögliche Erlebnisse so erzählt, als seien sie wahr. Die Übertreibungen werden immer größer.
@@ -117,7 +117,7 @@ blocks:
                 l-glaubt-mir: wahrheit
                 l-fruehstueck: anfang
       - type: text
-        text: Leg jeden Abschnitt auf die Erzählkurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“, von der kleinsten zur größten Übertreibung.
+        text: Leg jeden Abschnitt auf die Erzählkurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht.
       - type: vue-component
         id: lg-kurve
         component: Erzaehlkurve
@@ -138,10 +138,10 @@ blocks:
             hoch: hoch
             runter: runter
             leer: hier ablegen
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
-            zurueck: "„{karte}“ liegt wieder bei den Abschnitten"
-            falschZone: "Schau dir „{abschnitt}“ noch einmal an. {grund}"
-            falschFolge: "Die Reihenfolge stimmt noch nicht. „{abschnitt}“: {grund}"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Abschnitten: {karte}"
+            falschZone: "Schau dir diesen Abschnitt noch einmal an: {abschnitt} {grund}"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
             unbeantwortet: Leg jeden Abschnitt in eine Zone. Dann kannst du prüfen.
@@ -173,11 +173,11 @@ blocks:
         id: lg-steigern
         text: Ordne die Übertreibungen von der kleinsten zur größten, so wie sie in einer Lügengeschichte aufeinander folgen.
         items:
-          - Mein Hund kann bis drei zählen.
-          - Mein Hund kann rechnen wie ein Lehrer.
-          - Mein Hund schreibt meine Hausaufgaben.
-          - Mein Hund hat ein Buch geschrieben, das auf der ganzen Welt gelesen wird.
-        explanation: Zählen ist erstaunlich, Rechnen noch mehr, Hausaufgaben schreiben unglaublich, ein Weltbestseller ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
+          - Mein Hund bellt im Takt der Musik.
+          - Mein Hund spricht ein paar Wörter.
+          - Mein Hund hält in der Schule einen Vortrag.
+          - Mein Hund fliegt als Astronaut zum Mond.
+        explanation: Im Takt bellen ist erstaunlich, sprechen noch mehr, ein Vortrag unglaublich, ein Flug zum Mond ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
       - type: true-false
         id: lg-anfang
         text: Eine gute Lügengeschichte beginnt gleich mit der größten Übertreibung.

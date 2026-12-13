@@ -81,17 +81,17 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                lg-k8: 4
+                lg-k6: 4
                 lg-k3: 2
-                lg-k2: 2
+                lg-k8: 3
                 lg-k1: 1
                 lg-k4: 3
           rejected:
             - seed: 1
               answer:
-                lg-k8: 1
+                lg-k6: 1
                 lg-k3: 2
-                lg-k2: 2
+                lg-k8: 3
                 lg-k1: 1
                 lg-k4: 3
   - type: section
@@ -164,10 +164,19 @@ blocks:
             correct: false
             info: Spannend ja, aber danach kann es nicht mehr steigen. Die größte Übertreibung gehört an den Höhepunkt.
         explanation: Mit der Checkliste prüfst du Feld für Feld. Hier fehlt der glaubwürdige Anfang aus dem Steckbrief.
-      - type: true-false
+      - type: single-choice
         id: eg-ueberarbeiten
-        text: Überarbeiten heißt, den Text noch einmal mit der Checkliste zu prüfen und zu verbessern.
-        answer: true
-        explanation: An Station 4 prüfst du jede Frage der Checkliste und änderst, was noch nicht passt.
+        text: "Tom schreibt: „Eine Maus teilt ihr Korn mit einem hungrigen Spatz. Im Winter bringt der Spatz ihr Beeren. Lehre: Wer schnell ist, gewinnt.“ Bei welcher Frage der Checkliste fällt seine Fabel durch?"
+        options:
+          - text: Folgt die Lehre aus der Handlung?
+            correct: true
+            info: In der Handlung helfen sich die Tiere gegenseitig. Um Schnelligkeit geht es nirgends. Die Lehre passt nicht.
+          - text: Hat die Geschichte einen Höhepunkt?
+            correct: false
+            info: Der Höhepunkt ist da, als der Spatz im Winter mit den Beeren kommt.
+          - text: Handeln Tiere wie Menschen?
+            correct: false
+            info: Maus und Spatz teilen und schenken wie Menschen. Dieses Feld passt.
+        explanation: "Eine passende Lehre wäre: „Wer anderen hilft, dem wird auch geholfen.“ An Station 4 prüfst du jede Frage der Checkliste."
       - type: text
         text: Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und selbst nach einem Muster schreiben. Die vier Steckbriefe bleiben dein Werkzeug, auch für spätere Geschichten.

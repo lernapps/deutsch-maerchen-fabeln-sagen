@@ -28,6 +28,9 @@ blocks:
           - text: Zwei fleißige Bienen, die zusammen Honig sammeln.
             correct: false
             info: Hier legt niemand jemanden herein. Mit zwei fleißigen Tieren passt die Lehre nicht.
+          - text: Ein eitler Pfau, der eine schlaue Katze lobt, damit sie ihm etwas gibt.
+            correct: false
+            info: Hier sind die Rollen vertauscht. Der Pfau ist eitel, er schmeichelt nicht. Wer lobt, muss das listige Tier sein.
           - text: Ein Löwe, der eine Maus freilässt.
             correct: false
             info: Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
@@ -64,10 +67,10 @@ blocks:
             hoch: hoch
             runter: runter
             leer: hier ablegen
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
-            zurueck: "„{karte}“ liegt wieder bei den Abschnitten"
-            falschZone: "Schau dir „{abschnitt}“ noch einmal an. {grund}"
-            falschFolge: "Die Reihenfolge stimmt noch nicht. „{abschnitt}“: {grund}"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Abschnitten: {karte}"
+            falschZone: "Schau dir diesen Abschnitt noch einmal an: {abschnitt} {grund}"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
             unbeantwortet: Leg jeden Abschnitt in eine Zone. Dann kannst du prüfen.
@@ -117,8 +120,8 @@ blocks:
             hoch: hoch
             runter: runter
             leer: hier ablegen
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
-            zurueck: "„{karte}“ liegt wieder bei den Stichworten"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Stichworten: {karte}"
             falschZone: "„{abschnitt}“: {grund}"
             falschFolge: "„{abschnitt}“: {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
@@ -129,14 +132,14 @@ blocks:
             - seed: 1
               answer:
                 zonen:
-                  alles wahr: einleitung
+                  ein windiger Schulweg: einleitung
                   der Schirm hebt mich hoch: spannungsaufbau
-                  ich lande auf einer Wolke: spannungsaufbau
-                  ich fliege über die Stadt: hoehepunkt
-                  ein windiger Schulweg: schluss
+                  ich fliege über die Stadt: spannungsaufbau
+                  ich lande auf einer Wolke: hoehepunkt
+                  alles wahr: schluss
                 folge:
                   - der Schirm hebt mich hoch
-                  - ich lande auf einer Wolke
+                  - ich fliege über die Stadt
           rejected:
             - seed: 1
               answer:

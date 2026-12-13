@@ -151,7 +151,7 @@ blocks:
           - text: Ein Haus im Wald ist wunderbar, darum gehört es zu „Was ist wunderbar?“.
             correct: false
             info: Ein Haus im Wald gibt es auch in Wirklichkeit. Das ist nicht wunderbar.
-          - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an?“.
+          - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an, wie hört es auf?“.
             correct: false
             info: "Ein Märchenanfang klingt wie „Es war einmal“. Das fehlt hier."
         explanation: Hier antworten die Wörter „in einem großen, dunklen Wald“, ein Ort ohne Namen.

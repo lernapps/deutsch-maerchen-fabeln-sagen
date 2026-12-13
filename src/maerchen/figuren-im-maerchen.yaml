@@ -114,11 +114,20 @@ blocks:
                 a-arbeit: eigenschaften
                 a-tauben: beziehungen
                 a-fest: wuensche
-      - type: true-false
-        id: fm-gut-boese
-        text: Im Märchen ist eine Figur meistens entweder ganz gut oder ganz böse.
-        answer: true
-        explanation: Märchenfiguren haben selten zwei Seiten. Die Stiefmutter ist böse, Aschenputtel ist gut. So weißt du schnell, zu wem du halten sollst.
+      - type: single-choice
+        id: fm-woran
+        text: In einem Märchen trifft der Held im Wald eine alte Frau. Woran erkennst du, ob sie Helferin oder Gegenspielerin ist?
+        options:
+          - text: An dem, was sie mit dem Helden tut.
+            correct: true
+            info: Hilft sie ihm, ist sie Helferin. Will sie ihm schaden, ist sie Gegenspielerin. Die alte Frau im „süßen Brei“ hilft, die Hexe bei Hänsel und Gretel schadet.
+          - text: Daran, wie alt sie ist.
+            correct: false
+            info: Alte Frauen gibt es in beiden Rollen. Das Alter sagt nichts über die Rolle.
+          - text: Daran, wie sie aussieht.
+            correct: false
+            info: Das Aussehen kann täuschen. Auch die Hexe bei Hänsel und Gretel wirkt zuerst freundlich.
+        explanation: Die Rolle einer Figur zeigt sich an ihrem Handeln. Das gilt auch für die Eigenschaften auf der Figurenkarte.
       - type: single-choice
         id: fm-juengster
         text: "In einem Märchen lachen alle über den jüngsten Sohn, weil er so gutmütig ist. Welche Rolle hat er wahrscheinlich?"

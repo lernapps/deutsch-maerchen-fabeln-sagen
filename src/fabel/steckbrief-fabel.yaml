@@ -41,7 +41,8 @@ blocks:
       - type: text
         text: |
           Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig. Viele Fabeln stammen von
+          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, das Lamm schwach und
+          unschuldig. Viele Fabeln stammen von
           dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
       - type: definition
         term: Fabel
@@ -96,21 +97,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
+                f-im-wald: ort-zeit
+                f-listiger-fuchs: figuren
+                f-lehre-schmeichler: lehre
                 f-stolzer-loewe: figuren
                 f-lehre-hochmut: lehre
-                f-lehre-schmeichler: lehre
-                f-an-einem-bach: ort-zeit
-                f-im-wald: ort-zeit
-                f-antwort: handlung
+                f-schnecke: figuren
           rejected:
             - seed: 1
               answer:
-                f-stolzer-loewe: ort-zeit
-                f-lehre-hochmut: lehre
+                f-im-wald: figuren
+                f-listiger-fuchs: figuren
                 f-lehre-schmeichler: lehre
-                f-an-einem-bach: ort-zeit
-                f-im-wald: ort-zeit
-                f-antwort: handlung
+                f-stolzer-loewe: figuren
+                f-lehre-hochmut: lehre
+                f-schnecke: figuren
       - type: text
         text: "Welche Eigenschaft zeigt das Tier? Lies, was es tut, und wähle das passende Wort."
       - type: vue-component
@@ -148,19 +149,28 @@ blocks:
         id: sf-tiere
         text: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?
         pairs:
-          - left: der Fuchs, der den Raben mit Lob hereinlegt
+          - left: der Fuchs
             right: listig
-          - left: die Ameise, die den ganzen Sommer sammelt
+          - left: die Ameise
             right: fleißig
-          - left: der Löwe, dem alle gehorchen sollen
+          - left: der Löwe
             right: stark und stolz
-          - left: das Lamm, das dem Wolf nichts getan hat
+          - left: das Lamm
             right: schwach und unschuldig
         explanation: In Fabeln haben Tiere feste Eigenschaften. Darum weißt du oft schon am Anfang, was von ihnen zu erwarten ist.
-      - type: true-false
-        id: sf-tiere-echt
-        text: Eine Fabel will zeigen, wie echte Tiere in der Natur leben.
-        answer: false
-        explanation: Die Tiere der Fabel stehen für Menschen und ihre Eigenschaften. Wie ein Fuchs wirklich lebt, steht in einem Sachbuch.
+      - type: single-choice
+        id: sf-wolf
+        text: "Ein Wolf wirft einem Lamm vor, es mache ihm das Trinkwasser schmutzig. Dabei trinkt das Lamm weiter unten am Bach. Wofür steht der Wolf?"
+        options:
+          - text: Für einen Starken, der einen Vorwand sucht, um dem Schwachen zu schaden.
+            correct: true
+            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
+          - text: Für ein durstiges Tier, das sauberes Wasser will.
+            correct: false
+            info: Das wäre die Natur. In der Fabel steht der Wolf für eine Eigenschaft von Menschen.
+          - text: Für ein dummes Tier, das nicht weiß, wie ein Bach fließt.
+            correct: false
+            info: Der Wolf weiß genau, dass das Lamm nichts getan hat. Er ist nicht dumm, er ist ungerecht.
+        explanation: In der Fabel stehen Tiere für Menschen. Aus dem, was der Wolf tut, erschließt du, wofür er steht.
       - type: text
         text: Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.

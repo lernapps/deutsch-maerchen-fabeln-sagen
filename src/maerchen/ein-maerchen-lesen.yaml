@@ -70,7 +70,7 @@ blocks:
           text: { file: der-suesse-brei }
           credit: { file: der-suesse-brei, as: credit }
           tasks:
-            - task: "Feld „Wie fängt es an?“: Markiere den Märchenanfang."
+            - task: "Feld „Wie fängt es an, wie hört es auf?“: Markiere den Märchenanfang."
               category: Anfang
               passages:
                 - Es war einmal ein armes frommes Mädchen
@@ -87,7 +87,7 @@ blocks:
               category: Steigerung
               passages:
                 - die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße
-            - task: "Feld „Wann und wo spielt es?“: Markiere die Stelle, an der das Mädchen das Töpfchen findet."
+            - task: "Feld „Wann und wo spielt es?“: Markiere die Stelle, die sagt, wohin das Mädchen geht."
               category: Ort
               passages:
                 - Da ging das Kind hinaus in den Wald

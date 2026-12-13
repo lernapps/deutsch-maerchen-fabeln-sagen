@@ -91,19 +91,19 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                s-rheinfelsen: ort-zeit
+                s-maeuseturm: ort-zeit
                 s-teufelsbruecke: wunderbares
+                s-erzaehlen-leute: wahrheit
                 s-spuren: wahrheit
-                s-noch-heute-stein: wahrheit
                 s-fischer: figuren
                 s-geist-moor: wunderbares
           rejected:
             - seed: 1
               answer:
-                s-rheinfelsen: figuren
+                s-maeuseturm: figuren
                 s-teufelsbruecke: wunderbares
+                s-erzaehlen-leute: wahrheit
                 s-spuren: wahrheit
-                s-noch-heute-stein: wahrheit
                 s-fischer: figuren
                 s-geist-moor: wunderbares
       - type: matching

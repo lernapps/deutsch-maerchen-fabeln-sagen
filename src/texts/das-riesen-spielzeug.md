@@ -6,6 +6,8 @@ source: "Deutsche Sagen, Band 1, Berlin 1816, Nr. 17 (Wikisource: https://de.wik
 licence: gemeinfrei
 ---
 
+Mündlich von einem Förster.
+
 Im Elsass auf der Burg Nideck, die an einem hohen Berg bei einem
 Wasserfall liegt, waren die Ritter vorzeiten große Riesen. Einmal
 ging das Riesenfräulein herab ins Tal, wollte sehen, wie es da unten
@@ -22,7 +24,7 @@ mühsam klettern muss, da tat sie einen Schritt und war droben.
 Der Ritter saß gerad am Tisch, als sie eintrat. „Ei, mein Kind“,
 sprach er, „was bringst du da, die Freude schaut dir ja aus den
 Augen heraus.“ Sie machte geschwind ihre Schürze auf und ließ ihn
-hineinblicken. „Was hast du so Zappeliges darin?“ – „Ei Vater, gar
+hineinblicken. „Was hast du so Zappeliges darin?“ – „Ei, Vater, gar
 zu artiges Spielding! So was Schönes hab ich mein Lebtag noch nicht
 gehabt.“ Darauf nahm sie eins nach dem andern heraus und stellte es
 auf den Tisch: den Pflug, die Bauern mit ihren Pferden; lief herum,

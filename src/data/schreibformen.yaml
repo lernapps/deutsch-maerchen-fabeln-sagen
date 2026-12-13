@@ -17,7 +17,7 @@
       schreibform: Fabel
   karten:
     - { id: fa-k1, text: "Ich überlege, wer meine Fabel lesen wird.", stationen: [1] }
-    - { id: fa-k2, text: "Ich überlege, was meine Leser aus der Fabel lernen sollen.", stationen: [1] }
+    - { id: fa-k2, text: "Ich überlege, warum ich die Fabel schreibe: zum Vorlesen oder für ein Buch.", stationen: [1] }
     - { id: fa-k3, text: "Ich wähle zwei Tiere und ihre Eigenschaften.", stationen: [2] }
     - { id: fa-k4, text: "Ich lege die Lehre fest.", stationen: [2] }
     - { id: fa-k5, text: "Ich ordne Ausgangslage – Aktion – Reaktion – Ergebnis.", stationen: [2] }
@@ -48,4 +48,4 @@
     - { id: lg-k5, text: "Ich schreibe am Schluss, dass alles wahr sei.", stationen: [3] }
     - { id: lg-k6, text: "Ich prüfe, ob jede Übertreibung größer ist als die davor.", stationen: [4] }
     - { id: lg-k7, text: "Ich lese meine Geschichte zur Probe laut vor.", stationen: [3, 4] }
-    - { id: lg-k8, text: "Ich ersetze ein langweiliges Wort durch ein spannenderes.", stationen: [4] }
+    - { id: lg-k8, text: "Ich ersetze ein langweiliges Wort durch ein spannenderes.", stationen: [3, 4] }

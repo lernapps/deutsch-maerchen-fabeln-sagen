@@ -62,6 +62,17 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
 
 **Textkandidaten (Lizenz noch zu prüfen):** Grimm KHM 1857 „Der süße Brei“, „Frau Holle“; Grimm Deutsche Sagen „Das Riesenspielzeug“ (Burg Nideck), „Der Rattenfänger von Hameln“; Bürger „Münchhausen“ (1786); Fabeln nach Äsop als eigene Nacherzählung (Lessing und Luther gemeinfrei, aber Sprache alt).
 
+**Fachprüfung der ganzen App (Lehrkraft Deutsch, Regelwerk) und was geändert wurde:**
+- Grimm-Texte gegen Wikisource geprüft: Wortlaut unverändert. Ergänzt: Quellzeile „Mündlich von einem Förster.“ (Zeugen-Signal der Sage), „Ei, Vater“ (§ 79), Worterklärungen (artig, nämlich, angestiftet, Niederhaslach).
+- Widerspruch behoben: „vorzeiten“ war in der Sage als Zeit-Signal gefragt, im Märchen als „irgendwann“. Die Markierübung fragt jetzt die Quellzeile.
+- „das Töpfchen findet“ korrigiert (sie bekommt es geschenkt); Feldname überall „Wie fängt es an, wie hört es auf?“.
+- Bürger hat Münchhausen 1786 „veröffentlicht und erweitert“, nicht „aufgeschrieben“; Loreley-Karte (Kunstsage) durch den Mäuseturm ersetzt; Fuchs und Rabe „nach Äsop und La Fontaine“ (Käse).
+- Verschachtelte Anführungszeichen: Karten mit ‚…‘; Rückmeldungen von Treppe und Kurve setzen den Schritt nicht mehr in „…“.
+- Mehrdeutige Karten: zweites Feld ergänzt oder Text umgeschrieben (u. a. Wassermann, Riesen, Hufspuren, Schnecke mit Lehre, Ameise, Ich-Sätze der Lügengeschichte ohne „ich“, Aschenputtel „Grab“ ersetzt, Fahrplankarten); Karte „Die Geschichte ist nach wenigen Sätzen zu Ende“ entfernt (keine Textstelle).
+- Erzählkurve Kirchturm: Anweisung „in der Reihenfolge, in der es geschieht“; Riesenfisch-Schluss ohne zweites Unmögliches; Planen-Lösung folgt der sinnvollen Reihenfolge der Daten.
+- Triviale Aufgaben ersetzt: Woran erkennt man Helfer oder Gegenspieler (statt „gut oder böse“), Wolf und Lamm (statt „echte Tiere“), Reaktion in einer Fabel finden, Hameln-Sage mit drei Signalen, Toms Fabel mit falscher Lehre, Pfau-Katze mit vertauschten Rollen.
+- Nicht geändert: Komma „armes frommes Mädchen“ (Wortlaut Grimm); Begriffe „Textart“, „Handlungstreppe“, „Erzählkurve“, „Schreibfahrplan“ (Lehrwerk- und Konzeptbegriffe des Epics); planen prüft nach K-07 nur Platz, Höhepunkt, Einleitung und Schluss.
+
 ## Explore
 
 <!--

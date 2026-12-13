@@ -71,6 +71,9 @@
     - gattung: maerchen
       merkmal: figuren
       grund: "„bei den sieben Zwergen“: Zwerge sind typische Märchenfiguren."
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„Zwerge“ sind Wesen, die es in Wirklichkeit nicht gibt. Das ist wunderbar."
 - id: m-hinter-dem-meer
   text: Das Schloss lag weit, weit weg, hinter einem großen Wasser.
   zeigt:
@@ -91,11 +94,11 @@
       merkmal: figuren
       grund: "„der jüngste Sohn“ ist eine typische Märchenfigur: Er wird unterschätzt und ist am Ende der Held."
 - id: m-zwei-toechter
-  text: Eine Witwe hatte zwei Töchter. Die eine war fleißig, die andere faul.
+  text: Die Witwe hatte eine fleißige und eine faule Tochter.
   zeigt:
     - gattung: maerchen
       merkmal: figuren
-      grund: "„die eine fleißig, die andere faul“: Die Figuren sind klare Gegensätze."
+      grund: "„eine fleißige und eine faule Tochter“: Die Figuren sind klare Gegensätze."
 - id: m-alter-mann
   text: Ein kleines graues Männlein zeigte dem Jungen den Weg.
   zeigt:
@@ -184,18 +187,30 @@
     - gattung: sage
       merkmal: figuren
       grund: "„Riesen“: Die Sage erzählt von übernatürlichen Wesen."
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "Riesen gibt es in Wirklichkeit nicht. Das ist übernatürlich."
 - id: s-noch-heute-stein
   text: Noch heute zeigt man am Ufer den Stein, auf dem der Wassermann seine Socken trocknete.
   zeigt:
     - gattung: sage
       merkmal: wahrheit
       grund: "„Noch heute zeigt man …“: Die Sage nennt einen Beweis, damit man ihr glaubt."
+    - gattung: sage
+      merkmal: figuren
+      grund: "„der Wassermann“ ist ein übernatürliches Wesen, wie es in Sagen vorkommt."
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "Einen Wassermann, der Socken trocknet, kann sich niemand erklären. Das ist übernatürlich."
 - id: s-spuren
   text: Die Spuren seiner Hufe sieht man bis heute im Felsen.
   zeigt:
     - gattung: sage
       merkmal: wahrheit
       grund: "„bis heute im Felsen“: Ein Beweis, den man angeblich noch sehen kann."
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "Hufspuren in hartem Felsen kann kein gewöhnliches Pferd machen. Das ist übernatürlich."
 - id: s-erzaehlen-leute
   text: Die alten Leute im Dorf erzählen, ihre Großeltern hätten es mit eigenen Augen gesehen.
   zeigt:
@@ -235,16 +250,16 @@
     - gattung: sage
       merkmal: figuren
       grund: "„Ein Fischer aus dem Dorf“: Die Sage erzählt von einfachen Menschen aus der Gegend."
-- id: s-rheinfelsen
-  text: Am Felsen Loreley am Rhein verunglückten früher viele Schiffer.
+- id: s-maeuseturm
+  text: Im Rhein bei Bingen steht auf einer kleinen Insel ein alter Turm.
   zeigt:
     - gattung: sage
       merkmal: ort-zeit
-      grund: "„Loreley am Rhein“: Diesen Felsen gibt es wirklich."
+      grund: "„im Rhein bei Bingen“: Diesen Ort und den Turm gibt es wirklich."
 
 # Fabel: Textstellen (für diese App geschrieben, nach Fabeln des Äsop)
 - id: f-schnecke
-  text: "Da sprach die Schnecke zum Hasen: „Wer rennt, sieht die Erdbeeren nicht.“"
+  text: "Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘"
   zeigt:
     - gattung: fabel
       merkmal: figuren
@@ -252,6 +267,9 @@
     - gattung: fabel
       merkmal: handlung
       grund: "„Da sprach die Schnecke zum Hasen“: Rede und Gegenrede treiben die Fabel voran."
+    - gattung: fabel
+      merkmal: lehre
+      grund: "„Wer rennt, sieht die Erdbeeren nicht“ ist ein Rat, der auch für Menschen gilt. Das ist eine Lehre."
 - id: f-listiger-fuchs
   text: Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.
   zeigt:
@@ -274,23 +292,20 @@
       merkmal: figuren
       grund: "„ein Wolf und ein Lamm“: Zwei Tiere, die für Stark und Schwach stehen."
 - id: f-im-wald
-  text: Im Wald wohnte einmal ein Rabe.
+  text: Es geschah einmal an einem heißen Tag am Waldrand.
   zeigt:
     - gattung: fabel
       merkmal: ort-zeit
-      grund: "„Im Wald … einmal“: irgendein Wald, irgendwann."
+      grund: "„einmal … am Waldrand“: irgendein Wald, irgendwann. Ort und Zeit bleiben ungenau."
 - id: f-antwort
-  text: "„Ich habe keine Zeit“, antwortete die Ameise und schleppte weiter ihr Korn."
+  text: "‚Ich habe keine Zeit‘, antwortete die Ameise und schleppte weiter ihr Korn."
   zeigt:
     - gattung: fabel
       merkmal: handlung
       grund: "„antwortete die Ameise“: Auf die Rede folgt die Gegenrede. So ist die Fabel gebaut."
-- id: f-kurz
-  text: Die Geschichte ist nach wenigen Sätzen schon zu Ende.
-  zeigt:
     - gattung: fabel
-      merkmal: handlung
-      grund: "„nach wenigen Sätzen“: Eine Fabel ist kurz."
+      merkmal: figuren
+      grund: "Die Ameise spricht wie ein Mensch. In der Fabel handeln Tiere wie Menschen."
 - id: f-lehre-schmeichler
   text: Trau keinem, der dich lobt, nur weil er etwas von dir will.
   zeigt:
@@ -335,26 +350,29 @@
     - gattung: luegengeschichte
       merkmal: erzaehler
       grund: "„habe ich … selbst erlebt“: Ein Ich-Erzähler berichtet von seinen eigenen Abenteuern."
+    - gattung: luegengeschichte
+      merkmal: wahrheit
+      grund: "„selbst erlebt“: Der Erzähler behauptet, dass alles wirklich so war."
 - id: l-fruehstueck
-  text: An einem Montagmorgen ging ich wie immer zum Bäcker.
+  text: Es war ein ganz gewöhnlicher Montagmorgen, und der Bäcker hatte gerade geöffnet.
   zeigt:
     - gattung: luegengeschichte
       merkmal: anfang
-      grund: "„wie immer zum Bäcker“: alltäglich und glaubwürdig. Niemand ahnt, was kommt."
+      grund: "„ein ganz gewöhnlicher Montagmorgen“: alltäglich und glaubwürdig. Niemand ahnt, was kommt."
 - id: l-kanonenkugel
-  text: Ich sprang auf die fliegende Kanonenkugel und ritt auf ihr über die feindliche Stadt.
+  text: Auf einer fliegenden Kanonenkugel ging der Ritt quer über die Stadt.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung
       grund: "Auf einer Kanonenkugel reiten kann niemand. Das ist eine riesige Übertreibung."
 - id: l-sumpf
-  text: Ich zog mich mitsamt meinem Pferd an meinem eigenen Zopf aus dem Sumpf.
+  text: Am eigenen Zopf zog sich der Reiter mitsamt dem Pferd aus dem Sumpf.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung
-      grund: "„an meinem eigenen Zopf“: Das ist ganz unmöglich, wird aber als wahr erzählt."
+      grund: "„Am eigenen Zopf“: Das ist ganz unmöglich, wird aber als wahr erzählt."
 - id: l-erst-dann
-  text: Erst fing ich einen Fisch so groß wie ein Hund, dann einen so groß wie ein Boot.
+  text: Erst biss ein Fisch so groß wie ein Hund an, dann einer so groß wie ein Boot.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung
@@ -424,7 +442,7 @@
   zeigt:
     - { gattung: maerchen, merkmal: zahlen, grund: "die Drei" }
 - id: v-menschen-gegend
-  text: Menschen aus der Gegend und übernatürliche Wesen handeln.
+  text: Menschen aus einer bestimmten Gegend handeln.
   art: merkmal
   unterschied: "Menschen aus einer bestimmten Gegend sind typisch für die Sage. Märchenfiguren kommen von irgendwo."
   zeigt:
