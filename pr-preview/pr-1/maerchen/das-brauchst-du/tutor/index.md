@@ -50,7 +50,7 @@ Dabei helfen dir fünf Fragen: Wer handelt? Wo und wann spielt es? Was geschieht
 spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
 ihnen zu Feldern.
 
-Kurztest: Lea findet am Samstag im Keller eine alte Kiste. Sie sucht den Schlüssel, findet ihn im Blumentopf und öffnet die Kiste. Was ist der Höhepunkt?
-- Lea öffnet die Kiste. ✓: Hier entscheidet sich, ob Lea erfährt, was in der Kiste ist. Danach ist die Spannung vorbei.
-- Lea findet die Kiste im Keller.: Das ist der Anfang. Hier fängt das Problem erst an.
-- Es ist Samstag.: Das ist die Zeit, kein Handlungsschritt.
+Kurztest: Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle sie zusammen an. Wo ist der Höhepunkt?
+- Mit einem Ruck springt der Deckel auf. ✓: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach löst sich alles.
+- Lea findet im Keller eine alte Kiste.: Das ist der Anfang. Hier taucht das Problem erst auf.
+- Abends schauen alle die Fotos an.: Das ist der Schluss. Die Spannung ist schon vorbei. Der Höhepunkt ist nicht das Ende.
