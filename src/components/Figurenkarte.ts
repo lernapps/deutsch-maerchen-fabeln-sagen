@@ -175,7 +175,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const id = task.stellen.find((s) => answer[s] !== task.richtig[s]);
     const stelle = figur?.stellen?.find((s) => s.id === id);
     if (stelle === undefined) return undefined;
-    return fuellen(props.texte.falschFeld, { stelle: stelle.text, grund: stelle.grund });
+    const gewaehlt = props.texte.felder.find((f) => f.id === answer[stelle.id])?.name ?? "";
+    return fuellen(props.texte.falschFeld, { stelle: stelle.text, grund: stelle.grund, gewaehlt });
   }
   if (typeof answer !== "string" || task.passend.includes(answer)) return undefined;
   const h = figur?.handlungen?.find((x) => x.id === task.handlung);

@@ -141,6 +141,9 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     nr,
     name: station?.name ?? "",
     frage: station?.frage ?? "",
+    gewaehltNr: answer[id] ?? 0,
+    gewaehltName: props.texte.stationen.find((s) => s.nr === answer[id])?.name ?? "",
+    gewaehltFrage: props.texte.stationen.find((s) => s.nr === answer[id])?.frage ?? "",
   });
 }
 

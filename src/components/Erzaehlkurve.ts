@@ -217,7 +217,8 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   const falsch = task.karten.find((id) => answer.zonen[id] !== task.richtig[id]);
   if (falsch !== undefined) {
     const a = abschnitt(falsch);
-    return fuellen(props.texte.falschZone, { abschnitt: a?.text ?? "", grund: a?.grund ?? "" });
+    const gewaehlt = props.texte.zonen.find((z) => z.id === answer.zonen[falsch])?.name ?? "";
+    return fuellen(props.texte.falschZone, { abschnitt: a?.text ?? "", grund: a?.grund ?? "", gewaehlt });
   }
   // die Zonen stimmen, die Reihenfolge im Spannungsaufbau nicht: der erste Abschnitt am falschen Platz
   const soll = task.folgen[0] ?? [];

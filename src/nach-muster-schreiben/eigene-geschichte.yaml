@@ -75,7 +75,7 @@ blocks:
             leer: hier ablegen
             gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten"
-            falsch: "„{karte}“ gehört an Station {nr}, {name}: {frage}"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Schreiben oder danach beim Prüfen?"
             unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
         examples:
           accepted:

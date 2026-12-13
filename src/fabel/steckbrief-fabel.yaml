@@ -89,8 +89,8 @@ blocks:
             feld: "{ziel}, {n} Karten"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
-            falschMerkmal: "Schau dir „{karte}“ noch einmal an. {grund} Frag dich: {frage}"
-            falschGattung: "Schau dir „{karte}“ noch einmal an. {unterschied}"
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
@@ -135,7 +135,7 @@ blocks:
             feld: "Feld {feld}, {n} Kärtchen"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Textstellen"
-            falschFeld: "Schau dir „{stelle}“ noch einmal an. {grund}"
+            falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. Frag dich: Kann man es sehen oder hören? Erschließt man es aus dem Handeln? Will die Figur es? Oder geht es darum, wie sie zu einer anderen Figur steht?"
             falschEigenschaft: "„{wort}“ passt nicht zu dem, was das Tier tut. {grund}"
             unbeantwortet: Wähle ein Wort. Dann kannst du prüfen.
         examples:

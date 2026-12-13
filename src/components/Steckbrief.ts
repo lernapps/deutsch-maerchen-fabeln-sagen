@@ -250,6 +250,15 @@ export function ersteFalsche(task: Task, answer: Answer): string | undefined {
   });
 }
 
+/**
+ * Das Signal einer Karte für die Rückmeldung: das erste Zitat „…“ im Grund, sonst die ganze Karte. So nennt die
+ * Rückmeldung das verräterische Wort, ohne das richtige Feld zu verraten.
+ */
+export function signalVon(grund: string, text: string): string {
+  const treffer = /„([^“]+)“/.exec(grund);
+  return `„${treffer?.[1] ?? text}“`;
+}
+
 /** Die Rückmeldung zu einer falschen Antwort: die erste falsch gelegte Karte und was sie zeigt. */
 export function reason(task: Task, answer: Answer, props: Props, _lang?: string): string | undefined {
   if (answer === undefined || answer === null) return undefined;
@@ -265,16 +274,22 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
     const zuordnung = karte.zeigt.find((z) => z.gattung === g);
     const gattung = gattungVon(props, g ?? "");
     const merkmal = gattung?.merkmale.find((m) => m.id === zuordnung?.merkmal);
+    const gewaehlt = gattung?.merkmale.find((m) => m.id === answer[id])?.frage ?? "";
     return (
       fuellen(props.texte.falschMerkmal, {
         karte: karte.text,
         grund: zuordnung?.grund ?? "",
         frage: merkmal?.frage ?? "",
         gattung: gattung?.name ?? "",
+        gewaehlt,
+        signal: signalVon(zuordnung?.grund ?? "", karte.text),
       }) + zusatz
     );
   }
-  return fuellen(props.texte.falschGattung, { karte: karte.text, unterschied: karte.unterschied ?? "" }) + zusatz;
+  const gewaehlt = task.felder.find((f) => f.id === answer[id])?.name ?? "";
+  return (
+    fuellen(props.texte.falschGattung, { karte: karte.text, unterschied: karte.unterschied ?? "", gewaehlt }) + zusatz
+  );
 }
 
 /** Die Blätter der Anzeige: die genannten Gattungen (durch Komma getrennt), auf Wunsch nur mit einigen Merkmalen. */

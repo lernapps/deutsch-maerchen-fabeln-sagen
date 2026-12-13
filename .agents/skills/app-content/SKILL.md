@@ -91,8 +91,10 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
 - **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml`), `Schreibfahrplan`
   (`anzeigen`, `zuordnen`, Daten `src/data/schreibformen.yaml`), `open-task` mit 2–5 Punkten aus dem Steckbrief, jeder
   mit `source` auf die Seite des Merkmals.
-- Rückmeldung sagt immer, warum: Frage des Feldes und Signalwort; das Merkmal, das den Unterschied macht; welche
-  Stufe aus welcher folgt; die Stelle, die der Lehre widerspricht.
+- Rückmeldung sagt immer, warum, verrät aber die Lösung nicht (Regel im README der Konzepte): Sie nennt die gewählte
+  Frage oder Zone und das Signalwort (`{gewaehlt}`, `{signal}`) und stellt die Probe-Fragen; welche Stufe aus welcher
+  folgt; die Stelle, die der Lehre widerspricht. Die Lösung zeigt „Lösung zeigen“. Eine Auswahl wird mit Rahmen
+  markiert, nie mit „✓“.
 
 ## Figures
 

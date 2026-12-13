@@ -95,7 +95,7 @@ blocks:
             feld: "Feld {feld}, {n} Kärtchen"
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Textstellen"
-            falschFeld: "Schau dir „{stelle}“ noch einmal an. {grund}"
+            falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. Frag dich: Kann man es sehen oder hören? Erschließt man es aus dem Handeln? Will die Figur es? Oder geht es darum, wie sie zu einer anderen Figur steht?"
             falschEigenschaft: "„{wort}“ passt nicht. {grund}"
             unbeantwortet: Leg jede Textstelle in ein Feld. Dann kannst du prüfen.
         examples:

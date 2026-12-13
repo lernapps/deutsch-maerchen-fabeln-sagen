@@ -150,3 +150,16 @@ test("echte Daten: jede Gattung und der Vergleich Märchen–Sage über viele St
     expect(check(task, wrong(task))).toBe(false);
   }
 });
+
+test("die Rückmeldung nennt die gewählte Frage und das Signal, nicht das richtige Feld", () => {
+  const p: Props = {
+    ...maerchen,
+    texte: { ...texte, falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}." },
+  };
+  const task = { ...generate(1, p), karten: ["m-drei-aufgaben"], richtig: { "m-drei-aufgaben": ["zahlen"] } };
+  const r = reason(task, { "m-drei-aufgaben": "figuren" }, p);
+  expect(r).toBe(
+    "„Drei schwere Aufgaben musste er lösen.“ passt nicht zu „Wer handelt?“. Achte auf „Drei schwere Aufgaben“.",
+  );
+  expect(r).not.toContain("Zahlen");
+});

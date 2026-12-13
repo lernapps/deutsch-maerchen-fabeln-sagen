@@ -73,7 +73,7 @@ blocks:
             leer: hier ablegen
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Liegt wieder bei den Abschnitten: {karte}"
-            falschZone: "Schau dir diesen Abschnitt noch einmal an: {abschnitt} {grund}"
+            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Stellt er vor? Wird es größer? Entscheidet es sich hier? Löst es sich?"
             falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
