@@ -89,7 +89,7 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie ist die Helferin. – Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
-  - ✗ Sie ist die Heldin. – Die Heldin ist das Mädchen. Um seine Not geht es in der Geschichte.
+  - ✗ Sie ist die Heldin. – Die Heldin ist die Figur, die ein Problem hat. Die alte Frau hat keins, sie weiß schon Bescheid.
   - ✗ Sie ist die Gegenspielerin. – Eine Gegenspielerin will der Heldin schaden. Die alte Frau tut das Gegenteil.
 - Lösung: Sie ist die Helferin.
 - Erklärung: So beginnt das Märchen „Der süße Brei“. Auf dieser Seite lernst du die festen Rollen der Märchenfiguren kennen und beschreibst eine Figur genauer.
@@ -200,7 +200,7 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er ist der Held und schafft am Ende, was die anderen nicht schaffen. – Im Märchen wird oft gerade der Unterschätzte zum Helden. Sein gutes Herz bringt ihm Hilfe.
   - ✗ Er ist der Gegenspieler, weil die anderen ihn nicht mögen. – Wer verspottet wird, ist nicht böse. Gegenspieler wollen anderen schaden. Davon steht hier nichts.
-  - ✗ Er ist ein Helfer der älteren Brüder. – Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn ist selbst eine Hauptfigur.
+  - ✗ Er ist ein Helfer der älteren Brüder. – Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
 - Lösung: Er ist der Held und schafft am Ende, was die anderen nicht schaffen.
 - Erklärung: Der jüngste, ärmste oder kleinste ist im Märchen oft der Held. Das gehört zu den festen Rollen.
 - Link: [../?via=tutor#fm-juengster](../?via=tutor#fm-juengster)

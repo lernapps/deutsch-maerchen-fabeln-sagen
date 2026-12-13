@@ -126,7 +126,7 @@ Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jed
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie kennt das Wort nicht, mit dem es aufhört. – „aber sie weiß das Wort nicht“ steht im Text. Der Zauber gehorcht nur dem richtigen Wort.
-  - ✗ Der Topf ist kaputtgegangen. – Davon steht nichts im Text. Der Topf funktioniert, sobald das Mädchen das Wort sagt.
+  - ✗ Der Topf ist kaputtgegangen. – Davon steht nichts im Text. Lies noch einmal, was die Mutter weiß und was nicht.
   - ✗ Die alte Frau hat es verboten. – Die alte Frau kommt nur am Anfang vor. Sie verbietet nichts.
 - Lösung: Sie kennt das Wort nicht, mit dem es aufhört.
 - Erklärung: An einem Zauberspruch hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem.

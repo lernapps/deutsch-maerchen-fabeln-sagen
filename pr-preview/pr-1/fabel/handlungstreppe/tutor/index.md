@@ -153,7 +153,7 @@ Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wer anderen hilft, dem wird auch geholfen. – Die Taube rettet die Ameise, und später rettet die Ameise die Taube. Daraus folgt die Lehre.
-  - ✗ Kleine Tiere sollten nicht in die Nähe von Wasser gehen. – Der Bach ist nur eine Einzelheit am Anfang. Es geht darum, dass beide einander helfen.
+  - ✗ Kleine Tiere sollten nicht in die Nähe von Wasser gehen. – Der Bach ist nur eine Einzelheit am Anfang. Eine Lehre folgt aus der ganzen Handlung, nicht aus einem Ort.
   - ✗ Jeder muss allein mit seinen Problemen fertig werden. – Die Ameise kommt nur mit Hilfe aus dem Wasser: „wirft ihr ein Blatt ins Wasser“. Die Handlung zeigt das Gegenteil.
 - Lösung: Wer anderen hilft, dem wird auch geholfen.
 - Erklärung: Die Lehre fasst die ganze Handlung zusammen. Bei dieser Fabel hilft jedes Tier dem anderen einmal.
@@ -165,7 +165,7 @@ Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Ameise klettert auf das Blatt und treibt ans Ufer. – Die Ameise antwortet auf das, was die Taube getan hat. Das ist die Reaktion.
-  - ✗ Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser. – Hier handelt die Taube zuerst. Das ist die Aktion, auf die die Ameise antwortet.
+  - ✗ Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser. – Hier handelt die Taube zuerst. Das ist die Aktion, keine Antwort auf etwas.
   - ✗ Eine Ameise fällt in einen Bach und droht zu ertrinken. – Das ist die Lage am Anfang, die Ausgangslage. Hier handelt noch niemand.
 - Lösung: Die Ameise klettert auf das Blatt und treibt ans Ufer.
 - Erklärung: Erst handelt das eine Tier, dann antwortet das andere. Die Reaktion folgt immer auf die Aktion.
