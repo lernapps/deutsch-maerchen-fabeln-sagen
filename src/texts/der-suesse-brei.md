@@ -1,0 +1,27 @@
+---
+title: Der süße Brei
+author: Brüder Grimm
+year: 1857
+source: "Kinder- und Hausmärchen, Ausgabe letzter Hand, Band 2, Göttingen 1857, Nr. 103 (Wikisource: https://de.wikisource.org/wiki/Der_s%C3%BC%C3%9Fe_Brei_(1857)); Rechtschreibung und Zeichensetzung heutigen Regeln angepasst, Wortlaut unverändert"
+licence: gemeinfrei
+---
+
+Es war einmal ein armes frommes Mädchen, das lebte mit seiner
+Mutter allein, und sie hatten nichts mehr zu essen. Da ging das
+Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die
+wusste seinen Jammer schon und schenkte ihm ein Töpfchen, zu dem
+sollt es sagen: „Töpfchen, koche“, so kochte es guten süßen
+Hirsenbrei, und wenn es sagte: „Töpfchen, steh“, so hörte es wieder
+auf zu kochen. Das Mädchen brachte den Topf seiner Mutter heim, und
+nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen
+Brei, so oft sie wollten. Auf eine Zeit war das Mädchen ausgegangen,
+da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst
+sich satt; nun will sie, dass das Töpfchen wieder aufhören soll,
+aber sie weiß das Wort nicht. Also kocht es fort, und der Brei
+steigt über den Rand hinaus und kocht immer zu, die Küche und das
+ganze Haus voll, und das zweite Haus und dann die Straße, als wollt’s
+die ganze Welt satt machen, und ist die größte Not, und kein
+Mensch weiß sich da zu helfen. Endlich, wie nur noch ein einziges
+Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen,
+steh“, da steht es und hört auf zu kochen; und wer wieder in die
+Stadt wollte, der musste sich durchessen.

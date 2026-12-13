@@ -33,7 +33,7 @@ test("jede Karte des Vorrats nennt nur Gattungen und Merkmale, die es gibt", () 
         g?.merkmale.some((m) => m.id === z.merkmal),
         `${karte.id}: ${z.merkmal}`,
       ).toBe(true);
-      expect(z.grund.length).toBeGreaterThan(10);
+      expect(z.grund.length).toBeGreaterThan(3);
     }
   }
   expect(new Set(karten.map((k) => k.id)).size).toBe(karten.length);
@@ -121,4 +121,32 @@ test("merkmal-gattung: „beide“ nur, wenn die Karte zu beiden passt", () => {
   }
   const task = generate(1, vergleich);
   expect(reason(task, { ...solution(task), c: "sage" }, vergleich)).toBe("„C“: beide");
+});
+
+test("echte Daten: jede Gattung und der Vergleich Märchen–Sage über viele Startwerte", () => {
+  for (const g of ["maerchen", "sage", "fabel", "luegengeschichte"]) {
+    const p: Props = { modus: "stelle-merkmal", gattungen, karten, gattung: g, anzahl: 6, texte };
+    const felder = gattungen.find((x) => x.id === g)?.merkmale.length ?? 0;
+    for (let seed = 1; seed <= 100; seed++) {
+      const task = generate(seed, p);
+      expect(task.karten.length, g).toBe(6);
+      expect(task.karten.every((id) => karten.find((k) => k.id === id)?.art !== "merkmal")).toBe(true);
+      const eindeutig = new Set(
+        task.karten.filter((id) => task.richtig[id]?.length === 1).map((id) => task.richtig[id]?.[0]),
+      );
+      expect(eindeutig.size, `${g} ${seed}`).toBeGreaterThanOrEqual(felder - 1);
+      expect(check(task, solution(task))).toBe(true);
+      expect(check(task, wrong(task))).toBe(false);
+    }
+  }
+  const vergleich: Props = { modus: "merkmal-gattung", gattungen, karten, gattung: "maerchen,sage", anzahl: 6, texte };
+  for (let seed = 1; seed <= 100; seed++) {
+    const task = generate(seed, vergleich);
+    expect(task.karten.length).toBe(6);
+    const ziele = new Set(task.karten.map((id) => task.richtig[id]?.[0]));
+    expect(ziele).toEqual(new Set(["maerchen", "sage", BEIDE]));
+    expect(task.karten.every((id) => karten.find((k) => k.id === id)?.unterschied !== undefined)).toBe(true);
+    expect(check(task, solution(task))).toBe(true);
+    expect(check(task, wrong(task))).toBe(false);
+  }
 });

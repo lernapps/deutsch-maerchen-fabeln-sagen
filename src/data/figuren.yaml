@@ -1,0 +1,94 @@
+# Figuren für die Figurenkarte (K-05). Textstellen für diese App geschrieben (CC BY 4.0), frei nach dem Märchen
+# „Aschenputtel“ der Brüder Grimm und nach Fabeln des Äsop. Jede Stelle gehört eindeutig in ein Feld: Was man sehen
+# oder hören kann, ist Aussehen; was man aus dem Handeln erschließt, ist Eigenschaft.
+- id: aschenputtel
+  name: Aschenputtel
+  rolle: haupt
+  stellen:
+    - id: a-kittel
+      text: trägt ein altes graues Kleid und Holzschuhe
+      feld: aussehen
+      grund: "Ein graues Kleid und Holzschuhe kannst du sehen. Das ist Aussehen."
+    - id: a-asche
+      text: ist ganz grau vom Staub und von der Asche
+      feld: aussehen
+      grund: "Staub und Asche kannst du sehen. Das ist Aussehen, keine Eigenschaft."
+    - id: a-arbeit
+      text: arbeitet von früh bis spät und klagt nie
+      feld: eigenschaften
+      grund: "Aus ihrem Handeln erschließt du, wie sie ist: fleißig und geduldig. Das ist eine Eigenschaft."
+    - id: a-grab
+      text: besucht jeden Tag das Grab ihrer Mutter
+      feld: eigenschaften
+      grund: "Daraus erschließt du, wie sie ist: treu. Das ist eine Eigenschaft."
+    - id: a-fest
+      text: möchte so gern mit auf das Fest des Königs
+      feld: wuensche
+      grund: "„möchte so gern“ sagt, was sie will. Das gehört zu Wünsche."
+    - id: a-tanzen
+      text: hofft, einmal mit dem Prinzen zu tanzen
+      feld: wuensche
+      grund: "„hofft“ zeigt einen Wunsch."
+    - id: a-stiefmutter
+      text: wird von der Stiefmutter verspottet
+      feld: beziehungen
+      grund: "Hier geht es darum, wie die Stiefmutter zu ihr steht. Das ist eine Beziehung."
+    - id: a-tauben
+      text: hat in den Tauben gute Freunde, die ihr helfen
+      feld: beziehungen
+      grund: "„gute Freunde“ sagt, zu wem sie wie steht. Das ist eine Beziehung."
+# Tiere der Fabel: Handlungen, aus denen man die Eigenschaft erschließt (Modus eigenschaft)
+- id: fuchs
+  name: der Fuchs
+  rolle: haupt
+  handlungen:
+    - id: fu-lob
+      text: Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt.
+      passend: [listig, schlau, gerissen]
+      falsch: [ehrlich, hilfsbereit, ängstlich, faul]
+      grund: "Der Fuchs lobt nicht ehrlich. Er trickst, um etwas zu bekommen."
+- id: ameise
+  name: die Ameise
+  rolle: haupt
+  handlungen:
+    - id: am-sommer
+      text: Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau.
+      passend: [fleißig, vorsorgend, arbeitsam]
+      falsch: [faul, ängstlich, eitel, leichtsinnig]
+      grund: "Die Ameise arbeitet, damit sie im Winter genug hat."
+- id: grille
+  name: die Grille
+  rolle: neben
+  handlungen:
+    - id: gr-singen
+      text: Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht.
+      passend: [sorglos, leichtsinnig]
+      falsch: [fleißig, geizig, ängstlich, listig]
+      grund: "Die Grille denkt nicht an später. Sie lebt nur für den Augenblick."
+- id: loewe
+  name: der Löwe
+  rolle: haupt
+  handlungen:
+    - id: lo-frei
+      text: Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen.
+      passend: [großmütig, gnädig]
+      falsch: [ängstlich, geizig, listig, faul]
+      grund: "Der Löwe könnte der Maus etwas tun, aber er lässt sie frei."
+- id: hase
+  name: der Hase
+  rolle: haupt
+  handlungen:
+    - id: ha-schlaf
+      text: Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen.
+      passend: [übermütig, überheblich, leichtsinnig]
+      falsch: [fleißig, ängstlich, geduldig, ehrlich]
+      grund: "Der Hase glaubt, er könne gar nicht verlieren. Er ist sich zu sicher."
+- id: schildkroete
+  name: die Schildkröte
+  rolle: haupt
+  handlungen:
+    - id: sk-weiter
+      text: Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist.
+      passend: [ausdauernd, beharrlich, geduldig]
+      falsch: [übermütig, faul, listig, ängstlich]
+      grund: "Die Schildkröte gibt nicht auf, auch wenn es lange dauert."

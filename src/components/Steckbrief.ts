@@ -48,8 +48,10 @@ export interface Karte {
   id: string;
   text: string;
   zeigt: Zuordnung[];
-  /** Für merkmal-gattung: der Unterschied zur Nachbarin, ein Satz. */
+  /** Für merkmal-gattung: der Unterschied zur Nachbarin, ein Satz. Nur Karten mit diesem Satz kommen in den Vergleich. */
   unterschied?: string | undefined;
+  /** stelle (Standard): eine Textstelle; merkmal: ein Merkmal oder eine Stelle nur für den Vergleich. @verbatim */
+  art?: "stelle" | "merkmal" | undefined;
 }
 
 /** Die Texte der Komponente, alle mit Platzhaltern. */
@@ -160,7 +162,7 @@ export function generate(seed: number, props: Props): Task {
     const felder: Feld[] = (g?.merkmale ?? []).map((m) => ({ id: m.id, name: m.frage, gattung: id }));
     const zahl = (k: Karte) => new Set(k.zeigt.filter((z) => z.gattung === id).map((z) => z.merkmal)).size;
     const passend = mischen(
-      props.karten.filter((k) => k.zeigt.some((z) => z.gattung === id)),
+      props.karten.filter((k) => k.art !== "merkmal" && k.zeigt.some((z) => z.gattung === id)),
       next,
     );
     // eindeutige Karten zuerst: So deckt die Aufgabe die Felder ab, ohne dass eine Karte überall passt
@@ -191,7 +193,7 @@ export function generate(seed: number, props: Props): Task {
   ];
   const probe: Task = { modus: "merkmal-gattung", gattungen: [a, b], karten: [], felder, richtig: {} };
   const passend = mischen(
-    props.karten.filter((k) => richtigeFelder(probe, k).length > 0),
+    props.karten.filter((k) => k.unterschied !== undefined && richtigeFelder(probe, k).length > 0),
     next,
   );
   // je Aufgabe mindestens eine Karte für jede Gattung und für „beide“, wo der Vorrat sie hat

@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Handlungstreppe der Fabel
+description: Die Handlung einer Fabel als Treppe mit vier Stufen ordnen und die Lehre finden, die aus ihr folgt.
+competencies: [fabel]
+scope: |
+  Die Handlung einer Fabel wird als Treppe mit vier Stufen geordnet: Ausgangslage (die Tiere und ihre Lage),
+  Aktion (das eine Tier handelt), Reaktion (das andere antwortet), Ergebnis (wie es ausgeht). Jede Stufe folgt aus der
+  vorigen. Neben der obersten Stufe steht die Lehre. Die richtige Lehre folgt aus der ganzen Handlung, nicht aus einer
+  Einzelheit; eine falsche Lehre widerspricht einer Stelle der Handlung oder passt nur zu einer Nebensache. Beispiele
+  sind Fabeln nach Äsop, für diese App nacherzählt: Der Fuchs und der Rabe, Die Ameise und die Grille, Der Löwe und
+  die Maus, Der Hase und die Schildkröte, Die Taube und die Ameise. Die Handlungsschritte zu bestimmen, wurde in der
+  Wiederholung zu Kapitel 1 geübt (Handlung erschließen).
+blocks:
+  - type: section
+    id: einstieg
+    title: Was kommt zuerst?
+    blocks:
+      - type: text
+        text: |
+          Weißt du noch, wie man die Handlung einer Geschichte erschließt? Was geschieht nacheinander, und wie endet es?
+          Das hast du am [Anfang von Kapitel 1](/maerchen/das-brauchst-du/) wiederholt. Bei der Fabel ist das besonders
+          leicht, denn sie hat fast immer dieselben vier Schritte.
+      - type: ordering
+        id: ht-ordnen-taube
+        text: "Die Taube und die Ameise: Bring die vier Schritte in die Reihenfolge, in der sie geschehen."
+        items:
+          - Eine Ameise fällt in einen Bach und droht zu ertrinken.
+          - Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser.
+          - Die Ameise klettert auf das Blatt und treibt ans Ufer.
+          - Später sticht die Ameise einen Jäger ins Bein, der die Taube fangen will. Die Taube fliegt davon.
+        explanation: Erst die Not der Ameise, dann die Hilfe der Taube, dann die Rettung. Am Ende hilft die Ameise der Taube zurück. Jeder Schritt folgt aus dem davor.
+  - type: section
+    id: treppe
+    title: Die Treppe
+    blocks:
+      - type: text
+        text: |
+          Die Handlung einer Fabel kannst du als **Treppe** mit vier Stufen zeichnen. Jede Stufe folgt aus der vorigen:
+
+          1. **Ausgangslage:** Wer ist da, und wie ist die Lage?
+          2. **Aktion:** Ein Tier tut etwas.
+          3. **Reaktion:** Das andere Tier antwortet darauf.
+          4. **Ergebnis:** So geht es aus.
+
+          Neben der obersten Stufe steht die **Lehre**. Sie folgt aus der ganzen Handlung, nicht aus einer Einzelheit.
+          Hier siehst du die Treppe der Fabel vom Fuchs und vom Raben. Lies sie von unten nach oben.
+      - type: vue-component
+        id: ht-beispiel
+        component: HandlungstreppeAnzeige
+        props:
+          geschichte:
+            titel: Der Fuchs und der Rabe
+            schritte:
+              - { text: "Ein Rabe sitzt mit einem Stück Käse auf einem Ast. Unten steht ein hungriger Fuchs." }
+              - { text: "Der Fuchs lobt den Raben und seine schöne Stimme." }
+              - { text: "Der Rabe fühlt sich geschmeichelt und öffnet den Schnabel, um zu singen." }
+              - { text: "Der Käse fällt herunter, und der Fuchs schnappt ihn." }
+            lehren:
+              - { text: "Trau keinem, der dich nur lobt, weil er etwas von dir will.", richtig: true }
+          stufenNamen: [Ausgangslage, Aktion, Reaktion, Ergebnis]
+          lehre: Lehre
+        nojs: |
+          Die Treppe von unten nach oben: 1. Ausgangslage: Ein Rabe sitzt mit einem Stück Käse auf einem Ast, unten steht ein hungriger Fuchs. 2. Aktion: Der Fuchs lobt den Raben und seine schöne Stimme. 3. Reaktion: Der Rabe fühlt sich geschmeichelt und öffnet den Schnabel, um zu singen. 4. Ergebnis: Der Käse fällt herunter, und der Fuchs schnappt ihn. Lehre: Trau keinem, der dich nur lobt, weil er etwas von dir will.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Eine Lehre, die nur zu einer Einzelheit passt („Iss deinen Käse schnell“), ist nicht die Lehre der Fabel. Prüfe jede Lehre an der ganzen Treppe.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Tippe einen Schritt an und dann eine Stufe. Mit „hoch“ und „runter“ verschiebst du einen Schritt. Wähle zum Schluss die Lehre, die zur ganzen Handlung passt.
+      - type: vue-component
+        id: ht-treppe
+        component: Handlungstreppe
+        props:
+          modus: lehre
+          geschichten: { data: fabeln }
+          auswahl: ameise-grille,loewe-maus,hase-schildkroete
+          stufenNamen: [Ausgangslage, Aktion, Reaktion, Ergebnis]
+          texte:
+            aufgabe: "Ordne die Fabel „{titel}“ auf der Treppe und wähle ihre Lehre."
+            stufe: "Stufe {n} von {von}: {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Fuß der Treppe
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "„{karte}“ liegt jetzt auf {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Schritten"
+            falschFolge: "„{schritt}“ steht noch nicht an der richtigen Stelle. {grund}"
+            falschHoehepunkt: "„{schritt}“ ist nicht der Höhepunkt. {grund}"
+            falschFuss: "Schau noch einmal: {was}"
+            falschLehre: "Die Lehre „{lehre}“ passt nicht. {grund}"
+            unbeantwortet: Leg jeden Schritt auf eine Stufe und wähle eine Lehre. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                folge:
+                  - lm-1
+                  - lm-2
+                  - lm-3
+                  - lm-4
+                lehre: lm-l1
+          rejected:
+            - seed: 1
+              answer:
+                folge:
+                  - lm-2
+                  - lm-1
+                  - lm-3
+                  - lm-4
+                lehre: lm-l1
+      - type: single-choice
+        id: ht-lehre-taube
+        text: "Welche Lehre passt zur Fabel von der Taube und der Ameise?"
+        options:
+          - text: Wer anderen hilft, dem wird auch geholfen.
+            correct: true
+            info: Die Taube rettet die Ameise, und später rettet die Ameise die Taube. Daraus folgt die Lehre.
+          - text: Kleine Tiere sollten nicht in die Nähe von Wasser gehen.
+            correct: false
+            info: Der Bach ist nur eine Einzelheit am Anfang. Es geht darum, dass beide einander helfen.
+          - text: Jeder muss allein mit seinen Problemen fertig werden.
+            correct: false
+            info: "Die Ameise kommt nur mit Hilfe aus dem Wasser: „wirft ihr ein Blatt ins Wasser“. Die Handlung zeigt das Gegenteil."
+        explanation: Die Lehre fasst die ganze Handlung zusammen. Bei dieser Fabel hilft jedes Tier dem anderen einmal.
+      - type: true-false
+        id: ht-reaktion
+        text: In einer Fabel kann die Reaktion vor der Aktion stehen.
+        answer: false
+        explanation: Eine Reaktion ist die Antwort auf eine Aktion. Erst handelt das eine Tier, dann antwortet das andere.
+      - type: text
+        text: Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel und schreibst ihre Lehre selbst auf.

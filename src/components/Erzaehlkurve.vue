@@ -174,16 +174,13 @@ function taste(e: KeyboardEvent): void {
     </div>
     <ol class="kurve-zonen">
       <li v-for="(z, n) in texte.zonen" :key="z.id" class="kurve-zone">
-        <button
-          type="button"
-          class="kurve-ziel"
-          :disabled="gewaehlt === undefined"
-          :aria-label="fuellen(texte.zone, { n: n + 1, zone: z.name, anzahl: inZone(z.id).length })"
-          @click="ablegen(z.id)"
-        >
+        <button type="button" class="kurve-ziel" :disabled="gewaehlt === undefined" @click="ablegen(z.id)">
           <span class="kurve-zonenname">{{ n + 1 }} {{ z.name }}</span>
           <span class="kurve-frage">{{ z.frage }}</span>
           <span v-if="inZone(z.id).length === 0" class="kurve-leer">{{ texte.leer }}</span>
+          <span class="kurve-unsichtbar">{{
+            fuellen(texte.zone, { n: n + 1, zone: z.name, anzahl: inZone(z.id).length })
+          }}</span>
         </button>
         <ul v-if="inZone(z.id).length > 0" class="kurve-gelegte">
           <li v-for="(id, platz) in inZone(z.id)" :key="id">
@@ -324,6 +321,16 @@ function taste(e: KeyboardEvent): void {
   display: flex;
   gap: 0.4rem;
   margin-top: 0.25rem;
+}
+
+/* nur für Screenreader: die Zahl der Karten in der Zone */
+.kurve-unsichtbar {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .kurve-meldung {

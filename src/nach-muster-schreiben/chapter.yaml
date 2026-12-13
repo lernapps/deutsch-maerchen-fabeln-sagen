@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Nach einem Muster schreiben
+summary: Der Steckbrief wird zum Bauplan. Du lernst die Lügengeschichte kennen, änderst eine Fabel und schreibst selbst eine Fabel oder eine Lügengeschichte.
+pages: [das-brauchst-du, luegengeschichte, vorlage-aendern, eigene-geschichte]

@@ -167,3 +167,277 @@
     - gattung: maerchen
       merkmal: figuren
       grund: "„Die Königin“ und ihre Söhne sind typische Märchenfiguren."
+
+# Sage: Textstellen (für diese App geschrieben, frei nach Sagen der Brüder Grimm und Ludwig Bechsteins)
+- id: s-hameln
+  text: Im Jahr 1284 kam ein seltsamer Mann nach Hameln.
+  zeigt:
+    - gattung: sage
+      merkmal: ort-zeit
+      grund: "„Im Jahr 1284“ und „Hameln“: eine genaue Zeit und eine Stadt, die es wirklich gibt."
+- id: s-burg-nideck
+  text: Auf der Burg Nideck im Elsass wohnten vorzeiten Riesen.
+  zeigt:
+    - gattung: sage
+      merkmal: ort-zeit
+      grund: "„Burg Nideck im Elsass“: Diese Burg kann man heute noch besuchen."
+    - gattung: sage
+      merkmal: figuren
+      grund: "„Riesen“: Die Sage erzählt von übernatürlichen Wesen."
+- id: s-noch-heute-stein
+  text: Noch heute zeigt man am Ufer den Stein, auf dem der Wassermann seine Socken trocknete.
+  zeigt:
+    - gattung: sage
+      merkmal: wahrheit
+      grund: "„Noch heute zeigt man …“: Die Sage nennt einen Beweis, damit man ihr glaubt."
+- id: s-spuren
+  text: Die Spuren seiner Hufe sieht man bis heute im Felsen.
+  zeigt:
+    - gattung: sage
+      merkmal: wahrheit
+      grund: "„bis heute im Felsen“: Ein Beweis, den man angeblich noch sehen kann."
+- id: s-erzaehlen-leute
+  text: Die alten Leute im Dorf erzählen, ihre Großeltern hätten es mit eigenen Augen gesehen.
+  zeigt:
+    - gattung: sage
+      merkmal: wahrheit
+      grund: "„mit eigenen Augen gesehen“: Die Sage beruft sich auf Zeugen und will wahr sein."
+- id: s-kaiser-kyffhaeuser
+  text: Im Berg Kyffhäuser in Thüringen schläft Kaiser Friedrich an einem steinernen Tisch.
+  zeigt:
+    - gattung: sage
+      merkmal: ort-zeit
+      grund: "„Kyffhäuser in Thüringen“: ein echter Berg in Deutschland."
+    - gattung: sage
+      merkmal: figuren
+      grund: "„Kaiser Friedrich“: Die Sage erzählt von einer Person, die es wirklich gab."
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "Ein Kaiser, der seit vielen Hundert Jahren im Berg schläft, ist übernatürlich."
+- id: s-geist-moor
+  text: In stürmischen Nächten sah man ein Licht über das Moor wandern, und niemand trug es.
+  zeigt:
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "„niemand trug es“: Etwas Unerklärliches geschieht. Die Leute hielten es für einen Geist."
+- id: s-teufelsbruecke
+  text: Der Teufel baute die Brücke in einer einzigen Nacht.
+  zeigt:
+    - gattung: sage
+      merkmal: wunderbares
+      grund: "„in einer einzigen Nacht“: Mit Menschenkraft wäre das unmöglich gewesen."
+    - gattung: sage
+      merkmal: figuren
+      grund: "„Der Teufel“ ist ein übernatürliches Wesen, wie es in Sagen oft vorkommt."
+- id: s-fischer
+  text: Ein Fischer aus dem Dorf am See fuhr spät am Abend noch einmal hinaus.
+  zeigt:
+    - gattung: sage
+      merkmal: figuren
+      grund: "„Ein Fischer aus dem Dorf“: Die Sage erzählt von einfachen Menschen aus der Gegend."
+- id: s-rheinfelsen
+  text: Am Felsen Loreley am Rhein verunglückten früher viele Schiffer.
+  zeigt:
+    - gattung: sage
+      merkmal: ort-zeit
+      grund: "„Loreley am Rhein“: Diesen Felsen gibt es wirklich."
+
+# Fabel: Textstellen (für diese App geschrieben, nach Fabeln des Äsop)
+- id: f-schnecke
+  text: "Da sprach die Schnecke zum Hasen: „Wer rennt, sieht die Erdbeeren nicht.“"
+  zeigt:
+    - gattung: fabel
+      merkmal: figuren
+      grund: "Die Schnecke spricht wie ein Mensch. In der Fabel handeln Tiere wie Menschen."
+    - gattung: fabel
+      merkmal: handlung
+      grund: "„Da sprach die Schnecke zum Hasen“: Rede und Gegenrede treiben die Fabel voran."
+- id: f-listiger-fuchs
+  text: Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.
+  zeigt:
+    - gattung: fabel
+      merkmal: figuren
+      grund: "„Der listige Fuchs“: Jedes Tier steht für eine Eigenschaft, der Fuchs für die List."
+- id: f-stolzer-loewe
+  text: Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.
+  zeigt:
+    - gattung: fabel
+      merkmal: figuren
+      grund: "„Der stolze Löwe“: Der Löwe steht in Fabeln oft für Macht und Stolz."
+- id: f-an-einem-bach
+  text: An einem Bach trafen sich einmal ein Wolf und ein Lamm.
+  zeigt:
+    - gattung: fabel
+      merkmal: ort-zeit
+      grund: "„An einem Bach … einmal“: Ort und Zeit bleiben ungenau, sie sind nicht wichtig."
+    - gattung: fabel
+      merkmal: figuren
+      grund: "„ein Wolf und ein Lamm“: Zwei Tiere, die für Stark und Schwach stehen."
+- id: f-im-wald
+  text: Im Wald wohnte einmal ein Rabe.
+  zeigt:
+    - gattung: fabel
+      merkmal: ort-zeit
+      grund: "„Im Wald … einmal“: irgendein Wald, irgendwann."
+- id: f-antwort
+  text: "„Ich habe keine Zeit“, antwortete die Ameise und schleppte weiter ihr Korn."
+  zeigt:
+    - gattung: fabel
+      merkmal: handlung
+      grund: "„antwortete die Ameise“: Auf die Rede folgt die Gegenrede. So ist die Fabel gebaut."
+- id: f-kurz
+  text: Die Geschichte ist nach wenigen Sätzen schon zu Ende.
+  zeigt:
+    - gattung: fabel
+      merkmal: handlung
+      grund: "„nach wenigen Sätzen“: Eine Fabel ist kurz."
+- id: f-lehre-schmeichler
+  text: Trau keinem, der dich lobt, nur weil er etwas von dir will.
+  zeigt:
+    - gattung: fabel
+      merkmal: lehre
+      grund: "Der Satz sagt, wie sich Menschen verhalten sollen. Das ist eine Lehre."
+- id: f-lehre-hochmut
+  text: Hochmut kommt vor dem Fall.
+  zeigt:
+    - gattung: fabel
+      merkmal: lehre
+      grund: "Ein Satz, der für alle Menschen gilt, nicht nur für die Tiere. Das ist eine Lehre."
+- id: f-lehre-vorsorge
+  text: "Und die Moral von der Geschicht: Wer im Sommer faul ist, hungert im Winter."
+  zeigt:
+    - gattung: fabel
+      merkmal: lehre
+      grund: "„Moral“ ist ein anderes Wort für die Lehre. Sie steht hier am Ende."
+
+# Lügengeschichte: Textstellen (für diese App geschrieben, nach Bürgers Münchhausen)
+- id: l-ich-war-dabei
+  text: Ich selbst war dabei, und ich lüge niemals.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: erzaehler
+      grund: "„Ich selbst war dabei“: Ein Ich-Erzähler, der alles erlebt haben will."
+    - gattung: luegengeschichte
+      merkmal: wahrheit
+      grund: "„ich lüge niemals“: Der Erzähler beteuert, dass alles wahr ist."
+- id: l-ich-ritt
+  text: Ich ritt an einem kalten Wintertag nach Russland.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: anfang
+      grund: "Ein ganz normaler Anfang: ein Ritt im Winter. Noch klingt alles glaubwürdig."
+    - gattung: luegengeschichte
+      merkmal: erzaehler
+      grund: "„Ich ritt“: Der Erzähler erzählt von sich selbst."
+- id: l-erlebt
+  text: Was ich euch jetzt erzähle, habe ich auf meiner Reise selbst erlebt.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: erzaehler
+      grund: "„habe ich … selbst erlebt“: Ein Ich-Erzähler berichtet von seinen eigenen Abenteuern."
+- id: l-fruehstueck
+  text: An einem Montagmorgen ging ich wie immer zum Bäcker.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: anfang
+      grund: "„wie immer zum Bäcker“: alltäglich und glaubwürdig. Niemand ahnt, was kommt."
+- id: l-kanonenkugel
+  text: Ich sprang auf die fliegende Kanonenkugel und ritt auf ihr über die feindliche Stadt.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: uebertreibung
+      grund: "Auf einer Kanonenkugel reiten kann niemand. Das ist eine riesige Übertreibung."
+- id: l-sumpf
+  text: Ich zog mich mitsamt meinem Pferd an meinem eigenen Zopf aus dem Sumpf.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: uebertreibung
+      grund: "„an meinem eigenen Zopf“: Das ist ganz unmöglich, wird aber als wahr erzählt."
+- id: l-erst-dann
+  text: Erst fing ich einen Fisch so groß wie ein Hund, dann einen so groß wie ein Boot.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: uebertreibung
+      grund: "„erst … dann“: Die Übertreibung wird größer und größer."
+- id: l-glaubt-mir
+  text: Ihr dürft mir glauben, jedes Wort davon ist wahr.
+  zeigt:
+    - gattung: luegengeschichte
+      merkmal: wahrheit
+      grund: "„jedes Wort davon ist wahr“: Die Lügengeschichte beteuert ihre Wahrheit."
+
+# Märchen oder Sage: Merkmale und Textstellen nur für den Vergleich (merkmal-gattung, art: merkmal)
+- id: v-riesen
+  text: Riesen oder Zwerge treten auf.
+  art: merkmal
+  unterschied: "Riesen und Zwerge gibt es im Märchen und in der Sage. Das Übernatürliche teilen beide. Darum gehört diese Karte zu „beide“."
+  zeigt:
+    - { gattung: maerchen, merkmal: figuren, grund: "Zwerge sind Märchenfiguren." }
+    - { gattung: sage, merkmal: figuren, grund: "Riesen kommen in Sagen vor." }
+- id: v-zauber
+  text: Etwas Übernatürliches geschieht.
+  art: merkmal
+  unterschied: "Übernatürliches gibt es im Märchen und in der Sage. Daran allein erkennst du nicht, welche Textart es ist."
+  zeigt:
+    - { gattung: maerchen, merkmal: wunderbares, grund: "Im Märchen wird gezaubert." }
+    - { gattung: sage, merkmal: wunderbares, grund: "In der Sage geschieht Unerklärliches." }
+- id: v-fernes-koenigreich
+  text: In einem fernen Königreich, vor langer Zeit …
+  art: merkmal
+  unterschied: "„In einem fernen Königreich, vor langer Zeit“ nennt keinen echten Ort und keine genaue Zeit. Das ist typisch für das Märchen. Die Sage nennt oft einen Ort, den es wirklich gibt."
+  zeigt:
+    - { gattung: maerchen, merkmal: ort-zeit, grund: "irgendwo, irgendwann" }
+- id: v-kyffhaeuser
+  text: Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.
+  art: merkmal
+  unterschied: "„Kyffhäuser in Thüringen“ ist ein Ort, den es gibt. Das spricht für die Sage. Ein Märchen nennt meist keinen echten Ort."
+  zeigt:
+    - { gattung: sage, merkmal: ort-zeit, grund: "ein echter Ort" }
+- id: v-will-wahr-sein
+  text: Die Geschichte will als wahr gelten.
+  art: merkmal
+  unterschied: "Die Sage will wahr sein und nennt oft Beweise. Das Märchen weiß, dass es erfunden ist: „Es war einmal …“"
+  zeigt:
+    - { gattung: sage, merkmal: wahrheit, grund: "Die Sage will wahr sein." }
+- id: v-gutes-ende
+  text: Am Ende wird das Gute belohnt, und alle leben glücklich.
+  art: merkmal
+  unterschied: "Das glückliche Ende ist typisch für das Märchen. Eine Sage endet oft traurig oder unheimlich."
+  zeigt:
+    - { gattung: maerchen, merkmal: anfang-schluss, grund: "glückliches Ende" }
+- id: v-es-war-einmal
+  text: Es war einmal …
+  art: merkmal
+  unterschied: "„Es war einmal“ ist die Formel des Märchens. Eine Sage beginnt eher mit einem Ort oder einer Zeit: „In Hameln, im Jahr 1284 …“"
+  zeigt:
+    - { gattung: maerchen, merkmal: anfang-schluss, grund: "Märchenanfang" }
+- id: v-noch-heute
+  text: Noch heute sieht man die Spuren im Stein.
+  art: merkmal
+  unterschied: "„Noch heute sieht man …“ ist ein Beweis. Mit Beweisen will die Sage zeigen, dass sie wahr ist. Ein Märchen braucht keine."
+  zeigt:
+    - { gattung: sage, merkmal: wahrheit, grund: "ein Beweis" }
+- id: v-drei-aufgaben
+  text: Der Held muss drei Aufgaben lösen.
+  art: merkmal
+  unterschied: "Drei Aufgaben, die Märchenzahl Drei: typisch für das Märchen. In der Sage kommt das kaum vor."
+  zeigt:
+    - { gattung: maerchen, merkmal: zahlen, grund: "die Drei" }
+- id: v-menschen-gegend
+  text: Menschen aus der Gegend und übernatürliche Wesen handeln.
+  art: merkmal
+  unterschied: "Menschen aus einer bestimmten Gegend sind typisch für die Sage. Märchenfiguren kommen von irgendwo."
+  zeigt:
+    - { gattung: sage, merkmal: figuren, grund: "Menschen aus der Gegend" }
+- id: v-tiere-sprechen
+  text: Ein Tier spricht mit einem Menschen.
+  art: merkmal
+  unterschied: "Sprechende Tiere gehören ins Märchen. In der Sage sind die übernatürlichen Wesen eher Geister, Riesen oder der Teufel."
+  zeigt:
+    - { gattung: maerchen, merkmal: wunderbares, grund: "Tiere sprechen" }
+- id: v-erklaert
+  text: Die Geschichte erklärt, woher ein Berg oder eine Burg ihren Namen hat.
+  art: merkmal
+  unterschied: "Viele Sagen erklären, woher ein Ort seinen Namen hat. Märchen tun das nicht, sie spielen ja nirgends Bestimmtes."
+  zeigt:
+    - { gattung: sage, merkmal: ort-zeit, grund: "ein bestimmter Ort" }

@@ -1,0 +1,51 @@
+# Schreibformen für den Schreibfahrplan (K-01). Für diese App geschrieben (CC BY 4.0). Die Checkliste „Nach Muster
+# schreiben“ kommt aus den Steckbriefen von Fabel und Lügengeschichte. Jede Karte: Ich-Form, Präsens, eine Tätigkeit.
+- id: fabel
+  name: Fabel
+  checkliste:
+    - Passt jedes Feld des Steckbriefs? Handeln Tiere wie Menschen, und steht jedes Tier für eine Eigenschaft?
+    - Hat die Geschichte einen Höhepunkt?
+    - Folgt die Lehre aus der Handlung?
+  auftraege:
+    - id: fa-lesewettbewerb
+      anlass: Die Klasse sammelt eigene Fabeln für ein Fabelbuch.
+      adressat: deine Mitschülerinnen und Mitschüler
+      schreibform: Fabel
+    - id: fa-kindergarten
+      anlass: Du liest im Kindergarten eine Geschichte vor, aus der man etwas lernen kann.
+      adressat: Kinder im Kindergarten
+      schreibform: Fabel
+  karten:
+    - { id: fa-k1, text: "Ich überlege, wer meine Fabel lesen wird.", stationen: [1] }
+    - { id: fa-k2, text: "Ich überlege, was meine Leser aus der Fabel lernen sollen.", stationen: [1] }
+    - { id: fa-k3, text: "Ich wähle zwei Tiere und ihre Eigenschaften.", stationen: [2] }
+    - { id: fa-k4, text: "Ich lege die Lehre fest.", stationen: [2] }
+    - { id: fa-k5, text: "Ich ordne Ausgangslage – Aktion – Reaktion – Ergebnis.", stationen: [2] }
+    - { id: fa-k6, text: "Ich schreibe Rede und Gegenrede der Tiere auf.", stationen: [3] }
+    - { id: fa-k7, text: "Ich schreibe die Lehre als letzten Satz.", stationen: [3] }
+    - { id: fa-k8, text: "Ich prüfe, ob die Lehre zur Handlung passt.", stationen: [4] }
+    - { id: fa-k9, text: "Ich streiche Sätze, die nichts zur Handlung beitragen.", stationen: [4] }
+- id: luegengeschichte
+  name: Lügengeschichte
+  checkliste:
+    - Passt jedes Feld des Steckbriefs? Erzählt ein Ich-Erzähler, und beginnt es glaubwürdig?
+    - Hat die Geschichte einen Höhepunkt?
+    - Steigern sich die Übertreibungen bis zu etwas ganz Unmöglichem?
+  auftraege:
+    - id: lg-schuelerzeitung
+      anlass: Die Schülerzeitung sucht die verrückteste Lügengeschichte.
+      adressat: die Leserinnen und Leser der Schülerzeitung
+      schreibform: Lügengeschichte
+    - id: lg-familie
+      anlass: Beim Familienfest erzählt jeder die unglaublichste Geschichte.
+      adressat: deine Familie
+      schreibform: Lügengeschichte
+  karten:
+    - { id: lg-k1, text: "Ich überlege, wen meine Geschichte zum Lachen bringen soll.", stationen: [1] }
+    - { id: lg-k2, text: "Ich sammle Übertreibungen in einer Liste.", stationen: [2] }
+    - { id: lg-k3, text: "Ich ordne die Übertreibungen von klein nach groß.", stationen: [2] }
+    - { id: lg-k4, text: "Ich schreibe einen glaubwürdigen Anfang in der Ich-Form.", stationen: [3] }
+    - { id: lg-k5, text: "Ich schreibe am Schluss, dass alles wahr sei.", stationen: [3] }
+    - { id: lg-k6, text: "Ich prüfe, ob jede Übertreibung größer ist als die davor.", stationen: [4] }
+    - { id: lg-k7, text: "Ich lese meine Geschichte zur Probe laut vor.", stationen: [3, 4] }
+    - { id: lg-k8, text: "Ich ersetze ein langweiliges Wort durch ein spannenderes.", stationen: [4] }

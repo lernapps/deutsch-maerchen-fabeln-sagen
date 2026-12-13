@@ -228,7 +228,6 @@ function rolleSetzen(name: string, rolle: "haupt" | "neben"): void {
           class="treppe-stufe"
           :data-stufe="s.i"
           :style="{ '--versatz': s.i }"
-          role="group"
           :aria-label="stufenName(s.i)"
         >
           <p class="treppe-stufenname">{{ stufenName(s.i) }}</p>

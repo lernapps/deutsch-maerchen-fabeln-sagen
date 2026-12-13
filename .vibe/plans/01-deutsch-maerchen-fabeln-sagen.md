@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { accessible: 1, checks-pass: 3 }
 ---
 
 # Plan: deutsch-maerchen-fabeln-sagen, first version
@@ -237,14 +237,14 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: fachlicher Teil der Musterseite frei; andere Seiten erst, wenn der Mensch die Vorschau gesehen hat. Bis dahin Komponenten K-05, K-07, K-01 bauen; Anzeige als eigene Komponente <Name>Anzeige.vue; Aufgabe trägt, was check braucht.
-- [ ] Figurenkarte und Handlungstreppe (K-05) bauen: felder, eigenschaft, ordnen mit Fuß und Höhepunkt, Anzeige, Erweiterung lehre; Daten figuren.yaml, fabeln.yaml; Tests
-- [ ] TextReader und MarkingExercise (K-16) als Hüllen; Texte Der süße Brei (Grimm 1857) und Das Riesenspielzeug (Grimm DS 1816), Rechtschreibung angepasst, Quelle geprüft
-- [ ] Kapitel 1 fertig: figuren-im-maerchen (Rollen als matching, Figurenkarte felder), ein-maerchen-lesen (Markierübung je Feld)
-- [ ] Kapitel 2 Sage: steckbrief-sage, maerchen-oder-sage (merkmal-gattung), zwei-riesen (Sage und eigenes Riesenmärchen, markieren, begründen)
-- [ ] Kapitel 3 Fabel: steckbrief-fabel (Figurenkarte eigenschaft), handlungstreppe (Treppe mit Lehre, ordering), die-lehre (Markierübung, open-task Lehre)
-- [ ] Erzählkurve (K-07: legen, planen) und Schreibfahrplan (K-01: anzeigen, zuordnen) bauen; Daten erzaehlkurven.yaml, schreibformen.yaml mit Checkliste Nach Muster schreiben; Tests
-- [ ] Kapitel 4 Schreiben: Wiederholung erzaehlung-aufbauen, luegengeschichte (Münchhausen-Episode, Kurve), vorlage-aendern, eigene-geschichte (Fahrplan, Steckbrief anzeigen, open-task mit Punkten aus dem Steckbrief)
-- [ ] Jede gebaute Komponente und die Erweiterung lehre dem Orchestrator melden; Funde an Vorlage und Werkzeug melden
+- [x] Figurenkarte und Handlungstreppe (K-05) bauen: felder, eigenschaft, ordnen mit Fuß und Höhepunkt, Anzeige, Erweiterung lehre; Daten figuren.yaml, fabeln.yaml; Tests
+- [x] TextReader und MarkingExercise (K-16) als Hüllen; Texte Der süße Brei (Grimm 1857) und Das Riesenspielzeug (Grimm DS 1816), Rechtschreibung angepasst, Quelle geprüft
+- [x] Kapitel 1 fertig: figuren-im-maerchen (Rollen als matching, Figurenkarte felder), ein-maerchen-lesen (Markierübung je Feld)
+- [x] Kapitel 2 Sage: steckbrief-sage, maerchen-oder-sage (merkmal-gattung), zwei-riesen (Sage und eigenes Riesenmärchen, markieren, begründen)
+- [x] Kapitel 3 Fabel: steckbrief-fabel (Figurenkarte eigenschaft), handlungstreppe (Treppe mit Lehre, ordering), die-lehre (Markierübung, open-task Lehre)
+- [x] Erzählkurve (K-07: legen, planen) und Schreibfahrplan (K-01: anzeigen, zuordnen) bauen; Daten erzaehlkurven.yaml, schreibformen.yaml mit Checkliste Nach Muster schreiben; Tests
+- [x] Kapitel 4 Schreiben: Wiederholung erzaehlung-aufbauen, luegengeschichte (Münchhausen-Episode, Kurve), vorlage-aendern, eigene-geschichte (Fahrplan, Steckbrief anzeigen, open-task mit Punkten aus dem Steckbrief)
+- [x] Jede gebaute Komponente und die Erweiterung lehre dem Orchestrator melden; Funde an Vorlage und Werkzeug melden
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

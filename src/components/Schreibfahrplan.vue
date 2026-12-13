@@ -140,17 +140,14 @@ function taste(e: KeyboardEvent): void {
     </div>
     <ol class="fahrplan-linie">
       <li v-for="s in texte.stationen" :key="s.nr" class="fahrplan-halt">
-        <button
-          type="button"
-          class="fahrplan-ziel"
-          :disabled="gewaehlt === undefined"
-          :aria-label="fuellen(texte.station, { nr: s.nr, name: s.name, n: an(s.nr).length })"
-          @click="ablegen(s.nr)"
-        >
+        <button type="button" class="fahrplan-ziel" :disabled="gewaehlt === undefined" @click="ablegen(s.nr)">
           <span class="fahrplan-nummer" aria-hidden="true">{{ s.nr }}</span>
           <span class="fahrplan-name">{{ s.name }}</span>
           <span class="fahrplan-frage">{{ s.frage }}</span>
           <span v-if="an(s.nr).length === 0" class="fahrplan-leer">{{ texte.leer }}</span>
+          <span class="fahrplan-unsichtbar">{{
+            fuellen(texte.station, { nr: s.nr, name: s.name, n: an(s.nr).length })
+          }}</span>
         </button>
         <ul v-if="an(s.nr).length > 0">
           <li v-for="id in an(s.nr)" :key="id">
@@ -273,6 +270,16 @@ function taste(e: KeyboardEvent): void {
 .fahrplan-frage,
 .fahrplan-leer {
   color: var(--page-muted);
+}
+
+/* nur für Screenreader: die Zahl der Karten an der Station */
+.fahrplan-unsichtbar {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .fahrplan-meldung {

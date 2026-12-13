@@ -8,7 +8,7 @@ intro: |
   und Sage, ordnest die Handlung einer Fabel und findest ihre Lehre. Am Ende wird der Steckbrief zum Bauplan: Du
   schreibst selbst eine Fabel oder eine Lügengeschichte.
 languages: [de]
-chapters: [maerchen]
+chapters: [maerchen, sage, fabel, nach-muster-schreiben]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/

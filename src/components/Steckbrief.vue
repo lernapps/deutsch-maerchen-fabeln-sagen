@@ -41,6 +41,8 @@ const props = defineProps<{
       grund: string;
     }[];
     unterschied?: string;
+    /** @verbatim */
+    art?: "stelle" | "merkmal";
   }[];
   /** Die offene Gattung, oder zwei durch Komma getrennt („maerchen,sage“). @verbatim */
   gattung: string;

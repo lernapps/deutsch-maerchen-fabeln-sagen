@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Riesen
+description: Eine Sage und ein Märchen über ein Riesenkind lesen und begründen, welcher Text welcher ist.
+competencies: [sage]
+scope: |
+  Zwei Texte über dasselbe Wesen: die Sage „Das Riesen-Spielzeug“ der Brüder Grimm (Deutsche Sagen, 1816, Nr. 17,
+  Rechtschreibung angepasst) und das für diese App geschriebene Märchen „Das Riesenkind“. In beiden trägt ein
+  Riesenkind Bauern mit Pflug und Pferden in seiner Schürze nach Hause, und der Vater schickt es zurück. Die Sage nennt
+  echte Orte (die Burg Nideck im Elsass, Haslach) und sagt „vorzeiten“. Das Märchen beginnt mit „Es war einmal“, nennt keinen Ort, hat einen Zauberpflug, die Zahl
+  drei und die Schlussformel „Und wenn sie nicht gestorben sind …“. Die Kinder markieren die Signale und begründen,
+  welcher Text die Sage ist: mit dem echten Ort und mit einem Merkmal des Märchens im anderen Text.
+blocks:
+  - type: section
+    id: einstieg
+    title: Welcher Riese ist echt?
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite liest du zwei Geschichten über ein Riesenkind. In beiden passiert fast dasselbe. Trotzdem ist
+          die eine eine Sage und die andere ein Märchen. Am Ende begründest du, welche welche ist.
+      - type: true-false
+        id: zr-riese
+        text: Weil in beiden Texten ein Riese vorkommt, kann man sie daran nicht unterscheiden.
+        answer: true
+        explanation: Riesen gibt es im Märchen und in der Sage. Du brauchst ein Merkmal, das nur eine der beiden Textarten hat.
+  - type: section
+    id: text
+    title: Die beiden Texte
+    blocks:
+      - type: text
+        text: |
+          **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Ein paar Wörter sind alt: „bestellt ward“
+          heißt „bestellt wurde“, „spreitete aus“ heißt „breitete aus“, „droben“ heißt „oben“, „ich leid’s nicht“ heißt
+          „ich dulde es nicht“.
+      - type: vue-component
+        id: zr-lesen-a
+        component: TextReader
+        props:
+          id: das-riesen-spielzeug
+          name: "Text A: Das Riesen-Spielzeug, Sage der Brüder Grimm"
+          categories:
+            - { id: ort-zeit, name: Ort und Zeit }
+            - { id: figuren, name: Figuren }
+            - { id: wunderbares, name: Übernatürliches }
+            - { id: wahrheit, name: Will wahr sein }
+          text: { file: das-riesen-spielzeug }
+          credit: { file: das-riesen-spielzeug, as: credit }
+        nojs: { file: das-riesen-spielzeug }
+      - type: text
+        text: "**Text B** ist für diese App geschrieben."
+      - type: vue-component
+        id: zr-lesen-b
+        component: TextReader
+        props:
+          id: das-riesenkind
+          name: "Text B: Das Riesenkind, für diese App geschrieben"
+          categories:
+            - { id: anfang-schluss, name: Anfang und Schluss }
+            - { id: ort-zeit, name: Ort und Zeit }
+            - { id: wunderbares, name: Wunderbares }
+            - { id: zahlen, name: Zahlen }
+          text: { file: das-riesenkind }
+          credit: { file: das-riesenkind, as: credit }
+        nojs: { file: das-riesenkind }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Markiere in Text A die Signale der Sage.
+      - type: vue-component
+        id: zr-sage-markieren
+        component: MarkingExercise
+        props:
+          text: { file: das-riesen-spielzeug }
+          credit: { file: das-riesen-spielzeug, as: credit }
+          tasks:
+            - task: Markiere die beiden Stellen, die echte Orte nennen.
+              category: Echter Ort
+              passages:
+                - Im Elsass auf der Burg Nideck
+                - kam bis fast nach Haslach
+            - task: Markiere die Stelle, die sagt, wann es geschehen ist.
+              category: Zeit
+              passages:
+                - waren die Ritter vorzeiten große Riesen
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Im Elsass auf der Burg Nideck }
+                - { quote: kam bis fast nach Haslach }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Im Elsass auf der Burg Nideck }
+      - type: text
+        text: Markiere in Text B die Signale des Märchens.
+      - type: vue-component
+        id: zr-maerchen-markieren
+        component: MarkingExercise
+        props:
+          text: { file: das-riesenkind }
+          credit: { file: das-riesenkind, as: credit }
+          tasks:
+            - task: Markiere den Anfang und den Schluss, die typisch für ein Märchen sind.
+              category: Märchenformel
+              passages:
+                - Es war einmal ein Riesenkind
+                - Und wenn sie nicht gestorben sind, so leben sie noch heute
+            - task: Markiere das Wunderbare, das es in Text A nicht gibt.
+              category: Wunderbares
+              passages:
+                - einen goldenen Pflug, der von selbst über jedes Feld fuhr
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Es war einmal ein Riesenkind }
+                - { quote: "Und wenn sie nicht gestorben sind, so leben sie noch heute" }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: stieg es hinab ins Tal }
+      - type: single-choice
+        id: zr-welcher
+        text: Welcher Text ist die Sage?
+        options:
+          - text: Text A, weil er echte Orte nennt und erzählt, als sei es wirklich geschehen.
+            correct: true
+            info: Die Burg Nideck im Elsass und Haslach gibt es wirklich. Text B nennt keinen einzigen Ort.
+          - text: Text B, weil er mit einem Zauberpflug wunderbarer ist.
+            correct: false
+            info: Mehr Wunder macht einen Text nicht zur Sage. Übernatürliches gibt es in beiden Textarten.
+          - text: Text A, weil darin ein Riese vorkommt.
+            correct: false
+            info: Riesen kommen in beiden Texten vor. Der Riese entscheidet nicht.
+        explanation: Den Unterschied macht der echte Ort. Dazu kommen in Text B die Märchenformeln am Anfang und am Schluss.
+      - type: open-task
+        id: zr-begruenden
+        task: Begründe in zwei bis drei Sätzen, welcher der beiden Texte die Sage und welcher das Märchen ist. Nenne für jeden Text eine Stelle.
+        points:
+          - text: Text A ist die Sage, denn er nennt echte Orte wie die Burg Nideck im Elsass oder Haslach.
+            source: /sage/steckbrief-sage/#steckbrief
+          - text: Text B ist das Märchen, denn er beginnt mit „Es war einmal“ und endet mit „Und wenn sie nicht gestorben sind …“.
+            source: /maerchen/steckbrief-maerchen/#steckbrief
+          - text: Das Übernatürliche, der Riese, kommt in beiden vor und entscheidet deshalb nicht.
+            source: /sage/maerchen-oder-sage/#vergleich
+          - text: Ich habe ganze Sätze mit „weil“ oder „denn“ geschrieben.
+            kind: form
+        solution: |
+          Text A ist eine Sage, weil er echte Orte nennt: die Burg Nideck im Elsass und Haslach. Er erzählt so, als sei
+          es vorzeiten wirklich geschehen. Text B ist ein Märchen, denn er beginnt mit „Es war einmal“ und endet mit
+          „Und wenn sie nicht gestorben sind, so leben sie noch heute“. Dass ein Riese vorkommt, hilft nicht beim
+          Unterscheiden, denn den gibt es in beiden.
+      - type: text
+        text: Du kannst jetzt eine Sage von einem Märchen unterscheiden und deine Entscheidung begründen. Im nächsten Kapitel lernst du eine ganz andere Textart kennen, in der Tiere sprechen, die Fabel.
