@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -135,8 +135,9 @@ Der Creator wird hier vom Orchestrator vertreten; die Antworten stehen im Bauauf
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Schnitt, Seiten und Felder einverstanden; id-Liste in den Plan; statt Hase und Igel (Grimm KHM 187) Der Hase und die Schildkröte (Äsop); guess-Entscheidungen in Ordnung; Daten in src/data als Props, Texte über Props; Musterseite steckbrief-maerchen: ja.
 
 ### Content method
 
@@ -189,6 +190,19 @@ Wiederholung `handlung-erschliessen` vor Kapitel 3 nicht als zweite Seite: Die S
 - `zwei-riesen`: Einstieg: Welcher Riese ist „echt“? · zwei Texte lesen, markieren, begründen · Ergebnis: Begründung · Ausblick Fabel
 - `steckbrief-fabel`, `handlungstreppe`, `die-lehre`: Tiere → Treppe → Lehre, Ergebnis jeweils Steckbrief, Treppe, eigener Lehrsatz
 - `luegengeschichte`, `vorlage-aendern`, `eigene-geschichte`: Steckbrief → Kurve → Plan und Text, Ergebnis: eigene Geschichte, Rückblick auf alle vier Steckbriefe.
+
+**Merkmal-`id`s des Steckbriefs (gleiche `id` = dieselbe Frage, Wert je Gattung eigen):**
+- `anfang-schluss` – Wie fängt es an, wie hört es auf? (Märchen: feste Formeln „Es war einmal“, „und wenn sie nicht gestorben sind …“)
+- `ort-zeit` – Wann und wo spielt es? (Märchen und Fabel: kaum oder kein genauer Ort und keine genaue Zeit; Sage: ein echter Ort, oft eine Zeit)
+- `figuren` – Wer handelt? (Märchen: feste Rollen, Gut und Böse; Sage: Menschen und übernatürliche Wesen; Fabel: Tiere, die wie Menschen sprechen und handeln)
+- `wunderbares` – Was ist wunderbar? (Übernatürliches, Zauber, sprechende Dinge und Tiere)
+- `zahlen` – Welche Zahlen und Wiederholungen gibt es? (oft 3, 7, 12; Dinge geschehen dreimal)
+- `wahrheit` – Will die Geschichte wahr sein? (Sage: ja, mit Beweis „noch heute …“; Lügengeschichte: beteuert die Wahrheit, obwohl sie unmöglich ist)
+- `handlung` – Wie läuft die Handlung ab? (Fabel: kurz, Rede und Gegenrede, Ausgangslage, Aktion, Reaktion, Ergebnis)
+- `lehre` – Was lehrt die Geschichte? (Fabel: eine Lehre, oft am Ende ausgesprochen)
+- `erzaehler` – Wer erzählt? (Lügengeschichte: oft ein Ich-Erzähler, der selbst dabei war)
+- `uebertreibung` – Wie wird übertrieben? (Lügengeschichte: die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem)
+- `anfang` – Wie fängt es an? (Lügengeschichte: glaubwürdig, alltäglich)
 
 **Neues Kapitel ergänzen:** Gattung als Datensatz in `steckbriefe.yaml` (Merkmal-`id`s bleiben), Karten in den Vorrat, Seite nach dem Muster `steckbrief-maerchen`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
