@@ -1,7 +1,7 @@
 # Der Vorrat der Karten für den Steckbrief (K-06). Jede Karte nennt, welches Merkmal welcher Gattung sie zeigt, mit
 # einem Satz für die Rückmeldung (grund), der das verräterische Wort nennt. Passt eine Karte zu mehreren Merkmalen,
-# stehen alle da; check nimmt jedes an. Die Textstellen sind für diese App geschrieben (CC BY 4.0) oder kurze Zitate
-# aus den Kinder- und Hausmärchen der Brüder Grimm, Ausgabe 1857 (gemeinfrei, Rechtschreibung angepasst).
+# stehen alle da; check nimmt jedes an. Die Textstellen sind für diese App geschrieben (CC BY 4.0), frei nach
+# typischen Wendungen der Kinder- und Hausmärchen der Brüder Grimm; es sind keine wörtlichen Zitate.
 
 # Märchen: Anfang und Schluss
 - id: m-es-war-einmal
@@ -13,6 +13,9 @@
     - gattung: maerchen
       merkmal: ort-zeit
       grund: "„Es war einmal“ sagt nur: irgendwann. Eine genaue Zeit fehlt."
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„eine arme Müllerstochter“: Arme Leute sind typische Märchenfiguren."
 - id: m-nicht-gestorben
   text: … und wenn sie nicht gestorben sind, so leben sie noch heute.
   zeigt:
@@ -34,6 +37,12 @@
     - gattung: maerchen
       merkmal: anfang-schluss
       grund: "„In alten Zeiten …“ ist ein Märchenanfang wie „Es war einmal“."
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„als das Wünschen noch geholfen hat“: Wünsche gehen in Erfüllung. Das ist wunderbar."
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„lebte ein König“: Könige und Königskinder sind typische Märchenfiguren."
 # Märchen: Ort und Zeit
 - id: m-dunkler-wald
   text: Mitten in einem großen, dunklen Wald stand ein kleines Haus.
@@ -59,6 +68,15 @@
     - gattung: maerchen
       merkmal: zahlen
       grund: "„sieben Berge“ und „sieben Zwerge“: Die Sieben ist eine Märchenzahl."
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„bei den sieben Zwergen“: Zwerge sind typische Märchenfiguren."
+- id: m-hinter-dem-meer
+  text: Das Schloss lag weit, weit weg, hinter einem großen Wasser.
+  zeigt:
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„weit, weit weg“: Wo genau das Schloss liegt, sagt das Märchen nicht."
 # Märchen: Figuren
 - id: m-stiefmutter
   text: Die böse Stiefmutter konnte das fleißige Mädchen nicht leiden.
@@ -84,6 +102,9 @@
     - gattung: maerchen
       merkmal: figuren
       grund: "„ein kleines graues Männlein“ ist ein Helfer, wie er in vielen Märchen vorkommt."
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„ein kleines graues Männlein“ ist oft ein Zauberwesen, das plötzlich auftaucht und hilft."
 - id: m-hexe
   text: Die Hexe wohnte in einem Häuschen aus Brot und Zucker.
   zeigt:
@@ -92,7 +113,7 @@
       grund: "„die Hexe“ ist die böse Gegenspielerin, eine feste Märchenfigur."
     - gattung: maerchen
       merkmal: wunderbares
-      grund: "„ein Häuschen aus Brot und Zucker“ gibt es nur im Märchen."
+      grund: "„die Hexe“ kann zaubern. Zauberei ist wunderbar."
 # Märchen: Wunderbares
 - id: m-spieglein
   text: "Spieglein, Spieglein an der Wand, wer ist die Schönste im ganzen Land?"
@@ -100,6 +121,9 @@
     - gattung: maerchen
       merkmal: wunderbares
       grund: "Der Spiegel antwortet. Ein sprechender Spiegel ist wunderbar."
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„Spieglein, Spieglein“: Das Wort wird wiederholt, und der Spruch kehrt im Märchen immer wieder."
 - id: m-frosch
   text: Da streckte ein Frosch seinen dicken Kopf aus dem Wasser und sprach …
   zeigt:
@@ -107,36 +131,24 @@
       merkmal: wunderbares
       grund: "„ein Frosch … sprach“: Im Märchen können Tiere sprechen."
 - id: m-tischlein
-  text: "Sie sagte: „Tischlein, deck dich!“, und schon stand das Essen da."
+  text: "Sie sagte: ‚Tischlein, deck dich!‘, und schon stand das Essen da."
   zeigt:
     - gattung: maerchen
       merkmal: wunderbares
       grund: "„Tischlein, deck dich!“ ist ein Zauberspruch, und er wirkt."
-- id: m-toaster
-  text: Es war einmal ein Toaster, der konnte drei Wünsche erfüllen.
-  zeigt:
-    - gattung: maerchen
-      merkmal: wunderbares
-      grund: "Ein Toaster, der „drei Wünsche erfüllen“ kann, ist Zauberei, wenn auch eine lustige."
-    - gattung: maerchen
-      merkmal: anfang-schluss
-      grund: "„Es war einmal“ ist der Märchenanfang, auch bei einem Toaster."
-    - gattung: maerchen
-      merkmal: zahlen
-      grund: "„drei Wünsche“: Die Drei ist die häufigste Märchenzahl."
-- id: m-goldene-kugel
-  text: Die Königstochter weinte, da verwandelte sich der Frosch in einen Prinzen.
+- id: m-verwandlung
+  text: Kaum berührte sie den Ring, da verwandelte sich der Rabe in einen Menschen.
   zeigt:
     - gattung: maerchen
       merkmal: wunderbares
       grund: "„verwandelte sich“: Eine Verwandlung durch Zauber ist wunderbar."
 # Märchen: Zahlen und Wiederholungen
 - id: m-drei-aufgaben
-  text: Der König stellte ihm drei schwere Aufgaben.
+  text: Drei schwere Aufgaben musste er lösen.
   zeigt:
     - gattung: maerchen
       merkmal: zahlen
-      grund: "„drei schwere Aufgaben“: Im Märchen kommt oft alles dreimal."
+      grund: "„Drei schwere Aufgaben“: Im Märchen kommt oft alles dreimal."
 - id: m-dreimal-klopfen
   text: Am ersten Abend kam er mit Silber heim, am zweiten mit Gold, am dritten mit Edelsteinen.
   zeigt:
@@ -144,11 +156,11 @@
       merkmal: zahlen
       grund: "„am ersten, am zweiten, am dritten“: Dasselbe geschieht dreimal, und jedes Mal wird es mehr."
 - id: m-zwoelf-brueder
-  text: Die zwölf Brüder zogen hinaus in die weite Welt.
+  text: Die Königin hatte zwölf Söhne.
   zeigt:
     - gattung: maerchen
       merkmal: zahlen
-      grund: "„zwölf Brüder“: Auch die Zwölf ist eine Märchenzahl."
+      grund: "„zwölf Söhne“: Auch die Zwölf ist eine Märchenzahl."
     - gattung: maerchen
       merkmal: figuren
-      grund: "„die zwölf Brüder“ sind die Figuren, die hier handeln."
+      grund: "„Die Königin“ und ihre Söhne sind typische Märchenfiguren."

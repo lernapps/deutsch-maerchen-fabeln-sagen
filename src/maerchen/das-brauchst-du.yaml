@@ -16,16 +16,16 @@ blocks:
       spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
       ihnen zu Feldern.
   - type: self-test
-    question: "Lea findet am Samstag im Keller eine alte Kiste. Sie sucht den Schlüssel, findet ihn im Blumentopf und öffnet die Kiste. Was ist der Höhepunkt?"
+    question: "Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle sie zusammen an. Wo ist der Höhepunkt?"
     options:
-      - text: Lea öffnet die Kiste.
+      - text: Mit einem Ruck springt der Deckel auf.
         correct: true
-        info: Hier entscheidet sich, ob Lea erfährt, was in der Kiste ist. Danach ist die Spannung vorbei.
-      - text: Lea findet die Kiste im Keller.
+        info: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach löst sich alles.
+      - text: Lea findet im Keller eine alte Kiste.
         correct: false
-        info: Das ist der Anfang. Hier fängt das Problem erst an.
-      - text: Es ist Samstag.
+        info: Das ist der Anfang. Hier taucht das Problem erst auf.
+      - text: Abends schauen alle die Fotos an.
         correct: false
-        info: Das ist die Zeit, kein Handlungsschritt.
-    right: Genau. Ort, Zeit, Figuren und Höhepunkt findest du schon sicher.
-    wrong: Lies die Fragen oben noch einmal und such die Stelle, an der sich alles entscheidet.
+        info: Das ist der Schluss. Die Spannung ist schon vorbei. Der Höhepunkt ist nicht das Ende.
+    right: Genau. Den Höhepunkt findest du schon sicher.
+    wrong: Such die Stelle, an der sich entscheidet, wie es ausgeht. Danach wird es ruhiger.

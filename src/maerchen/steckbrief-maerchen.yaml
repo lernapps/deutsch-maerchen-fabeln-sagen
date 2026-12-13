@@ -24,18 +24,18 @@ blocks:
           jetzt kommt. Woran merkst du das?
       - type: single-choice
         id: sm-toaster
-        text: "Welche Art von Geschichte fängt so an: „Es war einmal ein Toaster, der konnte drei Wünsche erfüllen“?"
+        text: Welcher dieser Anfänge gehört zu einem Märchen?
         options:
-          - text: ein Märchen
+          - text: "„Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“"
             correct: true
-            info: "„Es war einmal“, Zauberei und die Zahl Drei: Das sind gleich drei Merkmale des Märchens."
-          - text: ein Bericht
+            info: "„Vor Zeiten“ sagt nur: irgendwann. Dazu kommen drei Söhne, und die Drei ist eine Märchenzahl."
+          - text: "„Am Dienstag besuchte die Klasse 5b das Rathaus.“"
             correct: false
-            info: Ein Bericht erzählt sachlich, was wirklich passiert ist. Ein Toaster, der Wünsche erfüllt, passiert nicht wirklich.
-          - text: eine Gebrauchsanweisung
+            info: Hier stehen ein genauer Tag und ein echter Ort. So beginnt ein Bericht, der sachlich über etwas Wirkliches informiert.
+          - text: "„Igel fressen vor allem Käfer, Würmer und Schnecken.“"
             correct: false
-            info: Eine Gebrauchsanweisung erklärt, wie man einen Toaster bedient. Sie erzählt keine Geschichte.
-        explanation: Der Satz ist ein Märchenanfang, auch wenn ein Toaster darin vorkommt. Auf dieser Seite lernst du, an welchen Merkmalen du ein Märchen erkennst.
+            info: Dieser Satz informiert über Tiere, wie in einem Sachbuch. Er erzählt keine Geschichte.
+        explanation: "Ein Märchen spielt irgendwann und irgendwo, und es hat seine eigenen Zahlen. Beim Toaster oben hast du es sofort gemerkt: „Es war einmal“, Zauberei und die Drei. Auf dieser Seite lernst du alle Merkmale kennen."
   - type: section
     id: steckbrief
     title: Der Steckbrief
@@ -106,73 +106,82 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                {
-                  m-stiefmutter: figuren,
-                  m-frosch: wunderbares,
-                  m-dreimal-klopfen: zahlen,
-                  m-dunkler-wald: ort-zeit,
-                  m-als-wuenschen: anfang-schluss,
-                  m-hochzeit: anfang-schluss,
-                }
+                m-zwei-toechter: figuren
+                m-frosch: wunderbares
+                m-dreimal-klopfen: zahlen
+                m-hinter-dem-meer: ort-zeit
+                m-als-wuenschen: wunderbares
+                m-hochzeit: anfang-schluss
           rejected:
             - seed: 1
               answer:
-                {
-                  m-stiefmutter: figuren,
-                  m-frosch: wunderbares,
-                  m-dreimal-klopfen: zahlen,
-                  m-dunkler-wald: ort-zeit,
-                  m-als-wuenschen: ort-zeit,
-                  m-hochzeit: wunderbares,
-                }
+                m-zwei-toechter: figuren
+                m-frosch: wunderbares
+                m-dreimal-klopfen: zahlen
+                m-hinter-dem-meer: figuren
+                m-als-wuenschen: ort-zeit
+                m-hochzeit: wunderbares
       - type: matching
         id: sm-zuordnen
-        text: Welche Frage des Steckbriefs beantwortet jede Textstelle?
+        text: Welche Frage des Steckbriefs beantwortet jede Textstelle am deutlichsten?
         pairs:
-          - left: "„… und wenn sie nicht gestorben sind, so leben sie noch heute.“"
+          - left: "„Und sie lebten zufrieden bis an ihr Ende.“"
             right: Wie fängt es an, wie hört es auf?
-          - left: "„Mitten in einem großen, dunklen Wald stand ein kleines Haus.“"
+          - left: "„Er wanderte lange durch einen finsteren Tannenwald.“"
             right: Wann und wo spielt es?
-          - left: "„Da streckte ein Frosch seinen dicken Kopf aus dem Wasser und sprach …“"
+          - left: "„Die faule Schwester wollte nur Gold und keine Arbeit.“"
+            right: Wer handelt?
+          - left: "„Da fing der Baum an zu sprechen.“"
             right: Was ist wunderbar?
-          - left: "„Der König stellte ihm drei schwere Aufgaben.“"
+          - left: "„Dreimal fragte sie, dreimal schwieg er.“"
             right: Welche Zahlen und Wiederholungen gibt es?
-        explanation: "Das verräterische Wort ist jedes Mal ein anderes: die Schlussformel „so leben sie noch heute“, der namenlose „dunkle Wald“, der Frosch, der „sprach“, und die „drei“ Aufgaben."
+        explanation: "Das verräterische Wort ist jedes Mal ein anderes: der Schluss „bis an ihr Ende“, der namenlose „finstere Tannenwald“, die „faule Schwester“ als böse Figur, der Baum, der „sprechen“ kann, und das „dreimal“."
+      - type: single-choice
+        id: sm-fehler
+        text: "Tim legt „Mitten in einem großen, dunklen Wald stand ein kleines Haus“ auf das Feld „Wer handelt?“, weil ein Haus darin vorkommt. Was hat er übersehen?"
+        options:
+          - text: Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt.
+            correct: true
+            info: "Handeln können nur Figuren. „In einem großen, dunklen Wald“ beantwortet die Frage „Wann und wo spielt es?“."
+          - text: Ein Haus im Wald ist wunderbar, darum gehört es zu „Was ist wunderbar?“.
+            correct: false
+            info: Ein Haus im Wald gibt es auch in Wirklichkeit. Ungewöhnlich ist noch nicht wunderbar. Wunderbar ist Zauberei.
+          - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an?“.
+            correct: false
+            info: Ein Märchenanfang hat eine feste Formel wie „Es war einmal“. Die fehlt hier.
+        explanation: Such immer das Wort, das die Frage beantwortet. Hier ist es „in einem großen, dunklen Wald“, ein Ort ohne Namen.
       - type: true-false
         id: sm-echter-ort
-        text: "Ein Märchen nennt meistens einen echten Ort, zum Beispiel „in Köln am Rhein“."
-        answer: false
-        explanation: Ein Märchen spielt irgendwo, etwa „in einem fernen Königreich“ oder „in einem dunklen Wald“. Einen echten Ort, den du auf der Karte findest, nennt es fast nie.
-      - type: multiple-choice
+        text: "Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen."
+        answer: true
+        explanation: "Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Die anderen Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen, und es sind vier Tiere, die zusammenhalten. Ein einzelnes Merkmal entscheidet nicht allein."
+      - type: single-choice
         id: sm-zahlen
-        text: Welche Zahlen kommen in Märchen besonders oft vor?
+        text: "Der älteste Sohn und der zweite Sohn sind unfreundlich zu dem grauen Männlein und kommen nicht weiter. Jetzt zieht der jüngste Sohn los. Was passiert wahrscheinlich?"
         options:
-          - text: "3"
+          - text: Er ist freundlich zu dem Männlein, bekommt Hilfe und schafft es.
             correct: true
-            info: Drei Brüder, drei Wünsche, drei Aufgaben. Die Drei ist die häufigste Märchenzahl.
-          - text: "7"
-            correct: true
-            info: Sieben Zwerge, sieben Berge, sieben Raben. Auch die Sieben ist eine Märchenzahl.
-          - text: "12"
-            correct: true
-            info: Zwölf Brüder, zwölf tanzende Prinzessinnen. Auch die Zwölf kommt oft vor.
-          - text: "5"
+            info: "Im Märchen geschieht vieles dreimal, und beim dritten Mal ändert sich etwas. Das Gute wird belohnt."
+          - text: Er ist auch unfreundlich und kommt auch nicht weiter.
             correct: false
-            info: Die Fünf ist keine typische Märchenzahl. Sie kommt in Märchen selten vor.
-        explanation: Die Zahlen 3, 7 und 12 kehren in vielen Märchen wieder. Am häufigsten ist die Drei, denn vieles geschieht dreimal.
+            info: "Dann wäre die Geschichte hier zu Ende. Im Märchen bringt meist das dritte Mal die Wende."
+          - text: Er bleibt lieber zu Hause.
+            correct: false
+            info: "Dann hätte das Märchen keinen Helden. Der jüngste Sohn ist oft gerade der, der es schafft."
+        explanation: Zwei Felder helfen dir beim Vorhersagen. Bei den Zahlen geschieht vieles dreimal. Bei den Figuren wird das Gute belohnt.
       - type: single-choice
         id: sm-wunderbar
         text: "Welche Textstelle gehört in das Feld „Was ist wunderbar?“?"
         options:
-          - text: "„Sie sagte: ‚Tischlein, deck dich!‘, und schon stand das Essen da.“"
+          - text: "„Kaum berührte sie den Ring, da verwandelte sich der Rabe in einen Menschen.“"
             correct: true
-            info: Ein Zauberspruch, der wirkt. Das ist wunderbar.
-          - text: "„Es war einmal eine arme Müllerstochter …“"
+            info: Eine Verwandlung durch Zauber gibt es nur im Märchen. Das ist wunderbar.
+          - text: "„Der Prinz ritt viele Tage lang durch den Wald.“"
             correct: false
-            info: Das ist ein Märchenanfang. Gezaubert wird hier noch nicht.
-          - text: "„Die böse Stiefmutter konnte das fleißige Mädchen nicht leiden.“"
+            info: Ein langer Ritt ist anstrengend, aber er ist möglich. Ungewöhnlich ist noch nicht wunderbar.
+          - text: "„Die Bäckerin backte einen Kuchen, so groß wie ein Wagenrad.“"
             correct: false
-            info: Hier geht es um die Figuren, Gut und Böse. Zauberei kommt nicht vor.
-        explanation: Wunderbar ist alles, was in Wirklichkeit nicht geht, aber im Märchen selbstverständlich ist, etwa ein Tisch, der sich selbst deckt.
+            info: Ein sehr großer Kuchen ist erstaunlich, aber kein Zauber. Wunderbar ist, was in Wirklichkeit gar nicht geht.
+        explanation: Wunderbar ist alles, was in Wirklichkeit nicht geht, im Märchen aber selbstverständlich ist, etwa ein Rabe, der zum Menschen wird.
       - type: text
         text: Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust du dir die Figuren genauer an. Wer ist der Held, wer der Gegenspieler, und wer hilft?
