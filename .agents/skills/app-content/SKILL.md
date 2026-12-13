@@ -5,59 +5,114 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Märchen, Fabeln, Sagen“ (Deutsch, Muttersprache), Bauauftrag lernapps/apps#1490 (E15 im Überblick
+lernapps/apps#488). Format 2, Einheiten-App `subject: deutsch`. Nur Deutsch. Keine Klassenstufe in Titeln und Texten
+(Regeln des Epics #488, Nachtrag 1).
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Richtstufe 5-6 (Gymnasium, Deutsch als Muttersprache). Orientierung: Lernlandkarte Deutsch
+  (`https://lernapps.net/apps/map/deutsch.json`) und die Lehrplan-Recherche `.vibe/research-deutsch.md` in
+  lernapps/apps (KMK-Bildungsstandards 4.4 „epische Kleinformen“, 4.2 „produktive Schreibformen“; Lehrpläne mit
+  Märchen Jg. 5, Fabel und Sage Jg. 5/6, Erzählen nach literarischen Mustern Jg. 6). Die Karte gibt die Reihenfolge.
+- Kein eigenes Material des Creators; der Bauauftrag #1490 ist die Vorgabe.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel 1–3 Strang `texte-medien`, Kapitel 4 Strang `schreiben`. Jede Seite übt Bausteine eines Strangs.
+
+1. Kapitel `maerchen` – `maerchen`: „Ich kann typische Merkmale von Märchen nennen und an einem Märchen zeigen.“
+   Seiten: `das-brauchst-du` (recap `deutsch/handlung-erschliessen`), `steckbrief-maerchen`, `figuren-im-maerchen`,
+   `ein-maerchen-lesen`.
+2. Kapitel `sage` – `sage`: „Ich kann Merkmale einer Sage nennen und sie von einem Märchen unterscheiden.“
+   Seiten: `steckbrief-sage`, `maerchen-oder-sage`, `zwei-riesen`.
+3. Kapitel `fabel` – `fabel`: „Ich kann Merkmale einer Fabel nennen und ihre Lehre formulieren.“
+   Seiten: `steckbrief-fabel`, `handlungstreppe`, `die-lehre`. Kapitel 3 verweist für „Handlung erschließen“ auf die
+   Wiederholung in Kapitel 1 (keine zweite Wiederholungsseite).
+4. Kapitel `nach-muster-schreiben` – `nach-textmuster-schreiben`: „Ich kann nach dem Muster einer Fabel oder
+   Lügengeschichte selbst eine Geschichte schreiben.“ Seiten: `das-brauchst-du` (recap
+   `deutsch/erzaehlung-aufbauen`), `luegengeschichte`, `vorlage-aendern`, `eigene-geschichte`.
+
+Die Übungs-`id`s je Seite stehen in den Seitendateien; jede Übungs-`id` beginnt mit dem Kürzel der Seite.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Seite: Abschnitt `einstieg` (eine erste Aufgabe oder Frage vor der Erklärung, die Seite löst sie auf), dann
+  ein bis zwei Abschnitte zum Inhalt (`steckbrief`, `figuren`, `text`, `vergleich`, `treppe`, `kurve`, `plan`), am Ende
+  `uebung` mit mindestens vier Übungen verschiedener Art, davon mindestens eine eingebaute Frage (Pflichtübung) und
+  höchstens drei Viertel Auswahlaufgaben. Ein Schlusssatz sagt, was als Nächstes kommt.
+- Höchstens 350 Wörter Lesetext und 350 Wörter in Aufgaben je Seite; ein Lesetext (annotierter Text) höchstens 600
+  Wörter.
+- Jede Seite hat `scope` (die App hat eine offene Aufgabe): was die Seite lehrt, damit der Tutor nur danach urteilt.
+- Wiederholungsseiten (`das-brauchst-du`) sind kurz, nennen den Baustein mit seinem Ich-Satz und haben keine neue
+  Sache.
+- Keine Rahmengeschichte, keine Figuren, die durch die App führen (Bauauftrag).
+- Der Steckbrief wächst: Märchen (Kap. 1), Märchen und Sage nebeneinander (Kap. 2), Fabel (Kap. 3), Fabel oder
+  Lügengeschichte als Bauplan (Kap. 4).
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Kinder werden mit „du“ angesprochen. Einfache Sprache: kurze Sätze, ein Gedanke je Satz.
+- Begriffe (überall gleich): Steckbrief, Merkmal, Feld, Textstelle, Gattung (erst ab Kap. 2 erklärt, sonst
+  „Textart“ vermeiden), Märchen, Sage, Fabel, Lügengeschichte, Lehre, Handlungstreppe, Stufe, Erzählkurve,
+  Einleitung, Spannungsaufbau, Höhepunkt, Schluss, Schreibfahrplan, Station, Held/Heldin, Gegenspieler, Helfer.
+- Fachwörter beim ersten Auftreten erklären und als `definition` ins Glossar: Märchen, Sage, Fabel, Lügengeschichte,
+  Lehre, Merkmal, Steckbrief, Gattung, Höhepunkt.
+- Rechtschreibung nach dem Amtlichen Regelwerk; gemeinfreie Texte in angepasster Schreibung, Wortlaut unverändert,
+  mit Hinweis „Rechtschreibung angepasst“.
+- Merkmal-`id`s des Steckbriefs (gleiche `id` = dieselbe Frage, Wert je Gattung eigen): `anfang-schluss`,
+  `ort-zeit`, `figuren`, `wunderbares`, `zahlen`, `wahrheit`, `handlung`, `lehre`, `erzaehler`, `uebertreibung`,
+  `anfang`. Bedeutung je `id` in `src/data/steckbriefe.yaml`. Merksätze sagen „oft“ oder „meist“, wo ein Merkmal nicht
+  immer gilt.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- **Textstelle → Merkmal:** Komponente `Steckbrief`, Modus `stelle-merkmal`, generiert aus dem Vorrat in
+  `src/data/steckbriefe.yaml` (Gattung fest je Block, Karten wechseln mit der Aufgabennummer). Dazu als Pflichtübung
+  eine `matching`-Frage (Textstelle → Frage des Feldes).
+- **Merkmal → Gattung:** `Steckbrief`, Modus `merkmal-gattung` (zwei Gattungen und „beide“); dazu `true-false` mit
+  Begründung im `explanation`.
+- **Figuren:** Rollen im Märchen als `matching` (Figur → Held/Gegenspieler/Helfer); `Figurenkarte` Modus `felder`
+  (Textstellen → Aussehen, Eigenschaften, Wünsche, Beziehungen) und `eigenschaft` (Tier der Fabel → Eigenschaft),
+  Daten `src/data/figuren.yaml`.
+- **Handlungstreppe mit Lehre:** `Handlungstreppe` Modus `lehre` auf festen Fabeln aus `src/data/fabeln.yaml`
+  (Stufen Ausgangslage, Aktion, Reaktion, Ergebnis; drei Lehren); dazu `ordering` und `single-choice` (Lehre), jede
+  falsche Lehre mit der Stelle, die ihr widerspricht.
+- **Belegen im ganzen Text:** `TextReader` zum Lesen, `MarkingExercise` (Plattform, `markingExercise`) mit Zitaten
+  (`passages`); fest.
+- **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml`), `Schreibfahrplan`
+  (`anzeigen`, `zuordnen`, Daten `src/data/schreibformen.yaml`), `open-task` mit 2–5 Punkten aus dem Steckbrief, jeder
+  mit `source` auf die Seite des Merkmals.
+- Rückmeldung sagt immer, warum: Frage des Feldes und Signalwort; das Merkmal, das den Unterschied macht; welche
+  Stufe aus welcher folgt; die Stelle, die der Lehre widerspricht.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Keine Bilder in der ersten Fassung außer den Komponenten (Steckbrief, Karten, Treppe, Kurve als SVG der
+  Komponente). Gattungen tragen Name, Rahmenmuster und Zeichen (Märchen ◆, Sage ▲, Fabel ●, Lügengeschichte ■), nie
+  nur Farbe. Farben nur aus den Variablen der Runtime.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernlandkarte Deutsch; Bauauftrag #1490; Überblick #488 und seine Regeln; Konzepte K-01, K-05, K-06, K-07, K-16
+  (Branch `konzepte/deutsch` von lernapps/app-templates, `docs/konzepte/`).
+- Texte, gemeinfrei, in `src/texts/*.md` mit `source` und `licence: gemeinfrei`: Grimm, Kinder- und Hausmärchen,
+  Ausgabe letzter Hand 1857 („Der süße Brei“); Grimm, Deutsche Sagen 1816 („Das Riesen-Spielzeug“); Bürger,
+  „Wunderbare Reisen … des Freyherrn von Münchhausen“ 1786. Quelle: Wikisource, Ausgabe genannt.
+- Für die App geschrieben, gekennzeichnet, `licence: CC-BY-4.0`: Fabeln nach Äsop (Fuchs und Rabe, Ameise und
+  Grille, Löwe und Maus, Hase und Schildkröte), das Riesenmärchen, alle Textstellen im Vorrat. Keine modernen
+  Übersetzungen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein auf der Karte finden (`deutsch.json`), Strang prüfen; nichts an der Karte ändern.
+2. Neue Gattung als Datensatz in `src/data/steckbriefe.yaml` (vorhandene Merkmal-`id`s wiederverwenden, neue nur
+   ergänzen), Karten in den Vorrat.
+3. Kapitelordner mit `chapter.yaml`, Seiten nach dem Muster `src/maerchen/steckbrief-maerchen.yaml`, in `app.yaml`
+   eintragen.
+4. Texte in `src/texts/` mit Quelle und Lizenz.
+5. `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- „Hase und Igel“ ist keine Fabel nach Äsop, sondern ein Märchen (Grimm KHM 187). Für Fabeln nur Stoffe nach Äsop.
