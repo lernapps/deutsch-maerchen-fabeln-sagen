@@ -414,7 +414,14 @@ function rolleSetzen(name: string, rolle: "haupt" | "neben"): void {
   gap: 0.5rem;
 }
 
-.treppe-wahl,
+.treppe-wahl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
 .treppe-feld,
 .treppe-figur {
   display: flex;

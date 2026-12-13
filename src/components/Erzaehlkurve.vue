@@ -152,8 +152,8 @@ function taste(e: KeyboardEvent): void {
     <svg class="kurve-bild" viewBox="0 0 400 120" aria-hidden="true" focusable="false">
       <path d="M 10 100 L 90 100 C 160 100 200 25 270 15 C 320 10 340 80 390 95" />
       <text x="50" y="92">1</text>
-      <text x="185" y="62">2</text>
-      <text x="270" y="38">3</text>
+      <text x="160" y="50">2</text>
+      <text x="262" y="40">3</text>
       <text x="365" y="80">4</text>
     </svg>
     <div class="kurve-vorrat" role="group" :aria-label="texte.vorrat">
