@@ -246,9 +246,9 @@ page, which a link. -->
 - [x] Kapitel 4 Schreiben: Wiederholung erzaehlung-aufbauen, luegengeschichte (Münchhausen-Episode, Kurve), vorlage-aendern, eigene-geschichte (Fahrplan, Steckbrief anzeigen, open-task mit Punkten aus dem Steckbrief)
 - [x] Jede gebaute Komponente und die Erweiterung lehre dem Orchestrator melden; Funde an Vorlage und Werkzeug melden
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.

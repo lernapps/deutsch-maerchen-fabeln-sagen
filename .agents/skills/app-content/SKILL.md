@@ -67,6 +67,14 @@ Die Übungs-`id`s je Seite stehen in den Seitendateien; jede Übungs-`id` beginn
 
 ## Exercise patterns
 
+Komponenten in `src/components/` (Herkunft im Dateikopf; K-05, K-06, K-07, K-01 zuerst hier gebaut, K-16 nur gewickelt):
+`Steckbrief` (+ `SteckbriefAnzeige`), `Figurenkarte`, `Handlungstreppe` (+ `HandlungstreppeAnzeige`), `Erzaehlkurve`,
+`Schreibfahrplan` (+ `SchreibfahrplanAnzeige`), `TextReader`, `MarkingExercise`; Hilfsmodul `Zufall.ts`. Eine Anzeige ist
+immer eine eigene Komponente, weil jede Komponente, die `answer` meldet, eine Übung ist. Alle Texte für Kinder kommen
+über Props (auch die Rückmeldungen als Vorlagen mit Platzhaltern), die Daten als `{ data: <name> }` aus `src/data/`.
+Die Aufgabe trägt, was `check` braucht (`richtig` je Karte). `examples` einer generierten Komponente hängen an der
+Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung = accepted, falsche Antwort = rejected).
+
 - **Textstelle → Merkmal:** Komponente `Steckbrief`, Modus `stelle-merkmal`, generiert aus dem Vorrat in
   `src/data/steckbriefe.yaml` (Gattung fest je Block, Karten wechseln mit der Aufgabennummer). Dazu als Pflichtübung
   eine `matching`-Frage (Textstelle → Frage des Feldes).
@@ -88,20 +96,24 @@ Die Übungs-`id`s je Seite stehen in den Seitendateien; jede Übungs-`id` beginn
 
 ## Figures
 
-- Keine Bilder in der ersten Fassung außer den Komponenten (Steckbrief, Karten, Treppe, Kurve als SVG der
-  Komponente). Gattungen tragen Name, Rahmenmuster und Zeichen (Märchen ◆, Sage ▲, Fabel ●, Lügengeschichte ■), nie
+- Keine Bilder außer den Komponenten (Steckbrief, Karten, Treppe, Kurve als SVG der Komponente, `aria-hidden`). Gattungen tragen Name, Rahmenmuster und Zeichen (Märchen ◆, Sage ▲, Fabel ●, Lügengeschichte ■), nie
   nur Farbe. Farben nur aus den Variablen der Runtime.
 
 ## Sources
 
 - Lernlandkarte Deutsch; Bauauftrag #1490; Überblick #488 und seine Regeln; Konzepte K-01, K-05, K-06, K-07, K-16
   (Branch `konzepte/deutsch` von lernapps/app-templates, `docs/konzepte/`).
-- Texte, gemeinfrei, in `src/texts/*.md` mit `source` und `licence: gemeinfrei`: Grimm, Kinder- und Hausmärchen,
-  Ausgabe letzter Hand 1857 („Der süße Brei“); Grimm, Deutsche Sagen 1816 („Das Riesen-Spielzeug“); Bürger,
-  „Wunderbare Reisen … des Freyherrn von Münchhausen“ 1786. Quelle: Wikisource, Ausgabe genannt.
-- Für die App geschrieben, gekennzeichnet, `licence: CC-BY-4.0`: Fabeln nach Äsop (Fuchs und Rabe, Ameise und
-  Grille, Löwe und Maus, Hase und Schildkröte), das Riesenmärchen, alle Textstellen im Vorrat. Keine modernen
+- Texte, gemeinfrei, in `src/texts/*.md` mit `source` und `licence: gemeinfrei`, Wortlaut unverändert, Rechtschreibung
+  und Zeichensetzung angepasst: `der-suesse-brei` (Grimm, Kinder- und Hausmärchen, Ausgabe letzter Hand 1857, Nr. 103),
+  `das-riesen-spielzeug` (Grimm, Deutsche Sagen, Band 1, 1816, Nr. 17). Quelle: Wikisource, Ausgabe genannt.
+- Für die App geschrieben, gekennzeichnet, `licence: CC-BY-4.0`: `das-riesenkind` (Märchen als Gegenstück zur Sage),
+  `fuchs-und-storch` (Fabel nach Äsop), `das-pferd-auf-dem-kirchturm` (Nacherzählung nach Bürgers Münchhausen 1786;
+  eine gemeinfreie Fassung war beim Bau nicht erreichbar), die Fabeln in `fabeln.yaml` (Fuchs und Rabe, Ameise und
+  Grille, Löwe und Maus, Hase und Schildkröte, nach Äsop), alle Karten und Textstellen in `src/data/`. Keine modernen
   Übersetzungen.
+- Datendateien: `steckbriefe.yaml` (Gattungen und Merkmale), `steckbrief-karten.yaml` (Vorrat; `art: merkmal` nur für den
+  Vergleich, nur Karten mit `unterschied` kommen in den Vergleich), `figuren.yaml`, `fabeln.yaml`, `erzaehlkurven.yaml`,
+  `erzaehlplaene.yaml`, `schreibformen.yaml`.
 
 ## Adding a chapter or round
 
@@ -114,5 +126,11 @@ Die Übungs-`id`s je Seite stehen in den Seitendateien; jede Übungs-`id` beginn
 5. `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
+
+- „Ungewöhnlich“ ist nicht „wunderbar“: Ein Haus aus Brot oder ein riesiger Kuchen ist kein Zauber (Fachprüfung der Musterseite).
+- Jede Karte muss genau zu den Feldern passen, die sie nennt; eine Stelle mit Figur und Zahl nennt beide Felder.
+- Karten sind keine Grimm-Zitate, wenn sie nicht wörtlich stimmen: als „für die App geschrieben“ kennzeichnen.
+- Im Zitat stehen halbe Anführungszeichen (‚…‘), § 94 des Regelwerks.
+- Texte mit Komma oder Fragezeichen in YAML-Flussschreibweise (`{ … }`) immer in Anführungszeichen setzen.
 
 - „Hase und Igel“ ist keine Fabel nach Äsop, sondern ein Märchen (Grimm KHM 187). Für Fabeln nur Stoffe nach Äsop.
