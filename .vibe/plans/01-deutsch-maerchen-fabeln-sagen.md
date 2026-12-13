@@ -234,8 +234,9 @@ page, which a link. -->
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: fachlicher Teil der Musterseite frei; andere Seiten erst, wenn der Mensch die Vorschau gesehen hat. Bis dahin Komponenten K-05, K-07, K-01 bauen; Anzeige als eigene Komponente <Name>Anzeige.vue; Aufgabe trägt, was check braucht.
 - [ ] Figurenkarte und Handlungstreppe (K-05) bauen: felder, eigenschaft, ordnen mit Fuß und Höhepunkt, Anzeige, Erweiterung lehre; Daten figuren.yaml, fabeln.yaml; Tests
 - [ ] TextReader und MarkingExercise (K-16) als Hüllen; Texte Der süße Brei (Grimm 1857) und Das Riesenspielzeug (Grimm DS 1816), Rechtschreibung angepasst, Quelle geprüft
 - [ ] Kapitel 1 fertig: figuren-im-maerchen (Rollen als matching, Figurenkarte felder), ein-maerchen-lesen (Markierübung je Feld)
