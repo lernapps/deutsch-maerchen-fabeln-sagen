@@ -50,7 +50,7 @@ blocks:
           credit: { file: das-riesen-spielzeug, as: credit }
         nojs: { file: das-riesen-spielzeug }
       - type: text
-        text: "**Text B** ist für diese App geschrieben."
+        text: "**Text B** ist für diese App geschrieben. Achtung beim Schluss: „… so leben sie noch heute“ ist die Schlussformel des Märchens, kein Beweis. Ein Beweis der Sage zeigt auf etwas, das man heute noch sehen kann."
       - type: vue-component
         id: zr-lesen-b
         component: TextReader

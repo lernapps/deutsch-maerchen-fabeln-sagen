@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { accessible: 1, checks-pass: 3 }
 ---
@@ -72,6 +72,16 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
 - Erzählkurve Kirchturm: Anweisung „in der Reihenfolge, in der es geschieht“; Riesenfisch-Schluss ohne zweites Unmögliches; Planen-Lösung folgt der sinnvollen Reihenfolge der Daten.
 - Triviale Aufgaben ersetzt: Woran erkennt man Helfer oder Gegenspieler (statt „gut oder böse“), Wolf und Lamm (statt „echte Tiere“), Reaktion in einer Fabel finden, Hameln-Sage mit drei Signalen, Toms Fabel mit falscher Lehre, Pfau-Katze mit vertauschten Rollen.
 - Nicht geändert: Komma „armes frommes Mädchen“ (Wortlaut Grimm); Begriffe „Textart“, „Handlungstreppe“, „Erzählkurve“, „Schreibfahrplan“ (Lehrwerk- und Konzeptbegriffe des Epics); planen prüft nach K-07 nur Platz, Höhepunkt, Einleitung und Schluss.
+
+**Lernenden-Prüfung der ganzen App (Kind 5-6) und was geändert wurde** (geprüft auf dem Stand vor der Fachprüfung; „vorzeiten“, Fahrplankarten und „selbst erlebt“ waren schon behoben):
+- Begriffe vor ihrer Einführung: Feldnamen der Figurenkarte jetzt im Text; „Übernatürliches“ auf der Sage-Seite erklärt; „Erzählkurve“ und „Spannungsaufbau“ in der Wiederholung zu Kapitel 4 genannt; Fabel-Merksatz ohne „Ausgangslage, Aktion …“ (kommt erst auf der Treppe); Tier-Eigenschaften (Grille, Hase, Schildkröte) im Text; im Modus eigenschaft ist das gelehrte Wort immer unter den Angeboten.
+- Schlussformel „so leben sie noch heute“ jetzt im Märchen-Steckbrief; auf „Zwei Riesen“ der Hinweis, dass sie kein Sage-Beweis ist.
+- Vergleichskarten ohne Grundlage entfernt („erklärt den Namen“, „Ein Tier spricht“); „Sage endet traurig“ ersetzt.
+- „Ein Märchen lesen“: Schluss sagt jetzt, dass „Neue Aufgabe“ die übrigen Felder bringt; „Steigerung“ heißt „Wiederholung“; die Wunderbar-Aufgabe sagt genauer, was zu markieren ist.
+- Verweise nennen Kapitel beim Namen, nicht „Kapitel 1/3“; „Wann und wo“ überall gleich.
+- „Eine Vorlage ändern“: Satz, der Treppe und Kurve verbindet; Rabe und Pfau „eitel“; beim Planen sagt die Seite, was die App prüft und was nicht.
+- Quellzeile der eigenen Texte beginnt groß („Für diese App geschrieben“).
+- Nicht geändert, gemeldet an den Orchestrator: Richtig-falsch- und Zuordnungsaufgaben der Runtime sagen nach falscher Antwort nur „Lies noch einmal …“ (Runtime); die Auswahl des KI-Tutors ist bei 360 px etwas zu breit (Runtime); das Intro der App erscheint auf der ersten Seite noch einmal (Runtime); „planen“ prüft die Reihenfolge nicht (K-07).
 
 ## Explore
 
@@ -261,8 +271,8 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -274,7 +284,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.

@@ -2,3 +2,13 @@
 title: Nach einem Muster schreiben
 summary: Der Steckbrief wird zum Bauplan. Du lernst die Lügengeschichte kennen, änderst eine Fabel und schreibst selbst eine Fabel oder eine Lügengeschichte.
 pages: [das-brauchst-du, luegengeschichte, vorlage-aendern, eigene-geschichte]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nach-muster-schreiben/luegengeschichte/#lg-steckbrief
+        - /nach-muster-schreiben/luegengeschichte/#lg-kurve
+        - /nach-muster-schreiben/luegengeschichte/#lg-steigern
+    - exercises:
+        - /nach-muster-schreiben/vorlage-aendern/#va-fabel-kurve
+        - /nach-muster-schreiben/vorlage-aendern/#va-andere-lehre
+        - /nach-muster-schreiben/eigene-geschichte/#eg-zuordnen

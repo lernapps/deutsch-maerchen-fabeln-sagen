@@ -39,7 +39,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht Übernatürliches. Aber sie erzählt von einem
+          Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht etwas Wunderbares, man sagt auch
+          **Übernatürliches**: etwas, das nach den Gesetzen der Natur nicht möglich ist. Aber die Sage erzählt von einem
           Ort, den es wirklich gibt, und will wahr sein. Ihr Zeichen im Steckbrief ist ▲.
       - type: definition
         term: Sage

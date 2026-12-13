@@ -41,8 +41,8 @@ blocks:
       - type: text
         text: |
           Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, das Lamm schwach und
-          unschuldig. Viele Fabeln stammen von
+          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die Grille sorglos, der
+          Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Viele Fabeln stammen von
           dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
       - type: definition
         term: Fabel
@@ -61,7 +61,7 @@ blocks:
 
           - Wer handelt? Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft.
           - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“.
-          - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ausgangslage, Aktion, Reaktion, Ergebnis.
+          - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet.
           - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
       - type: note
         title: Merke

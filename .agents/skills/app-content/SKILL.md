@@ -123,7 +123,8 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
 3. Kapitelordner mit `chapter.yaml`, Seiten nach dem Muster `src/maerchen/steckbrief-maerchen.yaml`, in `app.yaml`
    eintragen.
 4. Texte in `src/texts/` mit Quelle und Lizenz.
-5. `npx --no -- lernapps check`, dann Commit.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` des Kapitels aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+6. `npx --no -- lernapps check`, dann Commit.
 
 ## Rules learned from mistakes
 

@@ -129,7 +129,10 @@ export function generate(seed: number, props: Props): Task {
   const h = handlungen[Math.floor(next() * handlungen.length)] ?? handlungen[0];
   const passend = h?.passend ?? [];
   // ein oder zwei passende Wörter, der Rest falsche, zusammen vier
-  const richtige = mischen(passend, next).slice(0, Math.min(passend.length, next() < 0.5 ? 1 : 2));
+  // das erste passende Wort ist das, das die Seite lehrt: Es ist immer dabei, dazu manchmal ein Synonym
+  const erstes = passend.slice(0, 1);
+  const weitere = next() < 0.5 ? mischen(passend.slice(1), next).slice(0, 1) : [];
+  const richtige = [...erstes, ...weitere];
   const falsche = mischen(h?.falsch ?? [], next).slice(0, 4 - richtige.length);
   return {
     modus: "eigenschaft",

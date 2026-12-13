@@ -1,6 +1,6 @@
 ---
 title: Das Pferd auf dem Kirchturm
-author: für diese App geschrieben
+author: Für diese App geschrieben
 year: 2026
 source: "Eigene Nacherzählung nach Gottfried August Bürger, „Wunderbare Reisen zu Wasser und zu Lande … des Freiherrn von Münchhausen“ (1786), für diese App geschrieben"
 licence: CC-BY-4.0

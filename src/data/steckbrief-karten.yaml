@@ -420,7 +420,7 @@
 - id: v-gutes-ende
   text: Am Ende wird das Gute belohnt, und alle leben glücklich.
   art: merkmal
-  unterschied: "Das glückliche Ende ist typisch für das Märchen. Eine Sage endet oft traurig oder unheimlich."
+  unterschied: "Das glückliche Ende ist typisch für das Märchen. Die Sage verspricht kein glückliches Ende, sie erzählt, was angeblich wirklich geschah."
   zeigt:
     - { gattung: maerchen, merkmal: anfang-schluss, grund: "glückliches Ende" }
 - id: v-es-war-einmal
@@ -447,15 +447,3 @@
   unterschied: "Menschen aus einer bestimmten Gegend sind typisch für die Sage. Märchenfiguren kommen von irgendwo."
   zeigt:
     - { gattung: sage, merkmal: figuren, grund: "Menschen aus der Gegend" }
-- id: v-tiere-sprechen
-  text: Ein Tier spricht mit einem Menschen.
-  art: merkmal
-  unterschied: "Sprechende Tiere gehören ins Märchen. In der Sage sind die übernatürlichen Wesen eher Geister, Riesen oder der Teufel."
-  zeigt:
-    - { gattung: maerchen, merkmal: wunderbares, grund: "Tiere sprechen" }
-- id: v-erklaert
-  text: Die Geschichte erklärt, woher ein Berg oder eine Burg ihren Namen hat.
-  art: merkmal
-  unterschied: "Viele Sagen erklären, woher ein Ort seinen Namen hat. Märchen tun das nicht, sie spielen ja nirgends Bestimmtes."
-  zeigt:
-    - { gattung: sage, merkmal: ort-zeit, grund: "ein bestimmter Ort" }

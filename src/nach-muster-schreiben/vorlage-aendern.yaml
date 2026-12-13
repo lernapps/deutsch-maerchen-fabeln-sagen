@@ -22,7 +22,7 @@ blocks:
         id: va-tiere
         text: Welches Tierpaar passt dafür am besten?
         options:
-          - text: Eine schlaue Katze, die einem stolzen Pfau seine Federn abschwatzen will.
+          - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
             correct: true
             info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
           - text: Zwei fleißige Bienen, die zusammen Honig sammeln.
@@ -44,6 +44,10 @@ blocks:
           Auch eine Fabel hat Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Aber alles ist sehr kurz. Die Kurve
           steigt steil an, und der Höhepunkt ist die **Pointe**: der überraschende Moment, in dem sich alles entscheidet.
           Danach kommt nur noch ein kurzer Schluss, oft mit der Lehre.
+
+          Die Handlungstreppe aus dem Kapitel Fabel zeigt die Schritte, die Kurve zeigt die Spannung. Beide passen
+          zusammen: Die Ausgangslage ist die Einleitung, die Aktion baut die Spannung auf, die Reaktion ist der
+          Höhepunkt, das Ergebnis ist der Schluss. Der Rabe, der gern gelobt wird, ist übrigens eitel.
       - type: definition
         term: Pointe
         explanation: Der überraschende Höhepunkt am Ende einer kurzen Geschichte, auf den alles hinausläuft.
@@ -100,7 +104,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Jetzt planst du selbst. Leg jedes Stichwort an die Stelle der Kurve, an der es in deiner Geschichte vorkommen soll. Es gibt viele gute Pläne.
+        text: Jetzt planst du selbst. Leg jedes Stichwort an die Stelle der Kurve, an der es in deiner Geschichte vorkommen soll. Es gibt viele gute Pläne. Die App prüft nur, ob jeder Teil der Kurve belegt ist und genau ein Stichwort am Höhepunkt liegt. Ob deine Reihenfolge eine gute Geschichte ergibt, prüfst du selbst.
       - type: vue-component
         id: va-planen
         component: Erzaehlkurve

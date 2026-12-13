@@ -6,7 +6,7 @@
   merkmale:
     - id: anfang-schluss
       frage: Wie fängt es an, wie hört es auf?
-      merksatz: "Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss."
+      merksatz: "Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, am Schluss ein glückliches Ende wie „… und wenn sie nicht gestorben sind, so leben sie noch heute“."
     - id: ort-zeit
       frage: Wann und wo spielt es?
       merksatz: Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit.
@@ -47,7 +47,7 @@
       merksatz: Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“.
     - id: handlung
       frage: Wie läuft die Handlung ab?
-      merksatz: "Kurz, oft mit Rede und Gegenrede: Ausgangslage, Aktion, Reaktion, Ergebnis."
+      merksatz: "Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet."
     - id: lehre
       frage: Was lehrt die Geschichte?
       merksatz: Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.

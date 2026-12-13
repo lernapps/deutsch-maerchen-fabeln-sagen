@@ -88,21 +88,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
+                v-kyffhaeuser: sage
                 v-fernes-koenigreich: maerchen
-                v-menschen-gegend: sage
-                v-es-war-einmal: maerchen
+                v-drei-aufgaben: maerchen
                 v-zauber: beide
-                v-tiere-sprechen: maerchen
-                v-will-wahr-sein: sage
+                v-noch-heute: sage
+                v-gutes-ende: maerchen
           rejected:
             - seed: 1
               answer:
-                v-fernes-koenigreich: beide
-                v-menschen-gegend: sage
-                v-es-war-einmal: maerchen
+                v-kyffhaeuser: maerchen
+                v-fernes-koenigreich: maerchen
+                v-drei-aufgaben: maerchen
                 v-zauber: beide
-                v-tiere-sprechen: maerchen
-                v-will-wahr-sein: sage
+                v-noch-heute: sage
+                v-gutes-ende: maerchen
       - type: multiple-choice
         id: ms-sage-merkmale
         text: "Lies: „In Hameln verschwanden im Jahr 1284 viele Kinder der Stadt. Bis heute darf in einer Gasse dort keine Musik gespielt werden.“ Welche Stellen zeigen, dass es eine Sage ist?"

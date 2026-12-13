@@ -1,6 +1,6 @@
 ---
 title: Der Fuchs und der Storch
-author: für diese App geschrieben
+author: Für diese App geschrieben
 year: 2026
 source: "Eigene Nacherzählung nach einer Fabel des Äsop, für diese App geschrieben"
 licence: CC-BY-4.0
