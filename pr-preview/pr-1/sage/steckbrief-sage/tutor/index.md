@@ -53,7 +53,8 @@ Einen Wassermann gibt es nicht. Trotzdem tut der Satz so, als könnte man nachse
 
 ### Der Steckbrief
 
-Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht Übernatürliches. Aber sie erzählt von einem
+Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht etwas Wunderbares, man sagt auch
+**Übernatürliches**: etwas, das nach den Gesetzen der Natur nicht möglich ist. Aber die Sage erzählt von einem
 Ort, den es wirklich gibt, und will wahr sein. Ihr Zeichen im Steckbrief ist ▲.
 
 - **Sage**: Eine alte Geschichte von einem echten Ort, in der etwas Übernatürliches geschieht. Sie wurde lange mündlich erzählt und will als wahr gelten.

@@ -54,15 +54,15 @@ Eine Schnecke, die spricht, und ein Rat, der auch für Menschen gilt.
 ### Der Steckbrief
 
 Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, das Lamm schwach und
-unschuldig. Viele Fabeln stammen von
+eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die Grille sorglos, der
+Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Viele Fabeln stammen von
 dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
 
 - **Fabel**: Eine kurze Geschichte, in der Tiere wie Menschen sprechen und handeln. Aus ihr kann man eine Lehre ziehen.
 
 - **Lehre**: Ein Rat oder eine Erkenntnis für Menschen, die aus der Handlung einer Fabel folgt. Ein anderes Wort dafür ist Moral.
 
-Interaktiv: **Fabel** - Wer handelt? Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft. - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“. - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ausgangslage, Aktion, Reaktion, Ergebnis. - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
+Interaktiv: **Fabel** - Wer handelt? Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft. - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“. - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet. - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
 
 **Merke: Merke**
 
@@ -149,41 +149,41 @@ Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Hand
   - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
 - Link zu Nummer n: `../?sf-eigenschaft=n&via=tutor#sf-eigenschaft`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - geizig - gnädig - listig → Lösung: großmütig oder gnädig
-  - Nr. 2: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - ehrlich - überheblich - leichtsinnig - fleißig → Lösung: leichtsinnig oder überheblich
-  - Nr. 3: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - geduldig - leichtsinnig - fleißig - übermütig → Lösung: leichtsinnig oder übermütig
-  - Nr. 4: Was sagt diese Handlung über die Schildkröte? Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist. - beharrlich - ängstlich - übermütig - faul → Lösung: beharrlich
-  - Nr. 5: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - fleißig - ängstlich - leichtsinnig - ehrlich → Lösung: leichtsinnig
-  - Nr. 6: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - geizig - großmütig - faul - ängstlich → Lösung: großmütig
-  - Nr. 7: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - schlau - listig - ehrlich - ängstlich → Lösung: listig oder schlau
-  - Nr. 8: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - ehrlich - schlau - gerissen - faul → Lösung: gerissen oder schlau
-  - Nr. 9: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - ängstlich - leichtsinnig - vorsorgend - arbeitsam → Lösung: arbeitsam oder vorsorgend
-  - Nr. 10: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - listig - gnädig - ängstlich - großmütig → Lösung: großmütig oder gnädig
-  - Nr. 11: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - ängstlich - großmütig - gnädig - listig → Lösung: großmütig oder gnädig
-  - Nr. 12: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - leichtsinnig - fleißig - eitel - ängstlich → Lösung: fleißig
-  - Nr. 13: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - gnädig - listig - faul - geizig → Lösung: gnädig
-  - Nr. 14: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - geizig - listig - ängstlich - sorglos → Lösung: sorglos
-  - Nr. 15: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - faul - leichtsinnig - ängstlich - arbeitsam → Lösung: arbeitsam
-  - Nr. 16: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - ängstlich - listig - großmütig - faul → Lösung: großmütig
-  - Nr. 17: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - leichtsinnig - fleißig - ängstlich - geduldig → Lösung: leichtsinnig
-  - Nr. 18: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - ängstlich - fleißig - geizig - sorglos → Lösung: sorglos
-  - Nr. 19: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - gerissen - listig - ängstlich - ehrlich → Lösung: listig oder gerissen
-  - Nr. 20: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - geduldig - leichtsinnig - ängstlich - ehrlich → Lösung: leichtsinnig
-  - Nr. 21: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - leichtsinnig - listig - ängstlich - fleißig → Lösung: leichtsinnig
-  - Nr. 22: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - faul - gnädig - listig - ängstlich → Lösung: gnädig
-  - Nr. 23: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - ängstlich - faul - gerissen - hilfsbereit → Lösung: gerissen
-  - Nr. 24: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - vorsorgend - arbeitsam - ängstlich - eitel → Lösung: vorsorgend oder arbeitsam
-  - Nr. 25: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - faul - großmütig - listig - gnädig → Lösung: großmütig oder gnädig
-  - Nr. 26: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - ängstlich - geizig - listig → Lösung: großmütig
-  - Nr. 27: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - fleißig - ängstlich - geizig - leichtsinnig → Lösung: leichtsinnig
-  - Nr. 28: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - leichtsinnig - ängstlich - listig - sorglos → Lösung: sorglos oder leichtsinnig
-  - Nr. 29: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - faul - eitel - leichtsinnig - vorsorgend → Lösung: vorsorgend
-  - Nr. 30: Was sagt diese Handlung über die Schildkröte? Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist. - geduldig - übermütig - ängstlich - listig → Lösung: geduldig
-  - Nr. 31: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - ehrlich - überheblich - geduldig - fleißig → Lösung: überheblich
-  - Nr. 32: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - leichtsinnig - sorglos - fleißig - listig → Lösung: leichtsinnig oder sorglos
-  - Nr. 33: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - faul - listig - ängstlich → Lösung: großmütig
-  - Nr. 34: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - geizig - faul - gnädig - listig → Lösung: gnädig
-  - Nr. 35: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - ängstlich - ehrlich - listig - faul → Lösung: listig
+  - Nr. 1: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - geizig - großmütig - listig - ängstlich → Lösung: großmütig
+  - Nr. 2: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - fleißig - übermütig - geduldig - überheblich → Lösung: übermütig oder überheblich
+  - Nr. 3: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - geduldig - leichtsinnig - fleißig - übermütig → Lösung: übermütig oder leichtsinnig
+  - Nr. 4: Was sagt diese Handlung über die Schildkröte? Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist. - ausdauernd - listig - geduldig - ängstlich → Lösung: ausdauernd oder geduldig
+  - Nr. 5: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - geduldig - übermütig - ehrlich - überheblich → Lösung: übermütig oder überheblich
+  - Nr. 6: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - geizig - listig - faul - großmütig → Lösung: großmütig
+  - Nr. 7: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - ehrlich - hilfsbereit - listig - faul → Lösung: listig
+  - Nr. 8: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - ehrlich - faul - schlau - listig → Lösung: listig oder schlau
+  - Nr. 9: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - ängstlich - vorsorgend - fleißig - faul → Lösung: fleißig oder vorsorgend
+  - Nr. 10: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - listig - ängstlich - geizig - großmütig → Lösung: großmütig
+  - Nr. 11: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - faul - geizig - ängstlich - großmütig → Lösung: großmütig
+  - Nr. 12: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - fleißig - faul - ängstlich - eitel → Lösung: fleißig
+  - Nr. 13: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - listig - geizig - gnädig - großmütig → Lösung: großmütig oder gnädig
+  - Nr. 14: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - fleißig - listig - sorglos - ängstlich → Lösung: sorglos
+  - Nr. 15: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - eitel - leichtsinnig - fleißig - arbeitsam → Lösung: fleißig oder arbeitsam
+  - Nr. 16: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - ängstlich - großmütig - listig - faul → Lösung: großmütig
+  - Nr. 17: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - ängstlich - übermütig - ehrlich - geduldig → Lösung: übermütig
+  - Nr. 18: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - listig - ängstlich - sorglos - geizig → Lösung: sorglos
+  - Nr. 19: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - listig - hilfsbereit - schlau - ängstlich → Lösung: listig oder schlau
+  - Nr. 20: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - geduldig - übermütig - ehrlich - fleißig → Lösung: übermütig
+  - Nr. 21: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - fleißig - sorglos - leichtsinnig - ängstlich → Lösung: sorglos oder leichtsinnig
+  - Nr. 22: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - listig - faul - gnädig → Lösung: großmütig oder gnädig
+  - Nr. 23: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - listig - faul - ehrlich - ängstlich → Lösung: listig
+  - Nr. 24: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - fleißig - leichtsinnig - ängstlich - arbeitsam → Lösung: fleißig oder arbeitsam
+  - Nr. 25: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - faul - großmütig - ängstlich - geizig → Lösung: großmütig
+  - Nr. 26: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - faul - geizig - listig → Lösung: großmütig
+  - Nr. 27: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - listig - geizig - sorglos - leichtsinnig → Lösung: sorglos oder leichtsinnig
+  - Nr. 28: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - listig - fleißig - sorglos - geizig → Lösung: sorglos
+  - Nr. 29: Was sagt diese Handlung über die Ameise? Die Ameise schleppt den ganzen Sommer lang Körner in ihren Bau. - faul - eitel - fleißig - arbeitsam → Lösung: fleißig oder arbeitsam
+  - Nr. 30: Was sagt diese Handlung über die Schildkröte? Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist. - listig - ausdauernd - ängstlich - geduldig → Lösung: ausdauernd oder geduldig
+  - Nr. 31: Was sagt diese Handlung über der Hase? Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - ängstlich - geduldig - ehrlich - übermütig → Lösung: übermütig
+  - Nr. 32: Was sagt diese Handlung über die Grille? Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - fleißig - ängstlich - leichtsinnig - sorglos → Lösung: sorglos oder leichtsinnig
+  - Nr. 33: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - großmütig - listig - geizig - faul → Lösung: großmütig
+  - Nr. 34: Was sagt diese Handlung über der Löwe? Der Löwe hat die Maus in der Tatze. Er lacht über sie und lässt sie laufen. - faul - großmütig - listig - gnädig → Lösung: großmütig oder gnädig
+  - Nr. 35: Was sagt diese Handlung über der Fuchs? Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - listig - hilfsbereit - ehrlich - ängstlich → Lösung: listig
 - Hier stehen die Nummern 1 bis 35 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sf-tiere

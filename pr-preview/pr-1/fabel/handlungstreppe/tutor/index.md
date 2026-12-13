@@ -46,7 +46,7 @@ Die Handlung einer Fabel als Treppe mit vier Stufen ordnen und die Lehre finden,
 ### Was kommt zuerst?
 
 Weißt du noch, wie man die Handlung einer Geschichte erschließt? Was geschieht nacheinander, und wie endet es?
-Das hast du am Anfang von Kapitel 1 wiederholt. Bei der Fabel ist das besonders
+Das hast du auf der Seite „Das brauchst du hier“ im Kapitel Märchen wiederholt. Bei der Fabel ist das besonders
 leicht, denn sie hat fast immer dieselben vier Schritte.
 
 - Aufgabe `ht-ordnen-taube` (unten)

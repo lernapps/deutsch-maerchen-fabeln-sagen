@@ -69,7 +69,7 @@ nicht gibt, zum Beispiel ein Tier, das spricht.
 
 - **Merkmal**: Etwas, woran man eine Sache erkennt. Ein Merkmal des Märchens ist zum Beispiel der Anfang „Es war einmal“.
 
-Interaktiv: **Märchen** - Wie fängt es an, wie hört es auf? Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss. - Wann und wo spielt es? Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit. - Wer handelt? Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere. - Was ist wunderbar? Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung. - Welche Zahlen und Wiederholungen gibt es? Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal.
+Interaktiv: **Märchen** - Wie fängt es an, wie hört es auf? Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, am Schluss ein glückliches Ende wie „… und wenn sie nicht gestorben sind, so leben sie noch heute“. - Wann und wo spielt es? Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit. - Wer handelt? Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere. - Was ist wunderbar? Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung. - Welche Zahlen und Wiederholungen gibt es? Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal.
 
 **Merke: Merke**
 

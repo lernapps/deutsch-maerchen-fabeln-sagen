@@ -56,13 +56,17 @@ Auch eine Fabel hat Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Aber al
 steigt steil an, und der Höhepunkt ist die **Pointe**: der überraschende Moment, in dem sich alles entscheidet.
 Danach kommt nur noch ein kurzer Schluss, oft mit der Lehre.
 
+Die Handlungstreppe aus dem Kapitel Fabel zeigt die Schritte, die Kurve zeigt die Spannung. Beide passen
+zusammen: Die Ausgangslage ist die Einleitung, die Aktion baut die Spannung auf, die Reaktion ist der
+Höhepunkt, das Ergebnis ist der Schluss. Der Rabe, der gern gelobt wird, ist übrigens eitel.
+
 - **Pointe**: Der überraschende Höhepunkt am Ende einer kurzen Geschichte, auf den alles hinausläuft.
 
 - Aufgabe `va-fabel-kurve` (unten)
 
 ### Übung
 
-Jetzt planst du selbst. Leg jedes Stichwort an die Stelle der Kurve, an der es in deiner Geschichte vorkommen soll. Es gibt viele gute Pläne.
+Jetzt planst du selbst. Leg jedes Stichwort an die Stelle der Kurve, an der es in deiner Geschichte vorkommen soll. Es gibt viele gute Pläne. Die App prüft nur, ob jeder Teil der Kurve belegt ist und genau ein Stichwort am Höhepunkt liegt. Ob deine Reihenfolge eine gute Geschichte ergibt, prüfst du selbst.
 
 - Aufgabe `va-planen` (unten)
 
@@ -77,11 +81,11 @@ Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten
 - Aufgabe: Welches Tierpaar passt dafür am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine schlaue Katze, die einem stolzen Pfau seine Federn abschwatzen will. – Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
+  - ✓ Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will. – Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
   - ✗ Zwei fleißige Bienen, die zusammen Honig sammeln. – Hier legt niemand jemanden herein. Mit zwei fleißigen Tieren passt die Lehre nicht.
   - ✗ Ein eitler Pfau, der eine schlaue Katze lobt, damit sie ihm etwas gibt. – Hier sind die Rollen vertauscht. Der Pfau ist eitel, er schmeichelt nicht. Wer lobt, muss das listige Tier sein.
   - ✗ Ein Löwe, der eine Maus freilässt. – Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
-- Lösung: Eine schlaue Katze, die einem stolzen Pfau seine Federn abschwatzen will.
+- Lösung: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
 - Erklärung: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage und planst dann selbst.
 - Link: [../?via=tutor#va-tiere](../?via=tutor#va-tiere)
 

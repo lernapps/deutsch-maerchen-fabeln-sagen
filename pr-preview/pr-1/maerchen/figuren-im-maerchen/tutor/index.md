@@ -64,8 +64,9 @@ Gut und Böse sind im Märchen klar getrennt. Am Ende wird das Gute belohnt und 
 
 - **Gegenspieler, Gegenspielerin**: Die Figur, die dem Helden oder der Heldin schaden will.
 
-Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: Wie sieht die
-Figur aus? Wie ist sie? Was will sie? Zu wem steht sie wie? Wie eine Figur *ist*, steht selten im Text. Du
+Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
+(Wie sieht die Figur aus?), **Eigenschaften** (Wie ist sie?), **Wünsche** (Was will, hofft oder fürchtet sie?)
+und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
 erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig.
 
 ### Übung

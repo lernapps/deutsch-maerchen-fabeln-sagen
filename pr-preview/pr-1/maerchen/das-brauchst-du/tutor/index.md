@@ -46,7 +46,7 @@ Kurz wiederholt: Wer handelt, wo und wann, was geschieht, wie endet es?
 Kannst du das schon? **Handlung erschließen:** Ich kann in einer Erzählung Ort, Zeit, Figuren und die
 Handlungsschritte bis zum Höhepunkt bestimmen.
 
-Dabei helfen dir fünf Fragen: Wer handelt? Wo und wann spielt es? Was geschieht nacheinander? Wo ist es am
+Dabei helfen dir fünf Fragen: Wer handelt? Wann und wo spielt es? Was geschieht nacheinander? Wo ist es am
 spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
 ihnen zu Feldern.
 
