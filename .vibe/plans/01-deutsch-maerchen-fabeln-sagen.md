@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-maerchen-fabeln-sagen, first version
@@ -28,6 +28,8 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
 - Nur Deutsch, keine Klassenstufe in Titel und Texten (Regeln des Epics #488, Nachtrag 1).
 - Gemeinsame Komponenten K-06, K-05, K-07, K-01 baut diese App als erste nach `docs/konzepte/` (Branch `konzepte/deutsch` von lernapps/app-templates); K-16 aus `@lernapps/app-templates` (installiert: 0.43.0), nur dünn gewickelt.
 - Texte nur gemeinfrei (Grimm KHM 1857, Grimm Deutsche Sagen 1816/18, Bürger: Münchhausen 1786, Lessing, Luther) oder für die App geschrieben und so gekennzeichnet; keine modernen Übersetzungen.
+
+- `scope` in `app.yaml` und auf jeder Seite: Die App hat offene Aufgaben (Lehre formulieren, eigene Geschichte); der Tutor urteilt nur nach dem Scope.
 
 ## Notes
 
@@ -222,13 +224,13 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Steckbrief (K-06) bauen: Steckbrief.vue/.ts/.test.ts mit stelle-merkmal, merkmal-gattung, anzeigen; Daten src/data/steckbriefe.yaml (Märchen, Sage, Fabel, Lügengeschichte); viele Seeds im Test
-- [ ] Kapitel 1 anlegen mit Wiederholung handlung-erschliessen und der Musterseite steckbrief-maerchen: Einstieg, Steckbrief, Steckbrief-Übung, matching und weitere Fragen, scope
+- [x] Steckbrief (K-06) bauen: Steckbrief.vue/.ts/.test.ts mit stelle-merkmal, merkmal-gattung, anzeigen; Daten src/data/steckbriefe.yaml (Märchen, Sage, Fabel, Lügengeschichte); viele Seeds im Test
+- [x] Kapitel 1 anlegen mit Wiederholung handlung-erschliessen und der Musterseite steckbrief-maerchen: Einstieg, Steckbrief, Steckbrief-Übung, matching und weitere Fragen, scope
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

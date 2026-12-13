@@ -1,0 +1,154 @@
+# Der Vorrat der Karten für den Steckbrief (K-06). Jede Karte nennt, welches Merkmal welcher Gattung sie zeigt, mit
+# einem Satz für die Rückmeldung (grund), der das verräterische Wort nennt. Passt eine Karte zu mehreren Merkmalen,
+# stehen alle da; check nimmt jedes an. Die Textstellen sind für diese App geschrieben (CC BY 4.0) oder kurze Zitate
+# aus den Kinder- und Hausmärchen der Brüder Grimm, Ausgabe 1857 (gemeinfrei, Rechtschreibung angepasst).
+
+# Märchen: Anfang und Schluss
+- id: m-es-war-einmal
+  text: Es war einmal eine arme Müllerstochter …
+  zeigt:
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„Es war einmal“ ist die Formel, mit der viele Märchen anfangen."
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„Es war einmal“ sagt nur: irgendwann. Eine genaue Zeit fehlt."
+- id: m-nicht-gestorben
+  text: … und wenn sie nicht gestorben sind, so leben sie noch heute.
+  zeigt:
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„… so leben sie noch heute“ ist eine feste Schlussformel."
+- id: m-hochzeit
+  text: Da wurde die Hochzeit gefeiert, und sie lebten glücklich bis an ihr Ende.
+  zeigt:
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„glücklich bis an ihr Ende“ zeigt den Schluss: Das Gute wird belohnt."
+- id: m-als-wuenschen
+  text: In alten Zeiten, als das Wünschen noch geholfen hat, lebte ein König …
+  zeigt:
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„In alten Zeiten“ nennt keine genaue Zeit. So beginnt ein Märchen irgendwann."
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„In alten Zeiten …“ ist ein Märchenanfang wie „Es war einmal“."
+# Märchen: Ort und Zeit
+- id: m-dunkler-wald
+  text: Mitten in einem großen, dunklen Wald stand ein kleines Haus.
+  zeigt:
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„in einem großen, dunklen Wald“ ist irgendein Wald. Einen Namen hat er nicht."
+- id: m-fernes-koenigreich
+  text: In einem fernen Königreich, vor langer, langer Zeit …
+  zeigt:
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„In einem fernen Königreich“ und „vor langer Zeit“ nennen keinen echten Ort und keine genaue Zeit."
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„vor langer, langer Zeit“ ist ein typischer Märchenanfang."
+- id: m-sieben-berge
+  text: Hinter den sieben Bergen, bei den sieben Zwergen …
+  zeigt:
+    - gattung: maerchen
+      merkmal: ort-zeit
+      grund: "„Hinter den sieben Bergen“ ist kein Ort, den man auf einer Karte findet."
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„sieben Berge“ und „sieben Zwerge“: Die Sieben ist eine Märchenzahl."
+# Märchen: Figuren
+- id: m-stiefmutter
+  text: Die böse Stiefmutter konnte das fleißige Mädchen nicht leiden.
+  zeigt:
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„die böse Stiefmutter“ und „das fleißige Mädchen“: Gut und Böse stehen sich gegenüber."
+- id: m-juengster-sohn
+  text: Der jüngste Sohn war gutmütig, und alle lachten über ihn.
+  zeigt:
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„der jüngste Sohn“ ist eine typische Märchenfigur: Er wird unterschätzt und ist am Ende der Held."
+- id: m-zwei-toechter
+  text: Eine Witwe hatte zwei Töchter. Die eine war fleißig, die andere faul.
+  zeigt:
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„die eine fleißig, die andere faul“: Die Figuren sind klare Gegensätze."
+- id: m-alter-mann
+  text: Ein kleines graues Männlein zeigte dem Jungen den Weg.
+  zeigt:
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„ein kleines graues Männlein“ ist ein Helfer, wie er in vielen Märchen vorkommt."
+- id: m-hexe
+  text: Die Hexe wohnte in einem Häuschen aus Brot und Zucker.
+  zeigt:
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„die Hexe“ ist die böse Gegenspielerin, eine feste Märchenfigur."
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„ein Häuschen aus Brot und Zucker“ gibt es nur im Märchen."
+# Märchen: Wunderbares
+- id: m-spieglein
+  text: "Spieglein, Spieglein an der Wand, wer ist die Schönste im ganzen Land?"
+  zeigt:
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "Der Spiegel antwortet. Ein sprechender Spiegel ist wunderbar."
+- id: m-frosch
+  text: Da streckte ein Frosch seinen dicken Kopf aus dem Wasser und sprach …
+  zeigt:
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„ein Frosch … sprach“: Im Märchen können Tiere sprechen."
+- id: m-tischlein
+  text: "Sie sagte: „Tischlein, deck dich!“, und schon stand das Essen da."
+  zeigt:
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„Tischlein, deck dich!“ ist ein Zauberspruch, und er wirkt."
+- id: m-toaster
+  text: Es war einmal ein Toaster, der konnte drei Wünsche erfüllen.
+  zeigt:
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "Ein Toaster, der „drei Wünsche erfüllen“ kann, ist Zauberei, wenn auch eine lustige."
+    - gattung: maerchen
+      merkmal: anfang-schluss
+      grund: "„Es war einmal“ ist der Märchenanfang, auch bei einem Toaster."
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„drei Wünsche“: Die Drei ist die häufigste Märchenzahl."
+- id: m-goldene-kugel
+  text: Die Königstochter weinte, da verwandelte sich der Frosch in einen Prinzen.
+  zeigt:
+    - gattung: maerchen
+      merkmal: wunderbares
+      grund: "„verwandelte sich“: Eine Verwandlung durch Zauber ist wunderbar."
+# Märchen: Zahlen und Wiederholungen
+- id: m-drei-aufgaben
+  text: Der König stellte ihm drei schwere Aufgaben.
+  zeigt:
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„drei schwere Aufgaben“: Im Märchen kommt oft alles dreimal."
+- id: m-dreimal-klopfen
+  text: Am ersten Abend kam er mit Silber heim, am zweiten mit Gold, am dritten mit Edelsteinen.
+  zeigt:
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„am ersten, am zweiten, am dritten“: Dasselbe geschieht dreimal, und jedes Mal wird es mehr."
+- id: m-zwoelf-brueder
+  text: Die zwölf Brüder zogen hinaus in die weite Welt.
+  zeigt:
+    - gattung: maerchen
+      merkmal: zahlen
+      grund: "„zwölf Brüder“: Auch die Zwölf ist eine Märchenzahl."
+    - gattung: maerchen
+      merkmal: figuren
+      grund: "„die zwölf Brüder“ sind die Figuren, die hier handeln."

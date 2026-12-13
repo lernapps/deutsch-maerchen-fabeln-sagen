@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Märchen
+summary: Du lernst den Steckbrief des Märchens kennen, ordnest seine Figuren und findest seine Merkmale in einem ganzen Märchen.
+pages: [das-brauchst-du, steckbrief-maerchen]

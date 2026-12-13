@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Wer handelt, wo und wann, was geschieht, wie endet es?"
+recap: deutsch/handlung-erschliessen
+scope: |
+  Wiederholt wird „Handlung erschließen“: In einer Erzählung bestimmt man Ort, Zeit und Figuren und die
+  Handlungsschritte bis zum Höhepunkt. Die Fragen dazu sind: Wer handelt? Wo und wann spielt es? Was geschieht
+  nacheinander? Wo ist es am spannendsten? Wie endet es?
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? **Handlung erschließen:** Ich kann in einer Erzählung Ort, Zeit, Figuren und die
+      Handlungsschritte bis zum Höhepunkt bestimmen.
+
+      Dabei helfen dir fünf Fragen: Wer handelt? Wo und wann spielt es? Was geschieht nacheinander? Wo ist es am
+      spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
+      ihnen zu Feldern.
+  - type: self-test
+    question: "Lea findet am Samstag im Keller eine alte Kiste. Sie sucht den Schlüssel, findet ihn im Blumentopf und öffnet die Kiste. Was ist der Höhepunkt?"
+    options:
+      - text: Lea öffnet die Kiste.
+        correct: true
+        info: Hier entscheidet sich, ob Lea erfährt, was in der Kiste ist. Danach ist die Spannung vorbei.
+      - text: Lea findet die Kiste im Keller.
+        correct: false
+        info: Das ist der Anfang. Hier fängt das Problem erst an.
+      - text: Es ist Samstag.
+        correct: false
+        info: Das ist die Zeit, kein Handlungsschritt.
+    right: Genau. Ort, Zeit, Figuren und Höhepunkt findest du schon sicher.
+    wrong: Lies die Fragen oben noch einmal und such die Stelle, an der sich alles entscheidet.

@@ -1,10 +1,31 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Märchen, Fabeln, Sagen
+intro: |
+  Woran erkennst du ein Märchen? Was macht eine Sage aus, und was lehrt eine Fabel? Hier bekommt jede dieser
+  Textarten einen Steckbrief, wie ein Tier im Sachbuch. Du legst Textstellen auf seine Felder, vergleichst Märchen
+  und Sage, ordnest die Handlung einer Fabel und findest ihre Lehre. Am Ende wird der Steckbrief zum Bauplan: Du
+  schreibst selbst eine Fabel oder eine Lügengeschichte.
 languages: [de]
-chapters: [thema]
+chapters: [maerchen]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: Brüder Grimm, Kinder- und Hausmärchen, Ausgabe letzter Hand 1857 (Wikisource)
+    url: https://de.wikisource.org/wiki/Kinder-_und_Hausm%C3%A4rchen
+scope:
+  text: |
+    Die App behandelt drei kurze erzählende Textarten und ihre Merkmale. Das Märchen beginnt oft mit „Es war
+    einmal“, spielt irgendwann und irgendwo, hat gute und böse Figuren mit festen Rollen (Held oder Heldin,
+    Gegenspieler, Helfer), Wunderbares wie sprechende Tiere und Zaubersprüche, Märchenzahlen wie 3, 7 und 12 und ein
+    gutes Ende. Die Sage teilt mit dem Märchen das Übernatürliche, nennt aber einen echten Ort, oft eine Zeit, und will
+    als wahr gelten. Die Fabel erzählt kurz von Tieren, die wie Menschen sprechen und handeln; jedes Tier steht für eine
+    Eigenschaft, und die Handlung (Ausgangslage, Aktion, Reaktion, Ergebnis) führt zu einer Lehre. Zum Schluss
+    schreiben die Kinder nach dem Muster einer Fabel oder einer Lügengeschichte (Ich-Erzähler, glaubwürdiger Anfang,
+    sich steigernde Übertreibungen, Beteuerung der Wahrheit) selbst eine Geschichte.
+  out:
+    - Kurzgeschichte, Ballade, Novelle und Drama
+    - Epik, Lyrik und Dramatik als Gattungen der Literatur
+    - wie man eine Erzählung spannend aufbaut (nur kurz wiederholt)
+    - die Geschichte einzelner Märchensammler und die Entstehung der Märchen

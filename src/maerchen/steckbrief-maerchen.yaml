@@ -1,0 +1,178 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Steckbrief des Märchens
+description: Woran du ein Märchen erkennst – fünf Fragen auf einer Karte, und Textstellen, die sie beantworten.
+competencies: [maerchen]
+scope: |
+  Die Seite führt den Steckbrief des Märchens ein. Ein Steckbrief ist eine Karte mit den Merkmalen einer Textart,
+  jedes Merkmal ist ein Feld mit einer Frage. Das Märchen hat fünf Felder. Wie fängt es an, wie hört es auf? Oft mit
+  festen Formeln wie „Es war einmal“ und „und wenn sie nicht gestorben sind, so leben sie noch heute“, und mit einem
+  guten Ende. Wann und wo spielt es? Irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit. Wer handelt? Gute
+  und böse Figuren mit festen Rollen, etwa Königskinder, arme Leute, Hexen, Zwerge. Was ist wunderbar? Zauberei, Tiere
+  und Dinge sprechen, Wünsche gehen in Erfüllung. Welche Zahlen und Wiederholungen gibt es? Oft 3, 7 und 12, vieles
+  geschieht dreimal. Die Kinder legen Textstellen auf die passenden Felder und nennen das Wort, das das Merkmal
+  verrät.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein seltsamer Anfang
+    blocks:
+      - type: text
+        text: |
+          Lies diesen Satz: **„Es war einmal ein Toaster, der konnte drei Wünsche erfüllen.“**
+
+          Ein Toaster in einer Geschichte? Das klingt lustig. Und trotzdem weißt du sofort, welche Art von Geschichte
+          jetzt kommt. Woran merkst du das?
+      - type: single-choice
+        id: sm-toaster
+        text: "Welche Art von Geschichte fängt so an: „Es war einmal ein Toaster, der konnte drei Wünsche erfüllen“?"
+        options:
+          - text: ein Märchen
+            correct: true
+            info: "„Es war einmal“, Zauberei und die Zahl Drei: Das sind gleich drei Merkmale des Märchens."
+          - text: ein Bericht
+            correct: false
+            info: Ein Bericht erzählt sachlich, was wirklich passiert ist. Ein Toaster, der Wünsche erfüllt, passiert nicht wirklich.
+          - text: eine Gebrauchsanweisung
+            correct: false
+            info: Eine Gebrauchsanweisung erklärt, wie man einen Toaster bedient. Sie erzählt keine Geschichte.
+        explanation: Der Satz ist ein Märchenanfang, auch wenn ein Toaster darin vorkommt. Auf dieser Seite lernst du, an welchen Merkmalen du ein Märchen erkennst.
+  - type: section
+    id: steckbrief
+    title: Der Steckbrief
+    blocks:
+      - type: text
+        text: |
+          Im Sachbuch hat jedes Tier einen Steckbrief: Wie groß ist es? Was frisst es? Wo lebt es? So ähnlich geht es
+          mit Geschichten. Auf dieser Seite lernst du den **Steckbrief des Märchens** kennen. Danach kannst du an einer
+          Textstelle zeigen, welches Merkmal sie verrät.
+
+          Der Steckbrief hat fünf Felder. Jedes Feld ist eine Frage, die du an eine Geschichte stellst. Die Antwort
+          darunter sagt, wie es im Märchen meistens ist.
+      - type: definition
+        term: Märchen
+        explanation: Eine alte, erfundene Geschichte, in der Zauberei möglich ist. Sie spielt irgendwann und irgendwo, und am Ende siegt meist das Gute.
+      - type: definition
+        term: Merkmal
+        explanation: Etwas, woran man eine Sache erkennt. Ein Merkmal des Märchens ist zum Beispiel der Anfang „Es war einmal“.
+      - type: vue-component
+        id: sm-steckbrief-anzeige
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: maerchen
+        nojs: |
+          **Märchen**
+
+          - Wie fängt es an, wie hört es auf? Oft mit festen Formeln: „Es war einmal …“ am Anfang, ein glückliches Ende am Schluss.
+          - Wann und wo spielt es? Irgendwann und irgendwo. Es gibt keinen echten Ort und keine genaue Zeit.
+          - Wer handelt? Gute und böse Figuren mit festen Rollen, oft Königskinder, arme Leute, Hexen oder Zwerge.
+          - Was ist wunderbar? Zauberei gehört dazu: Tiere und Dinge sprechen, Wünsche gehen in Erfüllung.
+          - Welche Zahlen und Wiederholungen gibt es? Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Eine Textstelle verrät ihr Merkmal durch ein Wort. „Es war einmal“ zeigt den Anfang. „Hinter den sieben
+              Bergen“ zeigt zwei Felder: einen Ort, den es nicht gibt, und die Märchenzahl Sieben. Such immer das Wort,
+              das dir die Antwort gibt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Eine Karte, die schon liegt, kannst du antippen, dann geht sie zurück.
+      - type: vue-component
+        id: sm-steckbrief
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: maerchen
+          anzahl: 6
+          texte:
+            aufgabe: Welches Merkmal des {gattung}s zeigt jede Textstelle? Leg jede Karte auf ein Feld.
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Schau dir „{karte}“ noch einmal an. {grund} Frag dich: {frage}"
+            falschGattung: "Schau dir „{karte}“ noch einmal an. {unterschied}"
+            unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  m-stiefmutter: figuren,
+                  m-frosch: wunderbares,
+                  m-dreimal-klopfen: zahlen,
+                  m-dunkler-wald: ort-zeit,
+                  m-als-wuenschen: anfang-schluss,
+                  m-hochzeit: anfang-schluss,
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  m-stiefmutter: figuren,
+                  m-frosch: wunderbares,
+                  m-dreimal-klopfen: zahlen,
+                  m-dunkler-wald: ort-zeit,
+                  m-als-wuenschen: ort-zeit,
+                  m-hochzeit: wunderbares,
+                }
+      - type: matching
+        id: sm-zuordnen
+        text: Welche Frage des Steckbriefs beantwortet jede Textstelle?
+        pairs:
+          - left: "„… und wenn sie nicht gestorben sind, so leben sie noch heute.“"
+            right: Wie fängt es an, wie hört es auf?
+          - left: "„Mitten in einem großen, dunklen Wald stand ein kleines Haus.“"
+            right: Wann und wo spielt es?
+          - left: "„Da streckte ein Frosch seinen dicken Kopf aus dem Wasser und sprach …“"
+            right: Was ist wunderbar?
+          - left: "„Der König stellte ihm drei schwere Aufgaben.“"
+            right: Welche Zahlen und Wiederholungen gibt es?
+        explanation: "Das verräterische Wort ist jedes Mal ein anderes: die Schlussformel „so leben sie noch heute“, der namenlose „dunkle Wald“, der Frosch, der „sprach“, und die „drei“ Aufgaben."
+      - type: true-false
+        id: sm-echter-ort
+        text: "Ein Märchen nennt meistens einen echten Ort, zum Beispiel „in Köln am Rhein“."
+        answer: false
+        explanation: Ein Märchen spielt irgendwo, etwa „in einem fernen Königreich“ oder „in einem dunklen Wald“. Einen echten Ort, den du auf der Karte findest, nennt es fast nie.
+      - type: multiple-choice
+        id: sm-zahlen
+        text: Welche Zahlen kommen in Märchen besonders oft vor?
+        options:
+          - text: "3"
+            correct: true
+            info: Drei Brüder, drei Wünsche, drei Aufgaben. Die Drei ist die häufigste Märchenzahl.
+          - text: "7"
+            correct: true
+            info: Sieben Zwerge, sieben Berge, sieben Raben. Auch die Sieben ist eine Märchenzahl.
+          - text: "12"
+            correct: true
+            info: Zwölf Brüder, zwölf tanzende Prinzessinnen. Auch die Zwölf kommt oft vor.
+          - text: "5"
+            correct: false
+            info: Die Fünf ist keine typische Märchenzahl. Sie kommt in Märchen selten vor.
+        explanation: Die Zahlen 3, 7 und 12 kehren in vielen Märchen wieder. Am häufigsten ist die Drei, denn vieles geschieht dreimal.
+      - type: single-choice
+        id: sm-wunderbar
+        text: "Welche Textstelle gehört in das Feld „Was ist wunderbar?“?"
+        options:
+          - text: "„Sie sagte: ‚Tischlein, deck dich!‘, und schon stand das Essen da.“"
+            correct: true
+            info: Ein Zauberspruch, der wirkt. Das ist wunderbar.
+          - text: "„Es war einmal eine arme Müllerstochter …“"
+            correct: false
+            info: Das ist ein Märchenanfang. Gezaubert wird hier noch nicht.
+          - text: "„Die böse Stiefmutter konnte das fleißige Mädchen nicht leiden.“"
+            correct: false
+            info: Hier geht es um die Figuren, Gut und Böse. Zauberei kommt nicht vor.
+        explanation: Wunderbar ist alles, was in Wirklichkeit nicht geht, aber im Märchen selbstverständlich ist, etwa ein Tisch, der sich selbst deckt.
+      - type: text
+        text: Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust du dir die Figuren genauer an. Wer ist der Held, wer der Gegenspieler, und wer hilft?
