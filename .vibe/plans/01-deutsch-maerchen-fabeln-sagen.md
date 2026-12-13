@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -94,9 +94,10 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator (für den Creator): 1 K-05-Kern ohne urteil, lehre als optionales Antwortfeld, melden. 2 Rollen als eingebaute Zuordnungsfrage plus Figurenkarte felder. 3 K-06 Steckbrief/anzeigen/Lügengeschichte nur Kap. 4; kein Modus bauplan, stattdessen offene Aufgabe der Runtime (dec-open-task) mit Punkten zum Abhaken aus dem Steckbrief, Steckbrief mit anzeigen daneben. 4 K-07 legen+planen, K-01 modus anzeigen|zuordnen, Plan-Werkzeug als eigener Block. 5 Grimm: Wortlaut bleibt, Schreibung nach Regelwerk, Hinweis. 6 DS Riesenspielzeug + eigenes Märchen, gekennzeichnet; Quelle gemeinfreie Ausgabe nennen. Weiter zum Plan.
 
 ### Answers
 
@@ -122,25 +123,74 @@ Der Creator wird hier vom Orchestrator vertreten; die Antworten stehen im Bauauf
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+**Gliederung (4 Kapitel, 14 Seiten; jede Seite übt Bausteine eines Strangs):**
+
+| Kapitel | Seite | Baustein | Was die Kinder tun |
+|---|---|---|---|
+| 1 `maerchen` | `das-brauchst-du` | recap `deutsch/handlung-erschliessen` | Wer handelt, wo, wann, was geschieht, wie endet es – kurz wiederholt |
+| | `steckbrief-maerchen` (**Muster**) | `maerchen` | Steckbrief Märchen mit 5 Feldern; Textstellen auf Felder legen |
+| | `figuren-im-maerchen` | `maerchen` | Rollen Held, Gegenspieler, Helfer zuordnen; Figurenkarte `felder` |
+| | `ein-maerchen-lesen` | `maerchen` | „Der süße Brei“ (Grimm 1857) lesen, je Feld einen Beleg markieren |
+| 2 `sage` | `steckbrief-sage` | `sage` | Steckbrief Sage; Textstellen legen |
+| | `maerchen-oder-sage` | `sage` | zwei Steckbriefe, Feld „beide“: Merkmale sortieren |
+| | `zwei-riesen` | `sage` | „Das Riesenspielzeug“ (Grimm DS) und ein eigenes Riesenmärchen; Signale markieren, begründen |
+| 3 `fabel` | `steckbrief-fabel` | `fabel` | Steckbrief Fabel; Tiere und ihre Eigenschaft (Figurenkarte `eigenschaft`) |
+| | `handlungstreppe` | `fabel` | Schritte einer Fabel auf die Treppe (Ausgangslage, Aktion, Reaktion, Ergebnis), Lehre wählen |
+| | `die-lehre` | `fabel` | ganze Fabel lesen, Lehre markieren, Lehre in eigenem Satz (offene Aufgabe) |
+| 4 `nach-muster-schreiben` | `das-brauchst-du` | recap `deutsch/erzaehlung-aufbauen` | Einleitung, Hauptteil mit Höhepunkt, Schluss – kurz |
+| | `luegengeschichte` | `nach-textmuster-schreiben` | Steckbrief Lügengeschichte; Münchhausen-Stelle; Abschnitte auf die Erzählkurve |
+| | `vorlage-aendern` | `nach-textmuster-schreiben` | Fabel umbauen (andere Tiere, gleiche Lehre); Fabel als steile Kurve; Erzählkurve `planen` |
+| | `eigene-geschichte` | `nach-textmuster-schreiben` | Schreibfahrplan `zuordnen`, Steckbrief `anzeigen` als Bauplan, eigener Text als offene Aufgabe mit Punkten aus dem Steckbrief |
+
+Wiederholung `handlung-erschliessen` vor Kapitel 3 nicht als zweite Seite: Die Seite `handlungstreppe` verweist zurück (guess: eine Wiederholungsseite je Baustein reicht).
+
+**Muster je Baustein (Skill exercise-patterns, nächste Referenz „foreign languages“):**
+- Zuordnen (erkennen): Komponente `Steckbrief` Modus `stelle-merkmal`, generiert aus dem Vorrat (`src/data/steckbriefe.yaml`); dazu `matching`-Fragen der Runtime als Pflichtübung.
+- Abgrenzen (unterscheiden): `Steckbrief` Modus `merkmal-gattung` mit „beide“; dazu `true-false` mit Begründung in der Rückmeldung.
+- Ordnen: `Handlungstreppe` Modus `lehre` (feste Fabeln, Schritte gemischt); `ordering`-Frage als Pflichtübung.
+- Erklären (Lehre): `single-choice` mit drei klug klingenden Lehren, jede falsche mit der Stelle, die ihr widerspricht.
+- Belegen: Markierübung (K-16) auf ganzen Texten, fest.
+- Schreiben: `Schreibfahrplan` `zuordnen` (generiert aus dem Kartenvorrat), `Erzaehlkurve` `legen` (Abschnitte aus Vorrat, gemischt), `open-task` mit 2–5 Punkten aus dem Steckbrief, jeder mit Link zur Seite (`source`). Weil es eine offene Aufgabe gibt, bekommt die App `scope` auf jeder Seite.
+
+**Komponenten (`src/components/`, je `.vue`, `.ts`, `.test.ts`):**
+- `Steckbrief` (K-06, zuerst gebaut hier): Modi `stelle-merkmal`, `merkmal-gattung`, Prop `anzeigen`. Prüft: jede Karte im richtigen Feld (mehrere Felder erlaubt, „beide“ nur wenn beide). Kann nicht: Begründungen prüfen.
+- `Figurenkarte` (K-05): `felder`, `eigenschaft`. `Handlungstreppe` (K-05): `ordnen` mit Fuß und Höhepunkt, Anzeige, Erweiterung `lehre` (optionales Antwortfeld). `urteil` baut E14.
+- `Erzaehlkurve` (K-07): `legen`, `planen`.
+- `Schreibfahrplan` (K-01): `anzeigen`, `zuordnen`.
+- `TextReader`, `MarkingExercise` (K-16): dünne Hüllen um `AnnotatedText`, `AnnotatedTextExercise`, `markingExercise` aus `@lernapps/app-templates` (0.43.0).
+- Warum Komponenten: Karten auf Felder, Stufen und Zonen legen kann kein Block der Runtime (`prefer-built-in-block`); `matching` ordnet nur Paare, kein Feld mit mehreren Karten und kein „beide“.
+- Daten als Props aus `src/data/*.yaml` (`steckbriefe`, `figuren`, `fabeln`, `erzaehlkurven`, `schreibformen`), UI-Texte ebenfalls als Props: Komponenten haben keine Texte im Code. Die Komponentenregel erlaubt in `src/components/` nur `<Name>.vue/.ts/.test.ts`.
+
+**Texte (`src/texts/*.md`, Front Matter mit `source`, `licence: gemeinfrei`):** Grimm KHM 1857 „Der süße Brei“; Grimm DS 1816 „Das Riesenspielzeug“; Bürger „Münchhausen“ 1786 (eine kurze Episode); Rechtschreibung nach dem Amtlichen Regelwerk angepasst, Wortlaut unverändert, Hinweis auf der Seite. Eigene Texte (Riesenmärchen, Fabeln nach Äsop, Textstellen im Vorrat) als „für diese App geschrieben“ gekennzeichnet, `licence: CC-BY-4.0`.
+
+**Seiten (Einstieg · Wechsel · Ergebnis · Geschichte):** keine Rahmengeschichte (Issue).
+- `steckbrief-maerchen`: Einstieg „Es war einmal ein Toaster …“ – Märchen oder nicht? · Steckbrief ansehen, Karten legen, Fragen · Ergebnis: der gefüllte Märchen-Steckbrief · –
+- `figuren-im-maerchen`: Einstieg: Wer hilft Aschenputtel? · Rollen zuordnen, Karte füllen · Ergebnis: Rollen-Übersicht · –
+- `ein-maerchen-lesen`: Einstieg: Titel lesen, vermuten · Text lesen, markieren, Fragen · Ergebnis: Belege für jedes Feld · Ausblick Sage
+- `steckbrief-sage`: Einstieg: „Noch heute zeigt man am Ufer den Stein …“ · Karten legen · Ergebnis: Sage-Steckbrief
+- `maerchen-oder-sage`: Einstieg: zwei Sätze über denselben Drachen · sortieren · Ergebnis: Vergleich mit „beide“
+- `zwei-riesen`: Einstieg: Welcher Riese ist „echt“? · zwei Texte lesen, markieren, begründen · Ergebnis: Begründung · Ausblick Fabel
+- `steckbrief-fabel`, `handlungstreppe`, `die-lehre`: Tiere → Treppe → Lehre, Ergebnis jeweils Steckbrief, Treppe, eigener Lehrsatz
+- `luegengeschichte`, `vorlage-aendern`, `eigene-geschichte`: Steckbrief → Kurve → Plan und Text, Ergebnis: eigene Geschichte, Rückblick auf alle vier Steckbriefe.
+
+**Neues Kapitel ergänzen:** Gattung als Datensatz in `steckbriefe.yaml` (Merkmal-`id`s bleiben), Karten in den Vorrat, Seite nach dem Muster `steckbrief-maerchen`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -163,12 +213,22 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Steckbrief (K-06) bauen: Steckbrief.vue/.ts/.test.ts mit stelle-merkmal, merkmal-gattung, anzeigen; Daten src/data/steckbriefe.yaml (Märchen, Sage, Fabel, Lügengeschichte); viele Seeds im Test
+- [ ] Kapitel 1 anlegen mit Wiederholung handlung-erschliessen und der Musterseite steckbrief-maerchen: Einstieg, Steckbrief, Steckbrief-Übung, matching und weitere Fragen, scope
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Figurenkarte und Handlungstreppe (K-05) bauen: felder, eigenschaft, ordnen mit Fuß und Höhepunkt, Anzeige, Erweiterung lehre; Daten figuren.yaml, fabeln.yaml; Tests
+- [ ] TextReader und MarkingExercise (K-16) als Hüllen; Texte Der süße Brei (Grimm 1857) und Das Riesenspielzeug (Grimm DS 1816), Rechtschreibung angepasst, Quelle geprüft
+- [ ] Kapitel 1 fertig: figuren-im-maerchen (Rollen als matching, Figurenkarte felder), ein-maerchen-lesen (Markierübung je Feld)
+- [ ] Kapitel 2 Sage: steckbrief-sage, maerchen-oder-sage (merkmal-gattung), zwei-riesen (Sage und eigenes Riesenmärchen, markieren, begründen)
+- [ ] Kapitel 3 Fabel: steckbrief-fabel (Figurenkarte eigenschaft), handlungstreppe (Treppe mit Lehre, ordering), die-lehre (Markierübung, open-task Lehre)
+- [ ] Erzählkurve (K-07: legen, planen) und Schreibfahrplan (K-01: anzeigen, zuordnen) bauen; Daten erzaehlkurven.yaml, schreibformen.yaml mit Checkliste Nach Muster schreiben; Tests
+- [ ] Kapitel 4 Schreiben: Wiederholung erzaehlung-aufbauen, luegengeschichte (Münchhausen-Episode, Kurve), vorlage-aendern, eigene-geschichte (Fahrplan, Steckbrief anzeigen, open-task mit Punkten aus dem Steckbrief)
+- [ ] Jede gebaute Komponente und die Erweiterung lehre dem Orchestrator melden; Funde an Vorlage und Werkzeug melden
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
