@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sage
+summary: Die Sage teilt mit dem Märchen das Übernatürliche. Du lernst ihren Steckbrief kennen und unterscheidest sie vom Märchen.
+pages: [steckbrief-sage, maerchen-oder-sage, zwei-riesen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sage/steckbrief-sage/#ss-steckbrief
+        - /sage/steckbrief-sage/#ss-steckbrief
+        - /sage/steckbrief-sage/#ss-zuordnen
+    - exercises:
+        - /sage/maerchen-oder-sage/#ms-steckbrief
+        - /sage/maerchen-oder-sage/#ms-steckbrief
+        - /sage/zwei-riesen/#zr-sage-markieren

@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Märchen oder Sage?
+description: Zwei Steckbriefe nebeneinander – was gehört zum Märchen, was zur Sage, und was zu beiden?
+competencies: [sage]
+scope: |
+  Märchen und Sage werden verglichen. Beide erzählen von Übernatürlichem, etwa von Riesen, Zwergen oder Zauber; das
+  gehört zu „beide“. Das Märchen spielt irgendwann und irgendwo („in einem fernen Königreich“), beginnt oft mit „Es
+  war einmal“, hat Märchenzahlen wie 3, 7 und 12, sprechende Tiere und ein glückliches Ende, und es will nicht wahr
+  sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, erklärt manchmal, woher ein Ort seinen
+  Namen hat, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“; sie endet oft traurig oder unheimlich.
+  Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch, wahr zu sein.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Drachen
+    blocks:
+      - type: text
+        text: |
+          Lies beide Sätze:
+
+          1. „In einem fernen Land lebte einmal ein Drache, der jeden Tag drei Goldstücke fraß.“
+          2. „Am Drachenfels bei Königswinter hauste vor langer Zeit ein Drache. Seine Höhle kann man noch heute sehen.“
+      - type: single-choice
+        id: ms-drachen
+        text: Welcher Satz gehört zu einer Sage?
+        options:
+          - text: Satz 2, weil er einen echten Ort und einen Beweis nennt.
+            correct: true
+            info: "Den Drachenfels bei Königswinter gibt es wirklich, und „noch heute sehen“ ist ein Beweis. Beides spricht für die Sage."
+          - text: Satz 1, weil darin ein Drache vorkommt.
+            correct: false
+            info: Ein Drache kommt in beiden Sätzen vor. Das Übernatürliche teilen Märchen und Sage, es entscheidet also nicht.
+          - text: Beide, weil in beiden ein Drache vorkommt.
+            correct: false
+            info: "Satz 1 hat ein „fernes Land“ und die Zahl Drei. Das sind Merkmale des Märchens."
+        explanation: Auf dieser Seite legst du die Steckbriefe von Märchen und Sage nebeneinander. So findest du das Merkmal, das den Unterschied macht.
+  - type: section
+    id: vergleich
+    title: Nebeneinander
+    blocks:
+      - type: text
+        text: |
+          Wenn zwei Textarten sich ähnlich sind, hilft ein Vergleich. Lege ihre Steckbriefe nebeneinander und frage bei
+          jedem Merkmal: Gehört es zum Märchen, zur Sage oder zu **beiden**?
+      - type: vue-component
+        id: ms-anzeige
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: maerchen,sage
+        nojs: |
+          **Märchen** – Anfang und Schluss mit festen Sätzen; meist irgendwann und irgendwo; gute und böse Figuren mit festen Rollen; Zauberei ist ganz normal; oft die Zahlen 3, 7, 12.
+
+          **Sage** – an einem echten Ort, oft zu einer genannten Zeit; Menschen aus der Gegend und übernatürliche Wesen; etwas Unerklärliches geschieht; will wahr sein und nennt Beweise.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Das Übernatürliche haben beide. Den Unterschied machen meist der echte Ort und die Frage, ob die Geschichte wahr sein will.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Leg jede Karte zum Märchen, zur Sage oder in die Mitte zu „beide“.
+      - type: vue-component
+        id: ms-steckbrief
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: maerchen,sage
+          anzahl: 6
+          texte:
+            aufgabe: Gehört jede Karte zum {a}, zur {b} oder zu beiden?
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+            weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                v-kyffhaeuser: sage
+                v-fernes-koenigreich: maerchen
+                v-drei-aufgaben: maerchen
+                v-zauber: beide
+                v-noch-heute: sage
+                v-gutes-ende: maerchen
+          rejected:
+            - seed: 1
+              answer:
+                v-kyffhaeuser: maerchen
+                v-fernes-koenigreich: maerchen
+                v-drei-aufgaben: maerchen
+                v-zauber: beide
+                v-noch-heute: sage
+                v-gutes-ende: maerchen
+      - type: multiple-choice
+        id: ms-sage-merkmale
+        text: "Lies: „In Hameln verschwanden im Jahr 1284 viele Kinder der Stadt. Bis heute darf in einer Gasse dort keine Musik gespielt werden.“ Welche Stellen zeigen, dass es eine Sage ist?"
+        options:
+          - text: "„In Hameln“"
+            correct: true
+            info: Hameln ist eine echte Stadt in Niedersachsen. Ein echter Ort spricht für die Sage.
+          - text: "„im Jahr 1284“"
+            correct: true
+            info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen sagt nur „vor langer Zeit“.
+          - text: "„Bis heute darf in einer Gasse dort keine Musik gespielt werden.“"
+            correct: true
+            info: Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
+          - text: "„verschwanden viele Kinder“"
+            correct: false
+            info: Das ist das Ereignis selbst. Dass Kinder verschwinden, könnte auch in einem Märchen geschehen.
+        explanation: "Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht."
+      - type: true-false
+        id: ms-hameln
+        text: "„Im Jahr 1284 kam ein Mann nach Hameln, der alle Ratten mit seiner Flöte aus der Stadt lockte.“ Das ist ein Märchenanfang."
+        answer: false
+        explanation: "„Im Jahr 1284“ und „Hameln“ sind eine genaue Zeit und eine echte Stadt. So beginnt eine Sage. Die Flöte, der die Ratten folgen, ist das Übernatürliche, das beide haben können."
+      - type: single-choice
+        id: ms-fehler
+        text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
+        options:
+          - text: Zauberei kommt in Märchen und Sagen vor. Sie entscheidet nicht.
+            correct: true
+            info: Das Übernatürliche gehört zu „beide“. Mia müsste nach einem echten Ort oder einem Beweis suchen.
+          - text: Zauberei kommt nur in Sagen vor, nicht in Märchen.
+            correct: false
+            info: Im Märchen ist Zauberei ganz normal, denk an den sprechenden Frosch.
+          - text: Mia hat recht, der Froschkönig ist eine Sage.
+            correct: false
+            info: Der Froschkönig spielt „in den alten Zeiten“ an keinem echten Ort und will nicht wahr sein. Er ist ein Märchen.
+        explanation: Ein Merkmal, das beide Textarten haben, hilft beim Unterscheiden nicht. Such das Merkmal, das nur eine hat.
+      - type: text
+        text: Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite prüfst du das an zwei ganzen Texten über Riesen.

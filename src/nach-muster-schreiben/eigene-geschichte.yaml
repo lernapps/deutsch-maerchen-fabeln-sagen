@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine eigene Geschichte
+description: Mit dem Schreibfahrplan und dem Steckbrief als Bauplan eine eigene Fabel oder Lügengeschichte schreiben und prüfen.
+competencies: [nach-textmuster-schreiben]
+scope: |
+  Die Kinder schreiben eine eigene Fabel oder Lügengeschichte und fahren dabei den Schreibfahrplan ab: 1 Ziel und
+  Adressat (für wen, wozu), 2 Plan (der Steckbrief der gewählten Textart ist der Bauplan: jedes Feld bekommt eine eigene
+  Idee), 3 Schreiben, 4 Überarbeiten mit der Checkliste „Nach Muster schreiben“: Passt jedes Feld des Steckbriefs? Hat
+  die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steigern sich die Übertreibungen
+  (Lügengeschichte)? Die App prüft den eigenen Text nicht; das Kind vergleicht ihn selbst mit den Punkten. Bei der
+  Fabel: zwei Tiere mit Eigenschaften, kaum Ort und Zeit, Ausgangslage, Aktion, Reaktion, Ergebnis, eine Lehre am Ende.
+  Bei der Lügengeschichte: Ich-Erzähler, glaubwürdiger Anfang, steigende Übertreibungen bis zu etwas ganz Unmöglichem,
+  Beteuerung der Wahrheit.
+blocks:
+  - type: section
+    id: einstieg
+    title: Dein Fahrplan
+    blocks:
+      - type: text
+        text: |
+          Schreiben ist wie eine Fahrt mit vier Haltestellen. Auf dieser Seite fährst du sie ab und schreibst am Ende
+          deine eigene Fabel oder Lügengeschichte. Du bist jetzt an Station 2: Der Steckbrief wird zu deinem Bauplan.
+      - type: vue-component
+        id: eg-fahrplan
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Klasse sammelt eigene Geschichten für ein Buch.
+            adressat: deine Mitschülerinnen und Mitschüler
+            schreibform: Fabel oder Lügengeschichte
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+          station: 2
+          planHinweis: "Dein Plan: der Steckbrief weiter unten"
+          checkliste:
+            - Passt jedes Feld des Steckbriefs?
+            - Hat die Geschichte einen Höhepunkt?
+            - Folgt die Lehre aus der Handlung (Fabel)?
+            - Steigern sich die Übertreibungen (Lügengeschichte)?
+        nojs: |
+          Auftrag: Die Klasse sammelt eigene Geschichten für ein Buch. Adressat: deine Mitschülerinnen und Mitschüler. Schreibform: Fabel oder Lügengeschichte.
+
+          1. Ziel und Adressat: Für wen schreibe ich, und wozu?
+          2. Plan (du bist hier): Welche Ideen brauche ich, und in welcher Reihenfolge? Dein Plan: der Steckbrief weiter unten.
+          3. Schreiben: Wie sage ich meinen Plan in Sätzen?
+          4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Passt jedes Feld des Steckbriefs? Hat die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steigern sich die Übertreibungen (Lügengeschichte)?
+      - type: text
+        text: "Welcher Schritt gehört an welche Station? Tippe eine Karte an und dann eine Station, oder drück die Ziffer 1 bis 4."
+      - type: vue-component
+        id: eg-zuordnen
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station des Schreibfahrplans gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Schreiben oder danach beim Prüfen?"
+            unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                lg-k6: 4
+                lg-k3: 2
+                lg-k8: 3
+                lg-k1: 1
+                lg-k4: 3
+          rejected:
+            - seed: 1
+              answer:
+                lg-k6: 1
+                lg-k3: 2
+                lg-k8: 3
+                lg-k1: 1
+                lg-k4: 3
+  - type: section
+    id: plan
+    title: Dein Bauplan
+    blocks:
+      - type: text
+        text: |
+          Wähle: Fabel oder Lügengeschichte? Dann beantwortest du jede Frage ihres Steckbriefs mit einer eigenen Idee.
+          Schreib deine Ideen auf, in der App oder auf ein Blatt.
+      - type: vue-component
+        id: eg-steckbriefe
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: fabel,luegengeschichte
+        nojs: |
+          **Fabel:** Wer handelt? Tiere, die wie Menschen handeln, jedes mit einer Eigenschaft. Wann und wo? Kaum Ort und Zeit. Wie läuft die Handlung ab? Kurz, mit Rede und Gegenrede: Ausgangslage, Aktion, Reaktion, Ergebnis. Was lehrt die Geschichte? Eine Lehre für Menschen, oft am Ende.
+
+          **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
+      - type: open-task
+        id: eg-plan
+        task: Schreib deinen Bauplan auf. Beantworte jede Frage des Steckbriefs deiner Textart mit einer eigenen Idee, in Stichworten.
+        points:
+          - text: Ich habe für jede Frage des Steckbriefs eine eigene Idee.
+            source: /nach-muster-schreiben/eigene-geschichte/#plan
+          - text: "Fabel: Meine Tiere haben je eine Eigenschaft, und meine Lehre steht fest. Lügengeschichte: Meine Übertreibungen sind von klein nach groß geordnet."
+            source: /nach-muster-schreiben/vorlage-aendern/#kurve
+          - text: Ich weiß, was am Höhepunkt passiert.
+            source: /nach-muster-schreiben/luegengeschichte/#uebung
+        solution: |
+          Ein Beispiel für eine Fabel: Wer handelt? Eine eitle Elster und eine schlaue Katze. Wann und wo? Auf einem
+          Bauernhof. Handlung: Die Elster sitzt mit einem Ring auf dem Zaun (Ausgangslage). Die Katze lobt ihr Glitzern
+          (Aktion). Die Elster will den Ring zeigen und lässt ihn fallen (Reaktion). Die Katze trägt ihn fort (Ergebnis).
+          Lehre: Wer angeben will, verliert leicht, was er hat.
+  - type: section
+    id: uebung
+    title: Schreiben und überarbeiten
+    blocks:
+      - type: open-task
+        id: eg-text
+        task: Schreib jetzt deine Fabel oder Lügengeschichte nach deinem Bauplan. Prüf sie danach mit der Checkliste.
+        points:
+          - text: Jedes Feld des Steckbriefs passt zu meiner Geschichte.
+            source: /nach-muster-schreiben/eigene-geschichte/#plan
+          - text: Meine Geschichte hat einen Höhepunkt.
+            source: /nach-muster-schreiben/vorlage-aendern/#kurve
+          - text: "Fabel: Die Lehre folgt aus der Handlung."
+            source: /fabel/handlungstreppe/#treppe
+          - text: "Lügengeschichte: Die Übertreibungen steigern sich."
+            source: /nach-muster-schreiben/luegengeschichte/#uebung
+          - text: Ich habe meine Geschichte zur Probe laut gelesen und unklare Sätze verbessert.
+            kind: form
+        solution: |
+          Eine Fabel nach dem Bauplan oben: Eine Elster saß mit einem glitzernden Ring auf dem Zaun. Da kam die Katze
+          und rief: „Wie schön du glänzt! Zeig mir doch deinen Schatz!“ Die Elster wollte angeben, öffnete den Schnabel,
+          und der Ring fiel ins Gras. Die Katze nahm ihn und trug ihn fort. Wer angeben will, verliert leicht, was er
+          hat.
+      - type: single-choice
+        id: eg-pruefen
+        text: "Lea hat eine Lügengeschichte geschrieben. Sie beginnt: „Gestern flog ich auf einem Drachen zum Mond.“ Welche Frage der Checkliste zeigt ihr, was sie verbessern sollte?"
+        options:
+          - text: Passt jedes Feld des Steckbriefs? Der Anfang ist nicht glaubwürdig.
+            correct: true
+            info: Eine Lügengeschichte beginnt alltäglich. Mit dem Flug zum Mond ist das Unmögliche schon am Anfang verbraucht.
+          - text: Folgt die Lehre aus der Handlung?
+            correct: false
+            info: Diese Frage gilt für die Fabel. Eine Lügengeschichte braucht keine Lehre.
+          - text: Keine, der Anfang ist schön spannend.
+            correct: false
+            info: Spannend ja, aber danach kann es nicht mehr steigen. Die größte Übertreibung gehört an den Höhepunkt.
+        explanation: Mit der Checkliste prüfst du Feld für Feld. Hier fehlt der glaubwürdige Anfang aus dem Steckbrief.
+      - type: single-choice
+        id: eg-ueberarbeiten
+        text: "Tom schreibt: „Eine Maus teilt ihr Korn mit einem hungrigen Spatz. Im Winter bringt der Spatz ihr Beeren. Lehre: Wer schnell ist, gewinnt.“ Bei welcher Frage der Checkliste fällt seine Fabel durch?"
+        options:
+          - text: Folgt die Lehre aus der Handlung?
+            correct: true
+            info: In der Handlung helfen sich die Tiere gegenseitig. Um Schnelligkeit geht es nirgends. Die Lehre passt nicht.
+          - text: Hat die Geschichte einen Höhepunkt?
+            correct: false
+            info: Der Höhepunkt ist da, als der Spatz im Winter mit den Beeren kommt.
+          - text: Handeln Tiere wie Menschen?
+            correct: false
+            info: Maus und Spatz teilen und schenken wie Menschen. Dieses Feld passt.
+        explanation: "Eine passende Lehre wäre: „Wer anderen hilft, dem wird auch geholfen.“ An Station 4 prüfst du jede Frage der Checkliste."
+      - type: text
+        text: Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und selbst nach einem Muster schreiben. Die vier Steckbriefe bleiben dein Werkzeug, auch für spätere Geschichten.

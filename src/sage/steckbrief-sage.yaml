@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Steckbrief der Sage
+description: Woran du eine Sage erkennst – ein echter Ort, oft eine Zeit, und eine Geschichte, die wahr sein will.
+competencies: [sage]
+scope: |
+  Die Seite führt den Steckbrief der Sage ein, mit vier Feldern. Wann und wo spielt es? An einem echten Ort, den es
+  heute noch gibt (eine Stadt, eine Burg, ein Berg, ein Fluss), oft zu einer genannten Zeit, etwa „im Jahr 1284“.
+  Wer handelt? Menschen aus der Gegend, manchmal bekannte Personen wie ein Kaiser, und übernatürliche Wesen wie Riesen,
+  Geister, der Teufel oder ein Wassermann. Was ist wunderbar? Etwas Übernatürliches, das sich die Leute früher nicht
+  erklären konnten. Will die Geschichte wahr sein? Ja: Sie nennt oft einen Beweis („Noch heute zeigt man …“) oder
+  beruft sich auf Zeugen. Sagen wurden lange mündlich erzählt; die Brüder Grimm haben sie 1816 und 1818 gesammelt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein seltsamer Beweis
+    blocks:
+      - type: text
+        text: |
+          Lies diesen Satz: **„Noch heute zeigt man am Ufer den Stein, auf dem der Wassermann seine Socken trocknete.“**
+
+          Einen Wassermann gibt es nicht. Trotzdem tut der Satz so, als könnte man nachsehen gehen.
+      - type: single-choice
+        id: ss-beweis
+        text: Warum erwähnt der Satz den Stein, den man „noch heute“ sehen kann?
+        options:
+          - text: Die Geschichte will, dass man ihr glaubt.
+            correct: true
+            info: Der Stein soll beweisen, dass es den Wassermann wirklich gab. So will die Geschichte als wahr gelten.
+          - text: Der Stein ist das wichtigste Wunder der Geschichte.
+            correct: false
+            info: Das Wunder ist der Wassermann selbst. Der Stein ist nur ein Beweisstück.
+          - text: Der Satz beschreibt, wie das Ufer aussieht.
+            correct: false
+            info: Eine Beschreibung bräuchte keinen Wassermann. Der Satz will etwas beweisen.
+        explanation: So spricht eine Sage. Auf dieser Seite lernst du ihren Steckbrief kennen und zeigst an Textstellen, woran man sie erkennt.
+  - type: section
+    id: steckbrief
+    title: Der Steckbrief
+    blocks:
+      - type: text
+        text: |
+          Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht etwas Wunderbares, man sagt auch
+          **Übernatürliches**: etwas, das nach den Gesetzen der Natur nicht möglich ist. Aber die Sage erzählt von einem
+          Ort, den es wirklich gibt, und will wahr sein. Ihr Zeichen im Steckbrief ist ▲.
+      - type: definition
+        term: Sage
+        explanation: Eine alte Geschichte von einem echten Ort, in der etwas Übernatürliches geschieht. Sie wurde lange mündlich erzählt und will als wahr gelten.
+      - type: vue-component
+        id: ss-anzeige
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: sage
+        nojs: |
+          **Sage**
+
+          - Wann und wo spielt es? An einem echten Ort, den es heute noch gibt, oft zu einer genannten Zeit.
+          - Wer handelt? Menschen aus der Gegend, manchmal bekannte Personen, und übernatürliche Wesen wie Riesen oder Geister.
+          - Was ist wunderbar? Etwas Übernatürliches geschieht, das sich die Leute nicht erklären konnten.
+          - Will die Geschichte wahr sein? Ja. Sie nennt oft einen Beweis: „Noch heute kann man … sehen.“
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Ein echter Ort, eine Jahreszahl oder ein Beweis wie „noch heute“ sind die Signale der Sage. Achte auf Namen, die du auf einer Landkarte finden könntest.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: ss-steckbrief
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: sage
+          anzahl: 6
+          texte:
+            aufgabe: Welches Merkmal der {gattung} zeigt jede Textstelle? Leg jede Karte auf ein Feld.
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+            weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                s-maeuseturm: ort-zeit
+                s-teufelsbruecke: wunderbares
+                s-erzaehlen-leute: wahrheit
+                s-spuren: wahrheit
+                s-fischer: figuren
+                s-geist-moor: wunderbares
+          rejected:
+            - seed: 1
+              answer:
+                s-maeuseturm: figuren
+                s-teufelsbruecke: wunderbares
+                s-erzaehlen-leute: wahrheit
+                s-spuren: wahrheit
+                s-fischer: figuren
+                s-geist-moor: wunderbares
+      - type: matching
+        id: ss-zuordnen
+        text: Welche Frage des Steckbriefs beantwortet jede Textstelle am deutlichsten?
+        pairs:
+          - left: "„Im Jahr 1349 brannte die Mühle bei Lindau ab.“"
+            right: Wann und wo spielt es?
+          - left: "„Ein Zwerg aus dem Berg kam jede Nacht in die Werkstatt.“"
+            right: Wer handelt?
+          - left: "„Das Wasser im Brunnen färbte sich über Nacht rot wie Blut.“"
+            right: Was ist wunderbar?
+          - left: "„Die Leute im Ort schwören, dass es genau so geschehen ist.“"
+            right: Will die Geschichte wahr sein?
+        explanation: "Die Signalwörter: eine Jahreszahl und ein Ortsname, ein Zwerg aus dem Berg, Wasser, das sich unerklärlich färbt, und die Leute, die „schwören“."
+      - type: true-false
+        id: ss-riese-erfunden
+        text: Weil in einer Geschichte ein Riese vorkommt, kann sie keine Sage sein.
+        answer: false
+        explanation: Übernatürliche Wesen wie Riesen gibt es in Märchen und in Sagen. Die Sage erzählt trotzdem so, als wäre es wirklich geschehen, an einem echten Ort.
+      - type: single-choice
+        id: ss-anfang
+        text: Welcher Anfang passt am besten zu einer Sage?
+        options:
+          - text: "„Bei Bingen am Rhein steht im Fluss ein alter Turm. Von ihm erzählt man sich Folgendes …“"
+            correct: true
+            info: Ein echter Ort, ein Turm, den man sehen kann, und „man erzählt sich“. Das sind Signale der Sage.
+          - text: "„Es war einmal ein König, der hatte drei Töchter.“"
+            correct: false
+            info: Die Formel „Es war einmal“ und die Zahl Drei gehören zum Märchen.
+          - text: "„Am Montag besuchte unsere Klasse den Turm in Bingen.“"
+            correct: false
+            info: Der Ort ist echt, aber übernatürlich ist nichts. So beginnt ein Bericht über einen Ausflug.
+        explanation: Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Bericht hat nur den Ort, das Märchen nur das Wunderbare.
+      - type: text
+        text: Jetzt kennst du zwei Steckbriefe. Auf der nächsten Seite legst du sie nebeneinander und sortierst, was zum Märchen, zur Sage oder zu beiden gehört.

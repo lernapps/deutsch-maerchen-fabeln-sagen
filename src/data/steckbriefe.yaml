@@ -1,0 +1,69 @@
+# Die Steckbriefe der Gattungen (K-06). Merkmal-ids sind über Apps hinweg gleich: dieselbe id ist dieselbe Frage,
+# der Merksatz gilt für die Gattung. Neue Gattungen ergänzen, vorhandene ids nicht umbenennen.
+- id: maerchen
+  name: Märchen
+  zeichen: "◆"
+  merkmale:
+    - id: anfang-schluss
+      frage: Wie fängt es an, wie hört es auf?
+      merksatz: "Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, am Schluss ein glückliches Ende wie „… und wenn sie nicht gestorben sind, so leben sie noch heute“."
+    - id: ort-zeit
+      frage: Wann und wo spielt es?
+      merksatz: Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit.
+    - id: figuren
+      frage: Wer handelt?
+      merksatz: Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere.
+    - id: wunderbares
+      frage: Was ist wunderbar?
+      merksatz: "Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung."
+    - id: zahlen
+      frage: Welche Zahlen und Wiederholungen gibt es?
+      merksatz: "Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal."
+- id: sage
+  name: Sage
+  zeichen: "▲"
+  merkmale:
+    - id: ort-zeit
+      frage: Wann und wo spielt es?
+      merksatz: An einem echten Ort, den es heute noch gibt, oft zu einer genannten Zeit.
+    - id: figuren
+      frage: Wer handelt?
+      merksatz: Menschen aus der Gegend, manchmal bekannte Personen, und übernatürliche Wesen wie Riesen oder Geister.
+    - id: wunderbares
+      frage: Was ist wunderbar?
+      merksatz: Etwas Übernatürliches geschieht, das sich die Leute nicht erklären konnten.
+    - id: wahrheit
+      frage: Will die Geschichte wahr sein?
+      merksatz: "Ja. Sie nennt oft einen Beweis: „Noch heute kann man … sehen.“"
+- id: fabel
+  name: Fabel
+  zeichen: "●"
+  merkmale:
+    - id: figuren
+      frage: Wer handelt?
+      merksatz: Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft.
+    - id: ort-zeit
+      frage: Wann und wo spielt es?
+      merksatz: Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“.
+    - id: handlung
+      frage: Wie läuft die Handlung ab?
+      merksatz: "Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet."
+    - id: lehre
+      frage: Was lehrt die Geschichte?
+      merksatz: Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
+- id: luegengeschichte
+  name: Lügengeschichte
+  zeichen: "■"
+  merkmale:
+    - id: erzaehler
+      frage: Wer erzählt?
+      merksatz: Meist ein Ich-Erzähler, der sagt, er sei selbst dabei gewesen.
+    - id: anfang
+      frage: Wie fängt es an?
+      merksatz: Glaubwürdig und alltäglich, so dass man zuerst nichts merkt.
+    - id: uebertreibung
+      frage: Wie wird übertrieben?
+      merksatz: Die Übertreibungen steigern sich, bis etwas ganz Unmögliches passiert.
+    - id: wahrheit
+      frage: Will die Geschichte wahr sein?
+      merksatz: Ja. Der Erzähler beteuert, alles sei wahr, obwohl es unmöglich ist.

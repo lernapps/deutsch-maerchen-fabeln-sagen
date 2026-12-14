@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ein Märchen lesen
+description: "„Der süße Brei“ der Brüder Grimm lesen und für jedes Feld des Steckbriefs einen Beleg im Text finden."
+competencies: [maerchen]
+scope: |
+  Die Kinder lesen das Märchen „Der süße Brei“ der Brüder Grimm (Kinder- und Hausmärchen, Ausgabe 1857, Nr. 103,
+  Rechtschreibung angepasst). Ein armes Mädchen bekommt im Wald von einer alten Frau ein Töpfchen, das auf „Töpfchen,
+  koche“ süßen Brei kocht und auf „Töpfchen, steh“ aufhört. Die Mutter kennt das zweite Wort nicht, der Brei füllt
+  die ganze Stadt, bis das Mädchen heimkommt. Die Kinder finden Belege für die Felder des Steckbriefs: der Anfang „Es
+  war einmal“, Ort und Zeit ohne Namen (der Wald, die Stadt, „auf eine Zeit“), die Figuren (das Mädchen, die Mutter,
+  die alte Frau als Helferin), das Wunderbare (ein Topf, der auf ein Wort kocht und aufhört), die Wiederholung und
+  Steigerung (die Küche, das Haus, das zweite Haus, die Straße) und der lustige Schluss. Ein Beleg ist eine Stelle im
+  Text mit Zeilenangabe.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was erwartest du?
+    blocks:
+      - type: single-choice
+        id: ml-titel
+        text: "Das Märchen heißt „Der süße Brei“. Was wird darin wahrscheinlich wunderbar sein?"
+        options:
+          - text: Etwas mit dem Brei geht nicht mit rechten Dingen zu.
+            correct: true
+            info: Im Titel steht nur der Brei. In einem Märchen kann gerade an so etwas Einfachem Zauber hängen.
+          - text: Ein Koch erklärt, wie man Brei kocht.
+            correct: false
+            info: So etwas steht in einem Kochbuch. Ein Märchen erzählt eine erfundene Geschichte.
+          - text: In einer echten Stadt gibt es ein bekanntes Brei-Geschäft.
+            correct: false
+            info: Ein echter Ort und ein echtes Geschäft passen nicht zum Märchen. Es spielt irgendwo.
+        explanation: Lies das Märchen und prüfe deine Vermutung. Auf dieser Seite findest du für jedes Feld des Steckbriefs eine Stelle im Text, die es zeigt.
+  - type: section
+    id: text
+    title: Das Märchen
+    blocks:
+      - type: text
+        text: |
+          Lies das Märchen einmal ganz. Die Nummern am Rand zählen die Zeilen. So kannst du eine Stelle genau angeben,
+          zum Beispiel „Z. 3“. Wenn du willst, markierst du Stellen mit den fünf Feldern des Steckbriefs. Deine
+          Markierungen bleiben nur auf diesem Gerät.
+
+          Diese Fassung ist fast 170 Jahre alt. Ein paar Wörter klingen deshalb alt: „ledig sein“ heißt hier „los sein“,
+          „auf eine Zeit“ heißt „einmal“, und „sich durchessen“ heißt, sich den Weg durch den Brei frei zu essen.
+      - type: vue-component
+        id: ml-lesen
+        component: TextReader
+        props:
+          id: der-suesse-brei
+          name: Der süße Brei, Märchen der Brüder Grimm
+          categories:
+            - { id: anfang-schluss, name: Anfang und Schluss }
+            - { id: ort-zeit, name: Ort und Zeit }
+            - { id: figuren, name: Figuren }
+            - { id: wunderbares, name: Wunderbares }
+            - { id: zahlen, name: Wiederholungen }
+          text: { file: der-suesse-brei }
+          credit: { file: der-suesse-brei, as: credit }
+        nojs: { file: der-suesse-brei }
+  - type: section
+    id: uebung
+    title: Belege finden
+    blocks:
+      - type: text
+        text: Markiere die Stelle, nach der gefragt ist. Es zählt, dass du die Stelle triffst. Ein Wort mehr oder weniger am Rand ist nicht schlimm.
+      - type: vue-component
+        id: ml-belege
+        component: MarkingExercise
+        props:
+          text: { file: der-suesse-brei }
+          credit: { file: der-suesse-brei, as: credit }
+          tasks:
+            - task: "Feld „Wie fängt es an, wie hört es auf?“: Markiere den Märchenanfang."
+              category: Anfang
+              passages:
+                - Es war einmal ein armes frommes Mädchen
+            - task: "Feld „Wer handelt?“: Markiere die Stelle, an der die Helferin auftaucht."
+              category: Helferin
+              passages:
+                - begegnete ihm da eine alte Frau
+            - task: "Feld „Was ist wunderbar?“: Markiere die beiden Stellen, an denen Zauberei wirkt."
+              category: Wunderbares
+              passages:
+                - so kochte es guten süßen Hirsenbrei
+                - da steht es und hört auf zu kochen
+            - task: "Feld „Welche Zahlen und Wiederholungen gibt es?“: Markiere die Stelle mit einer Aufzählung, die sich Schritt für Schritt steigert."
+              category: Wiederholung
+              passages:
+                - die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße
+            - task: "Feld „Wann und wo spielt es?“: Markiere die erste Ortsangabe im Märchen. Sie nennt keinen Namen."
+              category: Ort
+              passages:
+                - Da ging das Kind hinaus in den Wald
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Es war einmal ein armes frommes Mädchen }
+            - seed: 3
+              answer:
+                - { quote: so kochte es guten süßen Hirsenbrei }
+                - { quote: da steht es und hört auf zu kochen }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Mutter allein }
+            - seed: 3
+              answer:
+                - { quote: so kochte es guten süßen Hirsenbrei }
+      - type: true-false
+        id: ml-stadt
+        text: "Im Märchen „Der süße Brei“ hat die Stadt einen Namen."
+        answer: false
+        explanation: "Der Text sagt nur „die Stadt“ und „in den Wald“. Ohne Namen kann es überall sein. Das passt zum Feld „Wann und wo spielt es?“ des Märchens."
+      - type: single-choice
+        id: ml-schluss
+        text: "Der Schluss lautet: „und wer wieder in die Stadt wollte, der musste sich durchessen.“ Was zeigt er?"
+        options:
+          - text: Es geht gut aus, und das auf lustige Weise.
+            correct: true
+            info: Das Mädchen hält den Topf an, die Not ist vorbei. Übrig bleibt nur ein Berg Brei, durch den man sich essen muss.
+          - text: Die Geschichte will beweisen, dass sie wahr ist.
+            correct: false
+            info: Einen Beweis wie „Noch heute sieht man …“ gibt es hier nicht. Niemand soll glauben, dass es wirklich so war.
+          - text: Die Geschichte endet traurig.
+            correct: false
+            info: Am Ende hört der Brei auf, und niemand kommt zu Schaden. Traurig ist daran nichts.
+        explanation: Nicht jedes Märchen endet mit „und wenn sie nicht gestorben sind“. Aber fast jedes endet gut.
+      - type: single-choice
+        id: ml-mutter
+        text: Warum kann die Mutter das Töpfchen nicht anhalten?
+        options:
+          - text: Sie kennt das Wort nicht, mit dem es aufhört.
+            correct: true
+            info: "„aber sie weiß das Wort nicht“ steht im Text. Der Zauber gehorcht nur dem richtigen Wort."
+          - text: Der Topf ist kaputtgegangen.
+            correct: false
+            info: Davon steht nichts im Text. Lies noch einmal, was die Mutter weiß und was nicht.
+          - text: Die alte Frau hat es verboten.
+            correct: false
+            info: Die alte Frau kommt nur am Anfang vor. Sie verbietet nichts.
+        explanation: An einem Zauberspruch hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem.
+      - type: text
+        text: Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jedes Feld des Steckbriefs einen hast. Im nächsten Kapitel lernst du eine Nachbarin des Märchens kennen, die Sage.

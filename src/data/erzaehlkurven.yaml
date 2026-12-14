@@ -1,0 +1,82 @@
+# Geschichten für die Erzählkurve (K-07), Modus legen. Für diese App geschrieben (CC BY 4.0): eine Lügengeschichte
+# nach Bürgers Münchhausen (1786), eine eigene Lügengeschichte und eine Fabel nach Äsop. rang ordnet die Abschnitte
+# in einer Zone; grund sagt, ob ein Abschnitt vorstellt, die Übertreibung steigert, sie auf die Spitze treibt oder löst.
+- id: kirchturm
+  titel: Das Pferd auf dem Kirchturm
+  abschnitte:
+    - id: k-reise
+      text: Ich ritt mitten im Winter nach Russland, denn im Winter sind die Wege gut gefroren.
+      zone: einleitung
+      rang: 1
+      grund: "Dieser Abschnitt stellt vor: wer, wann, wohin. Er klingt noch ganz glaubwürdig. Das ist die Einleitung."
+    - id: k-schnee
+      text: Es schneite so lange, bis das ganze Land unter einer dicken Decke lag. Kein Dorf, kein Baum war mehr zu sehen.
+      zone: spannungsaufbau
+      rang: 1
+      grund: "Hier beginnt die Übertreibung: so viel Schnee, dass ein ganzes Dorf verschwindet. Danach wird es noch schlimmer."
+    - id: k-pfahl
+      text: Ich band mein Pferd an ein spitzes Holz, das aus dem Schnee ragte, und schlief ein.
+      zone: spannungsaufbau
+      rang: 2
+      grund: "Das Pferd wird an ein Holz im Schnee gebunden. Das braucht der Höhepunkt, also kommt es vorher."
+    - id: k-turm
+      text: Am Morgen war der Schnee geschmolzen, und mein Pferd hing oben an der Spitze des Kirchturms.
+      zone: hoehepunkt
+      rang: 1
+      grund: "Hier wird es ganz unmöglich: ein Pferd an der Kirchturmspitze. Das ist der Höhepunkt."
+    - id: k-schuss
+      text: Ich schoss den Zügel entzwei, mein Pferd landete neben mir, und ich ritt weiter.
+      zone: schluss
+      rang: 1
+      grund: "Hier löst sich alles: Das Pferd ist wieder unten. Das ist der Schluss."
+- id: riesenfisch
+  titel: Der Fisch, so groß wie ein Schiff
+  abschnitte:
+    - id: r-see
+      text: Letzten Sommer ging ich mit meinem Onkel an den See zum Angeln.
+      zone: einleitung
+      rang: 1
+      grund: "Ein ganz normaler Anfang: wer, wann, wo. Noch glaubt man alles. Das ist die Einleitung."
+    - id: r-hund
+      text: Zuerst biss ein Fisch an, der so groß war wie ein Hund.
+      zone: spannungsaufbau
+      rang: 1
+      grund: "Die erste Übertreibung ist noch klein: ein Fisch so groß wie ein Hund. Die größeren kommen danach."
+    - id: r-boot
+      text: Dann fing ich einen, der war so groß wie unser Boot.
+      zone: spannungsaufbau
+      rang: 2
+      grund: "Die Übertreibung steigert sich: vom Hund zum Boot. Sie steht nach der kleineren."
+    - id: r-schiff
+      text: Zum Schluss hing ein Fisch am Haken, so groß wie ein Schiff, und er zog den ganzen See hinter sich her.
+      zone: hoehepunkt
+      rang: 1
+      grund: "Ein Fisch, der einen ganzen See hinter sich herzieht: Hier ist die Übertreibung am größten. Das ist der Höhepunkt."
+    - id: r-wahr
+      text: Ich ließ den Fisch wieder schwimmen und ging nach Hause. Ehrenwort, genau so war es!
+      zone: schluss
+      rang: 1
+      grund: "Hier endet es, und der Erzähler beteuert, dass alles wahr ist. Das ist der Schluss."
+- id: fabel-kurve
+  titel: Der Fuchs und der Rabe
+  abschnitte:
+    - id: fk-ast
+      text: Ein Rabe sitzt mit einem Stück Käse auf einem Ast. Unten steht ein hungriger Fuchs.
+      zone: einleitung
+      rang: 1
+      grund: "Dieser Abschnitt stellt die beiden Tiere und die Lage vor. Das ist die Einleitung."
+    - id: fk-lob
+      text: Der Fuchs lobt den Raben und bittet ihn, zu singen.
+      zone: spannungsaufbau
+      rang: 1
+      grund: "Mit dem Lob baut sich die Spannung auf: Fällt der Rabe darauf herein?"
+    - id: fk-schnabel
+      text: Der Rabe öffnet den Schnabel, und der Käse fällt herunter.
+      zone: hoehepunkt
+      rang: 1
+      grund: "Hier entscheidet sich alles: Der Käse fällt. Die Pointe der Fabel ist ihr Höhepunkt."
+    - id: fk-spott
+      text: "Der Fuchs schnappt den Käse und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
+      zone: schluss
+      rang: 1
+      grund: "Danach ist alles entschieden. Der Fuchs spricht nur noch aus, was geschehen ist. Das ist der Schluss."

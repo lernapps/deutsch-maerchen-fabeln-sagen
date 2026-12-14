@@ -1,0 +1,187 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Lügengeschichte
+description: Der Steckbrief der Lügengeschichte und ihre Kurve – Übertreibungen, die sich steigern, bis etwas ganz Unmögliches passiert.
+competencies: [nach-textmuster-schreiben]
+scope: |
+  Die Seite stellt die Lügengeschichte als Schreibmuster vor, mit einem Steckbrief aus vier Feldern. Wer erzählt? Meist
+  ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die
+  Übertreibungen steigern sich, bis etwas ganz Unmögliches passiert, das ist der Höhepunkt. Will die Geschichte wahr
+  sein? Ja, der Erzähler beteuert, alles sei wahr. Berühmt sind die Lügengeschichten des Barons von Münchhausen, die
+  Gottfried August Bürger 1786 auf Deutsch veröffentlicht und erweitert hat. Beispiel ist „Das Pferd auf dem Kirchturm“, eine für diese App
+  geschriebene Nacherzählung nach Bürger. Auf der Erzählkurve liegt der glaubwürdige Anfang in der Einleitung, die
+  steigenden Übertreibungen im Spannungsaufbau, das ganz Unmögliche am Höhepunkt und die Auflösung mit der Beteuerung im
+  Schluss.
+blocks:
+  - type: section
+    id: einstieg
+    title: Glaubst du das?
+    blocks:
+      - type: text
+        text: |
+          Ein Mann erzählt: **„Ich zog mich mitsamt meinem Pferd an meinem eigenen Zopf aus dem Sumpf.“** Und er schwört,
+          dass es wahr ist.
+      - type: single-choice
+        id: lg-zopf
+        text: Warum erzählt jemand so etwas?
+        options:
+          - text: Er will mit einer unmöglichen Geschichte unterhalten und zum Lachen bringen.
+            correct: true
+            info: Jeder weiß, dass das nicht geht. Gerade darum ist es lustig, dass er es als wahr erzählt.
+          - text: Er will genau berichten, was passiert ist.
+            correct: false
+            info: Ein Bericht erzählt sachlich, was wirklich geschah. Das hier kann gar nicht geschehen sein.
+          - text: Er will eine Lehre für Menschen erzählen.
+            correct: false
+            info: Eine Lehre gehört zur Fabel. Diese Geschichte will vor allem unterhalten.
+        explanation: So spricht eine Lügengeschichte. Auf dieser Seite lernst du ihren Steckbrief kennen und siehst, wie sie ihre Spannung aufbaut.
+  - type: section
+    id: steckbrief
+    title: Der Steckbrief
+    blocks:
+      - type: text
+        text: |
+          Die berühmtesten Lügengeschichten erzählt der Baron von Münchhausen. Den Baron gab es wirklich, die Geschichten
+          aber sind erfunden. Gottfried August Bürger hat sie 1786 auf Deutsch veröffentlicht und erweitert. Der Steckbrief der **Lügengeschichte** hat das Zeichen ■.
+      - type: definition
+        term: Lügengeschichte
+        explanation: Eine Geschichte, in der jemand ganz unmögliche Erlebnisse so erzählt, als seien sie wahr. Die Übertreibungen werden immer größer.
+      - type: vue-component
+        id: lg-anzeige
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: luegengeschichte
+        nojs: |
+          **Lügengeschichte**
+
+          - Wer erzählt? Meist ein Ich-Erzähler, der sagt, er sei selbst dabei gewesen.
+          - Wie fängt es an? Glaubwürdig und alltäglich, so dass man zuerst nichts merkt.
+          - Wie wird übertrieben? Die Übertreibungen steigern sich, bis etwas ganz Unmögliches passiert.
+          - Will die Geschichte wahr sein? Ja. Der Erzähler beteuert, alles sei wahr, obwohl es unmöglich ist.
+      - type: text
+        text: Lies eine solche Geschichte. Achte darauf, wie es glaubwürdig beginnt und immer unmöglicher wird.
+      - type: vue-component
+        id: lg-lesen
+        component: TextReader
+        props:
+          id: das-pferd-auf-dem-kirchturm
+          name: Das Pferd auf dem Kirchturm, Nacherzählung nach Bürger
+          categories:
+            - { id: erzaehler, name: Ich-Erzähler }
+            - { id: anfang, name: Glaubwürdiger Anfang }
+            - { id: uebertreibung, name: Übertreibung }
+            - { id: wahrheit, name: Will wahr sein }
+          text: { file: das-pferd-auf-dem-kirchturm }
+          credit: { file: das-pferd-auf-dem-kirchturm, as: credit }
+        nojs: { file: das-pferd-auf-dem-kirchturm }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: lg-steckbrief
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: luegengeschichte
+          anzahl: 5
+          texte:
+            aufgabe: Welches Merkmal der {gattung} zeigt jede Textstelle? Leg jede Karte auf ein Feld.
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+            weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                l-erst-dann: uebertreibung
+                l-ich-ritt: anfang
+                l-erlebt: erzaehler
+                l-glaubt-mir: wahrheit
+                l-fruehstueck: anfang
+          rejected:
+            - seed: 1
+              answer:
+                l-erst-dann: erzaehler
+                l-ich-ritt: anfang
+                l-erlebt: erzaehler
+                l-glaubt-mir: wahrheit
+                l-fruehstueck: anfang
+      - type: text
+        text: Leg jeden Abschnitt auf die Erzählkurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht.
+      - type: vue-component
+        id: lg-kurve
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          geschichten: { data: erzaehlkurven }
+          auswahl: kirchturm,riesenfisch
+          texte:
+            aufgabe: "Leg die Abschnitte von „{titel}“ auf die Erzählkurve."
+            zonen:
+              - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
+              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird die Übertreibung größer?" }
+              - { id: hoehepunkt, name: Höhepunkt, frage: "Ist es jetzt ganz unmöglich?" }
+              - { id: schluss, name: Schluss, frage: "Löst es sich?" }
+            vorrat: Abschnitte
+            zone: "{n} {zone}, {anzahl} Abschnitte"
+            platz: "Platz {platz} von {von} im Spannungsaufbau"
+            hoch: hoch
+            runter: runter
+            leer: hier ablegen
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Abschnitten: {karte}"
+            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Stellt er vor? Wird es größer? Entscheidet es sich hier? Löst es sich?"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
+            unbeantwortet: Leg jeden Abschnitt in eine Zone. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  r-see: einleitung
+                  r-hund: spannungsaufbau
+                  r-boot: spannungsaufbau
+                  r-schiff: hoehepunkt
+                  r-wahr: schluss
+                folge:
+                  - r-hund
+                  - r-boot
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  r-see: einleitung
+                  r-hund: schluss
+                  r-boot: spannungsaufbau
+                  r-schiff: hoehepunkt
+                  r-wahr: schluss
+                folge:
+                  - r-boot
+      - type: ordering
+        id: lg-steigern
+        text: Ordne die Übertreibungen von der kleinsten zur größten, so wie sie in einer Lügengeschichte aufeinander folgen.
+        items:
+          - Mein Hund bellt im Takt der Musik.
+          - Mein Hund spricht ein paar Wörter.
+          - Mein Hund hält in der Schule einen Vortrag.
+          - Mein Hund fliegt als Astronaut zum Mond.
+        explanation: Im Takt bellen ist erstaunlich, sprechen noch mehr, ein Vortrag unglaublich, ein Flug zum Mond ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
+      - type: true-false
+        id: lg-anfang
+        text: Eine gute Lügengeschichte beginnt gleich mit der größten Übertreibung.
+        answer: false
+        explanation: Sie beginnt glaubwürdig, damit man zuerst nichts merkt. Die größte Übertreibung kommt am Höhepunkt.
+      - type: text
+        text: Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um und planst eine eigene Geschichte.

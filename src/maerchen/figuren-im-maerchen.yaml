@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Figuren im Märchen
+description: Held oder Heldin, Gegenspieler, Helfer – die festen Rollen im Märchen, und was eine Figurenkarte über eine Figur sagt.
+competencies: [maerchen]
+scope: |
+  Die Seite vertieft das Feld „Wer handelt?“ des Märchen-Steckbriefs. Im Märchen haben die Figuren feste Rollen: Der
+  Held oder die Heldin ist gut und muss eine Aufgabe lösen, oft ist es das jüngste oder ärmste Kind. Der Gegenspieler
+  oder die Gegenspielerin ist böse und will das verhindern, etwa eine Hexe, eine Stiefmutter oder eine böse Königin.
+  Helfer unterstützen den Helden, oft Tiere, Zwerge oder ein altes Männlein. Gut und Böse sind klar getrennt, und am
+  Ende wird das Gute belohnt. Eine Figurenkarte hält fest, wie eine Figur aussieht, wie sie ist (aus dem Handeln
+  erschlossen), was sie will und zu wem sie wie steht. Beispiel ist Aschenputtel aus dem gleichnamigen Märchen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hilft hier?
+    blocks:
+      - type: single-choice
+        id: fm-alte-frau
+        text: "Ein armes Mädchen hat nichts zu essen. Im Wald schenkt ihm eine alte Frau ein Töpfchen, das von selbst süßen Brei kocht. Welche Rolle hat die alte Frau?"
+        options:
+          - text: Sie ist die Helferin.
+            correct: true
+            info: Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
+          - text: Sie ist die Heldin.
+            correct: false
+            info: Die Heldin ist die Figur, die ein Problem hat. Die alte Frau hat keins, sie weiß schon Bescheid.
+          - text: Sie ist die Gegenspielerin.
+            correct: false
+            info: Eine Gegenspielerin will der Heldin schaden. Die alte Frau tut das Gegenteil.
+        explanation: So beginnt das Märchen „Der süße Brei“. Auf dieser Seite lernst du die festen Rollen der Märchenfiguren kennen und beschreibst eine Figur genauer.
+  - type: section
+    id: figuren
+    title: Feste Rollen
+    blocks:
+      - type: text
+        text: |
+          Im Steckbrief des Märchens fragt ein Feld: **Wer handelt?** Die Antwort ist fast immer gleich gebaut. Es gibt
+          drei Rollen:
+
+          - Der **Held** oder die **Heldin** ist gut. Er oder sie hat ein Problem oder eine Aufgabe. Oft ist es das
+            jüngste, ärmste oder kleinste Kind, über das alle lachen.
+          - Der **Gegenspieler** oder die **Gegenspielerin** ist böse und will dem Helden schaden, zum Beispiel eine Hexe
+            oder eine Stiefmutter.
+          - **Helfer** unterstützen den Helden. Oft sind es Tiere, Zwerge oder ein altes Männlein.
+
+          Gut und Böse sind im Märchen klar getrennt. Am Ende wird das Gute belohnt und das Böse bestraft.
+      - type: definition
+        term: Held, Heldin
+        explanation: Die Hauptfigur, um die es in der Geschichte geht. Im Märchen ist sie gut und löst am Ende ihre Aufgabe.
+      - type: definition
+        term: Gegenspieler, Gegenspielerin
+        explanation: Die Figur, die dem Helden oder der Heldin schaden will.
+      - type: text
+        text: |
+          Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
+          (Wie sieht die Figur aus?), **Eigenschaften** (Wie ist sie?), **Wünsche** (Was will, hofft oder fürchtet sie?)
+          und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
+          erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: fm-rollen
+        text: Welche Rolle hat jede Figur in ihrem Märchen?
+        pairs:
+          - left: Aschenputtel, das von früh bis spät arbeiten muss
+            right: Heldin
+          - left: die Stiefmutter, die Aschenputtel nicht zum Fest lässt
+            right: Gegenspielerin
+          - left: die Tauben, die Aschenputtel die Linsen auslesen helfen
+            right: Helfer
+        explanation: Aschenputtel hat das Problem, die Stiefmutter macht es ihr schwer, und die Tauben helfen ihr. So sind die Rollen in fast jedem Märchen verteilt.
+      - type: text
+        text: Jetzt beschreibst du Aschenputtel genauer. Tippe eine Textstelle an und dann das Feld der Figurenkarte, in das sie gehört.
+      - type: vue-component
+        id: fm-figurenkarte
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figuren }
+          auswahl: aschenputtel
+          anzahl: 5
+          texte:
+            aufgabe: In welches Feld der Figurenkarte gehört jede Textstelle über {name}?
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen oder hören?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will, hofft oder fürchtet sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen"
+            falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. Frag dich: Kann man es sehen oder hören? Erschließt man es aus dem Handeln? Will die Figur es? Oder geht es darum, wie sie zu einer anderen Figur steht?"
+            falschEigenschaft: "„{wort}“ passt nicht. {grund}"
+            unbeantwortet: Leg jede Textstelle in ein Feld. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                a-stiefmutter: beziehungen
+                a-asche: aussehen
+                a-arbeit: eigenschaften
+                a-tauben: beziehungen
+                a-fest: wuensche
+          rejected:
+            - seed: 1
+              answer:
+                a-stiefmutter: aussehen
+                a-asche: aussehen
+                a-arbeit: eigenschaften
+                a-tauben: beziehungen
+                a-fest: wuensche
+      - type: single-choice
+        id: fm-woran
+        text: In einem Märchen trifft der Held im Wald eine alte Frau. Woran erkennst du, ob sie Helferin oder Gegenspielerin ist?
+        options:
+          - text: An dem, was sie mit dem Helden tut.
+            correct: true
+            info: Hilft sie ihm, ist sie Helferin. Will sie ihm schaden, ist sie Gegenspielerin. Die alte Frau im „süßen Brei“ hilft, die Hexe bei Hänsel und Gretel schadet.
+          - text: Daran, wie alt sie ist.
+            correct: false
+            info: Alte Frauen gibt es in beiden Rollen. Das Alter sagt nichts über die Rolle.
+          - text: Daran, wie sie aussieht.
+            correct: false
+            info: Das Aussehen kann täuschen. Auch die Hexe bei Hänsel und Gretel wirkt zuerst freundlich.
+        explanation: Die Rolle einer Figur zeigt sich an ihrem Handeln. Das gilt auch für die Eigenschaften auf der Figurenkarte.
+      - type: single-choice
+        id: fm-juengster
+        text: "In einem Märchen lachen alle über den jüngsten Sohn, weil er so gutmütig ist. Welche Rolle hat er wahrscheinlich?"
+        options:
+          - text: Er ist der Held und schafft am Ende, was die anderen nicht schaffen.
+            correct: true
+            info: Im Märchen wird oft gerade der Unterschätzte zum Helden. Sein gutes Herz bringt ihm Hilfe.
+          - text: Er ist der Gegenspieler, weil die anderen ihn nicht mögen.
+            correct: false
+            info: Wer verspottet wird, ist nicht böse. Gegenspieler wollen anderen schaden. Davon steht hier nichts.
+          - text: Er ist ein Helfer der älteren Brüder.
+            correct: false
+            info: Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
+        explanation: Der jüngste, ärmste oder kleinste ist im Märchen oft der Held. Das gehört zu den festen Rollen.
+      - type: text
+        text: Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der nächsten Seite liest du ein ganzes Märchen und findest darin jedes Merkmal.

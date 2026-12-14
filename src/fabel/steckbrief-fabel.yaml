@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Steckbrief der Fabel
+description: Woran du eine Fabel erkennst – Tiere, die wie Menschen handeln, eine kurze Handlung und eine Lehre.
+competencies: [fabel]
+scope: |
+  Die Seite führt den Steckbrief der Fabel ein. Wer handelt? Tiere, die sprechen und handeln wie Menschen; jedes Tier
+  steht für eine menschliche Eigenschaft: der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die
+  Grille sorglos, der Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Wann und wo spielt
+  es? Kaum Ort und Zeit, oft nur „an einem Bach“ oder „im Wald“. Wie läuft die Handlung ab? Kurz, oft mit Rede und
+  Gegenrede. Was lehrt die Geschichte? Eine Lehre für Menschen, oft am Ende als eigener Satz („Moral“). Viele Fabeln
+  gehen auf den Griechen Äsop zurück, der vor etwa 2500 Jahren gelebt haben soll. Die Eigenschaft eines Tieres
+  erschließt man aus seinem Handeln.
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine sprechende Schnecke
+    blocks:
+      - type: text
+        text: |
+          Lies diesen Satz: **„Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“**
+
+          Eine Schnecke, die spricht, und ein Rat, der auch für Menschen gilt.
+      - type: single-choice
+        id: sf-schnecke
+        text: Für wen ist der Rat der Schnecke eigentlich gedacht?
+        options:
+          - text: Für Menschen, die es immer eilig haben.
+            correct: true
+            info: Die Schnecke spricht zum Hasen, aber gemeint sind wir. Wer hetzt, verpasst das Schöne am Weg.
+          - text: Nur für Hasen, die Erdbeeren suchen.
+            correct: false
+            info: Hasen lesen keine Geschichten. Der Rat ist ein Bild für Menschen.
+          - text: Für Schnecken, die schneller werden wollen.
+            correct: false
+            info: Die Schnecke gibt den Rat, sie bekommt ihn nicht.
+        explanation: In einer Fabel sprechen Tiere, aber gemeint sind Menschen. Auf dieser Seite lernst du den Steckbrief der Fabel kennen.
+  - type: section
+    id: steckbrief
+    title: Der Steckbrief
+    blocks:
+      - type: text
+        text: |
+          Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
+          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die Grille sorglos, der
+          Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Viele Fabeln stammen von
+          dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
+      - type: definition
+        term: Fabel
+        explanation: Eine kurze Geschichte, in der Tiere wie Menschen sprechen und handeln. Aus ihr kann man eine Lehre ziehen.
+      - type: definition
+        term: Lehre
+        explanation: Ein Rat oder eine Erkenntnis für Menschen, die aus der Handlung einer Fabel folgt. Ein anderes Wort dafür ist Moral.
+      - type: vue-component
+        id: sf-anzeige
+        component: SteckbriefAnzeige
+        props:
+          gattungen: { data: steckbriefe }
+          gattung: fabel
+        nojs: |
+          **Fabel**
+
+          - Wer handelt? Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft.
+          - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“.
+          - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet.
+          - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Welche Eigenschaft ein Tier hat, steht selten im Text. Du erschließt sie aus dem, was es tut. Wer einen anderen mit Lob hereinlegt, ist listig.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: sf-steckbrief
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: fabel
+          anzahl: 6
+          texte:
+            aufgabe: Welches Merkmal der {gattung} zeigt jede Textstelle? Leg jede Karte auf ein Feld.
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
+            weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                f-im-wald: ort-zeit
+                f-listiger-fuchs: figuren
+                f-lehre-schmeichler: lehre
+                f-stolzer-loewe: figuren
+                f-lehre-hochmut: lehre
+                f-schnecke: figuren
+          rejected:
+            - seed: 1
+              answer:
+                f-im-wald: figuren
+                f-listiger-fuchs: figuren
+                f-lehre-schmeichler: lehre
+                f-stolzer-loewe: figuren
+                f-lehre-hochmut: lehre
+                f-schnecke: figuren
+      - type: text
+        text: "Welche Eigenschaft zeigt das Tier? Lies, was es tut, und wähle das passende Wort."
+      - type: vue-component
+        id: sf-eigenschaft
+        component: Figurenkarte
+        props:
+          modus: eigenschaft
+          figuren: { data: figuren }
+          auswahl: fuchs,ameise,grille,loewe,hase,schildkroete
+          texte:
+            aufgabe: Was sagt diese Handlung über {name}?
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: "Was kann man sehen oder hören?", zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: "Was will, hofft oder fürchtet sie?", zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen"
+            falschFeld: "„{stelle}“ passt nicht zu {gewaehlt}. Frag dich: Kann man es sehen oder hören? Erschließt man es aus dem Handeln? Will die Figur es? Oder geht es darum, wie sie zu einer anderen Figur steht?"
+            falschEigenschaft: "„{wort}“ passt nicht zu dem, was das Tier tut. {grund}"
+            unbeantwortet: Wähle ein Wort. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer: großmütig
+          rejected:
+            - seed: 1
+              answer: geizig
+      - type: matching
+        id: sf-tiere
+        text: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?
+        pairs:
+          - left: der Fuchs
+            right: listig
+          - left: die Ameise
+            right: fleißig
+          - left: der Löwe
+            right: stark und stolz
+          - left: das Lamm
+            right: schwach und unschuldig
+        explanation: In Fabeln haben Tiere feste Eigenschaften. Darum weißt du oft schon am Anfang, was von ihnen zu erwarten ist.
+      - type: single-choice
+        id: sf-wolf
+        text: "Ein Wolf wirft einem Lamm vor, es mache ihm das Trinkwasser schmutzig. Dabei trinkt das Lamm weiter unten am Bach. Wofür steht der Wolf?"
+        options:
+          - text: Für einen Starken, der einen Vorwand sucht, um dem Schwachen zu schaden.
+            correct: true
+            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
+          - text: Für ein durstiges Tier, das sauberes Wasser will.
+            correct: false
+            info: Das wäre die Natur. In der Fabel steht der Wolf für eine Eigenschaft von Menschen.
+          - text: Für ein dummes Tier, das nicht weiß, wie ein Bach fließt.
+            correct: false
+            info: Der Wolf weiß genau, dass das Lamm nichts getan hat. Er ist nicht dumm, er ist ungerecht.
+        explanation: In der Fabel stehen Tiere für Menschen. Aus dem, was der Wolf tut, erschließt du, wofür er steht.
+      - type: text
+        text: Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.

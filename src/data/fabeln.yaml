@@ -1,0 +1,120 @@
+# Fabeln als Bauplan für die Handlungstreppe (K-05, Modus lehre). Eigene Nacherzählungen nach Äsop, für diese App
+# geschrieben (CC BY 4.0). Die Schritte stehen in der Reihenfolge, in der sie geschehen: Ausgangslage, Aktion,
+# Reaktion, Ergebnis. Jede Lehre hat einen Grund: Die richtige sagt, warum sie aus der Handlung folgt; jede falsche
+# nennt die Stelle, die ihr widerspricht, oder sagt, dass sie nur zu einer Einzelheit passt.
+- id: fuchs-rabe
+  titel: Der Fuchs und der Rabe
+  quelle: Nacherzählung nach Äsop und La Fontaine, für diese App geschrieben
+  schritte:
+    - id: fr-1
+      text: Ein Rabe sitzt mit einem Stück Käse im Schnabel auf einem Ast. Unten steht ein hungriger Fuchs.
+      grund: "Zuerst muss da sein, worum es geht: der Rabe mit dem Käse und der hungrige Fuchs. Das ist die Ausgangslage."
+    - id: fr-2
+      text: "Der Fuchs ruft: „Wie schön du bist! Wenn deine Stimme so schön ist wie deine Federn, bist du der König der Vögel.“"
+      grund: Der Fuchs lobt den Raben, weil er den Käse haben will. Das geht erst, wenn der Rabe mit dem Käse schon dasitzt.
+    - id: fr-3
+      text: Der Rabe fühlt sich geschmeichelt. Er öffnet den Schnabel, um zu singen.
+      grund: Der Rabe singt, weil der Fuchs ihn gelobt hat. Erst kommt das Lob, dann die Antwort darauf.
+    - id: fr-4
+      text: "Der Käse fällt herunter. Der Fuchs schnappt ihn und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
+      grund: Der Käse fällt erst, wenn der Rabe den Schnabel öffnet. Das ist das Ergebnis.
+  lehren:
+    - id: fr-l1
+      text: Trau keinem, der dich nur lobt, weil er etwas von dir will.
+      richtig: true
+      grund: Der Fuchs lobt den Raben nur, um an den Käse zu kommen. Daraus folgt die Lehre.
+    - id: fr-l2
+      text: Wer etwas Leckeres hat, sollte es schnell aufessen.
+      richtig: false
+      grund: Der Käse ist nur eine Einzelheit. Der Rabe verliert ihn, weil er auf das Lob hereinfällt, nicht weil er zu langsam isst.
+    - id: fr-l3
+      text: Wer schön singen kann, wird dafür belohnt.
+      richtig: false
+      grund: "Der Rabe singt, und gerade dabei verliert er den Käse: „Der Käse fällt herunter.“ Die Handlung zeigt das Gegenteil."
+- id: ameise-grille
+  titel: Die Ameise und die Grille
+  quelle: Nacherzählung nach Äsop, für diese App geschrieben
+  schritte:
+    - id: ag-1
+      text: Den ganzen Sommer schleppt die Ameise Körner in ihren Bau. Die Grille sitzt in der Sonne und zirpt.
+      grund: Zuerst zeigt die Fabel, was beide im Sommer tun. Das ist die Ausgangslage.
+    - id: ag-2
+      text: Im Winter friert die Grille und hat nichts zu essen. Sie bittet die Ameise um ein paar Körner.
+      grund: Die Grille bittet erst im Winter, als ihr das Essen fehlt. Vorher hat sie keinen Grund dazu.
+    - id: ag-3
+      text: "Die Ameise fragt: „Was hast du im Sommer gemacht?“ – „Ich habe gesungen.“ – „Dann tanz jetzt im Winter!“"
+      grund: Die Ameise antwortet auf die Bitte der Grille. Erst kommt die Bitte, dann die Antwort.
+    - id: ag-4
+      text: Die Grille muss mit leerem Magen weiterziehen.
+      grund: Die Grille zieht hungrig weiter, weil die Ameise ihr nichts gibt. Das ist das Ergebnis.
+  lehren:
+    - id: ag-l1
+      text: Sorge rechtzeitig vor, dann musst du später keine Not leiden.
+      richtig: true
+      grund: Die Ameise sammelt im Sommer und hat im Winter genug. Die Grille sammelt nichts und hat Hunger. Daraus folgt die Lehre.
+    - id: ag-l2
+      text: Wer anderen in der Not hilft, wird belohnt.
+      richtig: false
+      grund: "Die Ameise hilft der Grille gerade nicht: „Dann tanz jetzt im Winter!“ Diese Lehre passt nicht zur Handlung."
+    - id: ag-l3
+      text: Im Winter ist es kalt, darum braucht man eine warme Jacke.
+      richtig: false
+      grund: Dass die Grille friert, ist nur eine Einzelheit. Es geht darum, dass sie im Sommer nichts gesammelt hat.
+- id: loewe-maus
+  titel: Der Löwe und die Maus
+  quelle: Nacherzählung nach Äsop, für diese App geschrieben
+  schritte:
+    - id: lm-1
+      text: Ein Löwe schläft im Wald. Eine kleine Maus läuft über seine Nase und weckt ihn.
+      grund: Zuerst treffen sich die beiden Tiere. Das ist die Ausgangslage.
+    - id: lm-2
+      text: "Der Löwe packt die Maus mit der Tatze. Die Maus bittet: „Lass mich frei! Vielleicht kann ich dir einmal helfen.“"
+      grund: Der Löwe packt die Maus, weil sie ihn geweckt hat. Das geht erst, wenn sie über seine Nase gelaufen ist.
+    - id: lm-3
+      text: Der Löwe lacht über die winzige Maus, lässt sie aber laufen.
+      grund: Der Löwe antwortet auf die Bitte der Maus. Erst bittet sie, dann lässt er sie frei.
+    - id: lm-4
+      text: Später fängt sich der Löwe in einem Netz. Die Maus nagt die Stricke durch und befreit ihn.
+      grund: Die Maus kann den Löwen nur retten, weil er sie vorher freigelassen hat. Das ist das Ergebnis.
+  lehren:
+    - id: lm-l1
+      text: Auch die Kleinen können den Großen helfen.
+      richtig: true
+      grund: Die winzige Maus rettet den großen Löwen. Daraus folgt die Lehre.
+    - id: lm-l2
+      text: Der Stärkere kommt immer allein zurecht.
+      richtig: false
+      grund: "Der starke Löwe hängt im Netz und braucht Hilfe: „Die Maus nagt die Stricke durch und befreit ihn.“ Die Handlung zeigt das Gegenteil."
+    - id: lm-l3
+      text: Wer schläft, verpasst etwas.
+      richtig: false
+      grund: Dass der Löwe schläft, ist nur eine Einzelheit am Anfang. Es geht darum, dass die kleine Maus ihm später hilft.
+- id: hase-schildkroete
+  titel: Der Hase und die Schildkröte
+  quelle: Nacherzählung nach Äsop, für diese App geschrieben
+  schritte:
+    - id: hs-1
+      text: "Der Hase lacht über die langsame Schildkröte. Sie sagt: „Lass uns um die Wette laufen.“"
+      grund: Zuerst kommt es zur Wette. Ohne sie gäbe es kein Rennen. Das ist die Ausgangslage.
+    - id: hs-2
+      text: Der Hase rennt los und ist bald weit vorn. Er legt sich unter einen Baum und schläft ein.
+      grund: Der Hase rennt erst los, als die Wette steht. Er schläft, weil er glaubt, er sei sowieso schneller.
+    - id: hs-3
+      text: Die Schildkröte geht langsam weiter, Schritt für Schritt, ohne Pause.
+      grund: Die Schildkröte geht weiter, während der Hase schläft. Das ist ihre Antwort auf seinen Übermut.
+    - id: hs-4
+      text: Als der Hase aufwacht, ist die Schildkröte schon im Ziel.
+      grund: Der Hase kann erst aufwachen, wenn er eingeschlafen ist. Das ist das Ergebnis.
+  lehren:
+    - id: hs-l1
+      text: Wer ausdauernd bleibt, kommt ans Ziel, auch wenn er langsam ist.
+      richtig: true
+      grund: Die Schildkröte geht ohne Pause weiter und gewinnt. Daraus folgt die Lehre.
+    - id: hs-l2
+      text: Wer schnell ist, gewinnt immer.
+      richtig: false
+      grund: "Der schnelle Hase verliert: „Als der Hase aufwacht, ist die Schildkröte schon im Ziel.“ Die Handlung zeigt das Gegenteil."
+    - id: hs-l3
+      text: Unter einem Baum kann man gut schlafen.
+      richtig: false
+      grund: Der Baum ist nur eine Einzelheit. Es geht darum, dass der Hase sich zu sicher ist und die Schildkröte nicht aufgibt.

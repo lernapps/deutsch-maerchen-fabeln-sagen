@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fabel
+summary: In der Fabel sprechen Tiere wie Menschen. Du lernst ihren Steckbrief kennen, ordnest ihre Handlung als Treppe und findest ihre Lehre.
+pages: [steckbrief-fabel, handlungstreppe, die-lehre]
+selfAssessment:
+  pages:
+    - exercises:
+        - /fabel/steckbrief-fabel/#sf-steckbrief
+        - /fabel/steckbrief-fabel/#sf-eigenschaft
+        - /fabel/steckbrief-fabel/#sf-tiere
+    - exercises:
+        - /fabel/handlungstreppe/#ht-treppe
+        - /fabel/handlungstreppe/#ht-treppe
+        - /fabel/die-lehre/#dl-markieren

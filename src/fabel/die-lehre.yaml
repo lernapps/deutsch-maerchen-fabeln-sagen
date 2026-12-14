@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Lehre einer Fabel
+description: Eine ganze Fabel lesen, ihre Merkmale markieren und die Lehre in einem eigenen Satz formulieren.
+competencies: [fabel]
+scope: |
+  Die Kinder lesen die Fabel „Der Fuchs und der Storch“, eine für diese App geschriebene Nacherzählung nach Äsop: Der
+  Fuchs serviert dem Storch Suppe auf flachen Tellern, aus denen der Storch nichts bekommt; der Storch serviert dem
+  Fuchs Fleisch in Krügen mit engem Hals, an das der Fuchs nicht herankommt. Die Fabel endet mit der Lehre „Wer andere
+  hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.“ Die Kinder markieren Aktion, Reaktion und Lehre und
+  formulieren die Lehre in einem eigenen Satz. Eine gute eigene Lehre gilt für Menschen, nennt keine Tiere und keine
+  Einzelheiten wie Suppe oder Krüge, und sie folgt aus der ganzen Handlung, zum Beispiel „Wie du mir, so ich dir“ oder
+  „Behandle andere so, wie du selbst behandelt werden willst.“
+blocks:
+  - type: section
+    id: einstieg
+    title: Gleiches mit Gleichem
+    blocks:
+      - type: single-choice
+        id: dl-teller
+        text: "Der Fuchs lädt den Storch zum Essen ein und serviert die Suppe auf einem flachen Teller. Was passiert wohl?"
+        options:
+          - text: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
+            correct: true
+            info: Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
+          - text: Der Storch freut sich über die leckere Suppe.
+            correct: false
+            info: Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
+          - text: Der Fuchs gibt dem Storch einen Löffel.
+            correct: false
+            info: Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
+        explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
+  - type: section
+    id: text
+    title: Die Fabel
+    blocks:
+      - type: text
+        text: Lies die Fabel. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre.
+      - type: vue-component
+        id: dl-lesen
+        component: TextReader
+        props:
+          id: fuchs-und-storch
+          name: Der Fuchs und der Storch, Fabel nach Äsop
+          categories:
+            - { id: ausgangslage, name: Ausgangslage }
+            - { id: aktion, name: Aktion }
+            - { id: reaktion, name: Reaktion }
+            - { id: ergebnis, name: Ergebnis }
+            - { id: lehre, name: Lehre }
+          text: { file: fuchs-und-storch }
+          credit: { file: fuchs-und-storch, as: credit }
+        nojs: { file: fuchs-und-storch }
+      - type: note
+        title: So schreibst du eine Lehre
+        blocks:
+          - type: text
+            text: |
+              Eine Lehre spricht über Menschen, nicht über Tiere. Sie nennt keine Einzelheiten wie Suppe oder Krüge. Und
+              sie passt zur ganzen Handlung. Frag dich: Was hat der Fuchs falsch gemacht, und was ist ihm deshalb
+              passiert?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: dl-markieren
+        component: MarkingExercise
+        props:
+          text: { file: fuchs-und-storch }
+          credit: { file: fuchs-und-storch, as: credit }
+          tasks:
+            - task: Markiere den Satz, in dem die Lehre steht.
+              category: Lehre
+              passages:
+                - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
+            - task: Markiere die Aktion des Fuchses und die Reaktion des Storches.
+              category: Aktion und Reaktion
+              passages:
+                - Er stellte zwei flache Teller mit Suppe auf den Tisch
+                - Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: "Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht" }
+          rejected:
+            - seed: 1
+              answer:
+                - { quote: Hungrig ging er nach Hause }
+      - type: single-choice
+        id: dl-falsche-lehre
+        text: "Ein Kind schreibt als Lehre: „Füchse sollten keine Suppe kochen.“ Was ist daran falsch?"
+        options:
+          - text: Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
+            correct: true
+            info: Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
+          - text: Sie ist zu kurz.
+            correct: false
+            info: Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
+          - text: Füchse können wirklich keine Suppe kochen.
+            correct: false
+            info: Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
+        explanation: Eine gute Lehre lässt die Tiere und die Einzelheiten weg und sagt, was Menschen aus der Geschichte lernen können.
+      - type: true-false
+        id: dl-storch-gemein
+        text: Der Storch zahlt es dem Fuchs mit demselben Trick heim.
+        answer: true
+        explanation: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.
+      - type: open-task
+        id: dl-eigene-lehre
+        task: Schreib die Lehre der Fabel in einem eigenen Satz auf. Nimm nicht den Satz aus dem Text.
+        points:
+          - text: Mein Satz spricht über Menschen, nicht über Fuchs und Storch.
+            source: /fabel/die-lehre/#text
+          - text: Mein Satz nennt keine Einzelheiten wie Suppe, Teller oder Krüge.
+            source: /fabel/handlungstreppe/#treppe
+          - text: Mein Satz passt zur ganzen Handlung, zum Trick und zur Antwort darauf.
+            source: /fabel/handlungstreppe/#treppe
+        solution: |
+          Zum Beispiel: „Wie du mir, so ich dir.“ Oder: „Behandle andere so, wie du selbst behandelt werden willst.“
+          Beide Sätze sprechen über Menschen und passen zur ganzen Handlung: Wer gemein ist, bekommt es zurück.
+      - type: text
+        text: Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten formulieren. Im nächsten Kapitel wird der Steckbrief zum Bauplan, und du schreibst selbst.

@@ -1,0 +1,11 @@
+# Stichworte für die Erzählkurve (K-07), Modus planen. Für diese App geschrieben (CC BY 4.0).
+- id: luege-kuerbis
+  auftrag: einer Lügengeschichte über einen Riesenkürbis
+  woerter: [ein Kürbis im Garten, so groß wie ein Auto, so groß wie ein Haus, der Kürbis rollt bis zum Mond, Ehrenwort]
+- id: luege-wind
+  auftrag: einer Lügengeschichte über einen Sturm
+  woerter:
+    [ein windiger Schulweg, der Schirm hebt mich hoch, ich fliege über die Stadt, ich lande auf einer Wolke, alles wahr]
+- id: fabel-pfau
+  auftrag: einer Fabel über einen eitlen Pfau
+  woerter: [ein Pfau am Teich, die Ente lobt ihn, er spreizt die Federn, er fällt ins Wasser]
