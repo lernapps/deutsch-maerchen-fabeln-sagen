@@ -121,6 +121,18 @@ blocks:
                   - lm-3
                   - lm-4
                 lehre: lm-l1
+      - type: text
+        text: "Lies jetzt die ganze Fabel, deren Schritte du am Anfang geordnet hast."
+      - type: quote
+        text: |
+          **Die Taube und die Ameise.** Eine Ameise wollte am Bach trinken. Da rutschte sie aus, fiel ins Wasser und
+          drohte zu ertrinken. Eine Taube saß auf einem Ast und sah es. Schnell pflückte sie ein Blatt und warf es der
+          Ameise zu. Die Ameise kletterte auf das Blatt und trieb sicher ans Ufer. Ein paar Tage später schlich ein Jäger
+          heran und wollte die Taube mit einem Netz fangen. Die Ameise sah es und stach ihn kräftig ins Bein. Der Jäger
+          zuckte zusammen, und die Taube flog davon.
+        origin: { author: Für diese App geschrieben, work: Nacherzählung nach Äsop, year: 2026 }
+        source: Eigene Nacherzählung nach einer Fabel des Äsop, für diese App geschrieben
+        licence: CC-BY-4.0
       - type: single-choice
         id: ht-lehre-taube
         text: "Welche Lehre passt zur Fabel von der Taube und der Ameise?"

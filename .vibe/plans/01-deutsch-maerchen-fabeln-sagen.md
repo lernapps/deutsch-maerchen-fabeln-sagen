@@ -83,6 +83,10 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
 - Quellzeile der eigenen Texte beginnt groß („Für diese App geschrieben“).
 - Nicht geändert, gemeldet an den Orchestrator: Richtig-falsch- und Zuordnungsaufgaben der Runtime sagen nach falscher Antwort nur „Lies noch einmal …“ (Runtime); die Auswahl des KI-Tutors ist bei 360 px etwas zu breit (Runtime); das Intro der App erscheint auf der ersten Seite noch einmal (Runtime); „planen“ prüft die Reihenfolge nicht (K-07).
 
+**Feedback des Creators zur Vorschau (14.12.):**
+- Handlungstreppe: „Die Schritte stehen oberhalb einer Treppe, die man noch nicht sehen kann. Auch die Lehre erscheint oberhalb. Vorschlag: Treppe zuerst, dann die Schritte, zuletzt die Moral.“ Umgesetzt, und nach `feedback-applied-everywhere` in allen Karten-Komponenten: erst das Modell (Steckbrief, Figurenkarte, Treppe, Kurve, Fahrplan), darunter die Karten; bei der Treppe die Lehre zuletzt.
+- „Welche Lehre passt zur Fabel von der Taube und der Ameise? – wo ist dazu die eigentliche Geschichte?“ Die ganze Fabel steht jetzt als Zitat vor den Fragen zu ihr.
+
 ## Explore
 
 <!--

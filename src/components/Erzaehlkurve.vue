@@ -168,22 +168,6 @@ function taste(e: KeyboardEvent): void {
       <text x="262" y="40">3</text>
       <text x="365" y="80">4</text>
     </svg>
-    <div class="kurve-vorrat" role="group" :aria-label="texte.vorrat">
-      <p class="kurve-label">{{ texte.vorrat }}</p>
-      <ul>
-        <li v-for="id in frei" :key="id">
-          <button
-            type="button"
-            class="kurve-karte"
-            :data-karte="id"
-            :aria-pressed="gewaehlt === id"
-            @click="gewaehlt = gewaehlt === id ? undefined : id"
-          >
-            {{ text(id) }}
-          </button>
-        </li>
-      </ul>
-    </div>
     <ol class="kurve-zonen">
       <li v-for="(z, n) in texte.zonen" :key="z.id" class="kurve-zone">
         <button type="button" class="kurve-ziel" :disabled="gewaehlt === undefined" @click="ablegen(z.id)">
@@ -221,6 +205,22 @@ function taste(e: KeyboardEvent): void {
         </ul>
       </li>
     </ol>
+    <div class="kurve-vorrat" role="group" :aria-label="texte.vorrat">
+      <p class="kurve-label">{{ texte.vorrat }}</p>
+      <ul>
+        <li v-for="id in frei" :key="id">
+          <button
+            type="button"
+            class="kurve-karte"
+            :data-karte="id"
+            :aria-pressed="gewaehlt === id"
+            @click="gewaehlt = gewaehlt === id ? undefined : id"
+          >
+            {{ text(id) }}
+          </button>
+        </li>
+      </ul>
+    </div>
     <p class="kurve-meldung" aria-live="polite">{{ meldung }}</p>
   </div>
 </template>
@@ -259,7 +259,7 @@ function taste(e: KeyboardEvent): void {
 }
 
 .kurve-vorrat {
-  margin-bottom: 1rem;
+  margin: 1rem 0;
   min-height: 2.75rem;
 }
 

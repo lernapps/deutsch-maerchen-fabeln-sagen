@@ -186,22 +186,6 @@ function feldName(feldId: string): string {
     @keydown.escape="gewaehlt = undefined"
   >
     <p>{{ aufgabe }}</p>
-    <div class="steckbrief-vorrat" role="group" :aria-label="texte.vorrat">
-      <p class="steckbrief-label">{{ texte.vorrat }}</p>
-      <ul>
-        <li v-for="id in frei" :key="id">
-          <button
-            type="button"
-            class="steckbrief-karte"
-            :data-karte="id"
-            :aria-pressed="gewaehlt === id"
-            @click="waehlen(id)"
-          >
-            „{{ text(id) }}“
-          </button>
-        </li>
-      </ul>
-    </div>
     <div class="steckbrief-tisch" :class="`steckbrief-${task.modus}`">
       <div
         v-for="spalte in spalten"
@@ -233,6 +217,22 @@ function feldName(feldId: string): string {
         </div>
       </div>
     </div>
+    <div class="steckbrief-vorrat" role="group" :aria-label="texte.vorrat">
+      <p class="steckbrief-label">{{ texte.vorrat }}</p>
+      <ul>
+        <li v-for="id in frei" :key="id">
+          <button
+            type="button"
+            class="steckbrief-karte"
+            :data-karte="id"
+            :aria-pressed="gewaehlt === id"
+            @click="waehlen(id)"
+          >
+            „{{ text(id) }}“
+          </button>
+        </li>
+      </ul>
+    </div>
     <p class="steckbrief-meldung" aria-live="polite">{{ meldung }}</p>
   </div>
 </template>
@@ -254,7 +254,7 @@ function feldName(feldId: string): string {
 }
 
 .steckbrief-vorrat {
-  margin-bottom: 1rem;
+  margin: 1rem 0;
   min-height: 2.75rem;
 }
 

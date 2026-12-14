@@ -138,22 +138,6 @@ function waehlenWort(w: string): void {
   <div ref="wurzel" class="figur" @keydown.escape="gewaehlt = undefined">
     <p>{{ fuellen(texte.aufgabe, { name: figur?.name ?? "" }) }}</p>
     <template v-if="task.modus === 'felder'">
-      <div class="figur-vorrat" role="group" :aria-label="texte.vorrat">
-        <p class="figur-label">{{ texte.vorrat }}</p>
-        <ul>
-          <li v-for="id in frei" :key="id">
-            <button
-              type="button"
-              class="figur-karte"
-              :data-karte="id"
-              :aria-pressed="gewaehlt === id"
-              @click="gewaehlt = gewaehlt === id ? undefined : id"
-            >
-              „{{ text(id) }}“
-            </button>
-          </li>
-        </ul>
-      </div>
       <div class="figur-blatt">
         <p class="figur-name">
           {{ figur?.name }} <span class="figur-schild">{{ figur?.rolle === "haupt" ? texte.haupt : texte.neben }}</span>
@@ -182,6 +166,22 @@ function waehlenWort(w: string): void {
             </ul>
           </div>
         </div>
+      </div>
+      <div class="figur-vorrat" role="group" :aria-label="texte.vorrat">
+        <p class="figur-label">{{ texte.vorrat }}</p>
+        <ul>
+          <li v-for="id in frei" :key="id">
+            <button
+              type="button"
+              class="figur-karte"
+              :data-karte="id"
+              :aria-pressed="gewaehlt === id"
+              @click="gewaehlt = gewaehlt === id ? undefined : id"
+            >
+              „{{ text(id) }}“
+            </button>
+          </li>
+        </ul>
       </div>
     </template>
     <template v-else>
@@ -214,7 +214,7 @@ function waehlenWort(w: string): void {
 }
 
 .figur-vorrat {
-  margin-bottom: 1rem;
+  margin: 1rem 0;
   min-height: 2.75rem;
 }
 

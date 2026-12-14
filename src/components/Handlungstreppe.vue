@@ -204,39 +204,7 @@ function rolleSetzen(name: string, rolle: "haupt" | "neben"): void {
 <template>
   <div ref="wurzel" class="treppe" @keydown.escape="gewaehlt = undefined">
     <p>{{ fuellen(texte.aufgabe, { titel: geschichte?.titel ?? "" }) }}</p>
-    <div class="treppe-vorrat" role="group" :aria-label="texte.vorrat">
-      <p class="treppe-label">{{ texte.vorrat }}</p>
-      <ul>
-        <li v-for="id in frei" :key="id">
-          <button
-            type="button"
-            class="treppe-karte"
-            :data-karte="id"
-            :aria-pressed="gewaehlt === id"
-            @click="waehlen(id)"
-          >
-            {{ text(id) }}
-          </button>
-        </li>
-      </ul>
-    </div>
     <div class="treppe-bau">
-      <div v-if="task.lehren" class="treppe-lehre" role="radiogroup" :aria-label="texte.lehre">
-        <p class="treppe-label">{{ texte.lehre }}</p>
-        <label v-for="l in task.lehren.angebote" :key="l" class="treppe-wahl">
-          <input
-            type="radio"
-            :name="`lehre-${seed}`"
-            :value="l"
-            :checked="lehre === l"
-            @change="
-              lehre = l;
-              melden();
-            "
-          />
-          {{ lehreText(l) }}
-        </label>
-      </div>
       <ol class="treppe-stufen" reversed>
         <li
           v-for="s in vonOben"
@@ -282,6 +250,38 @@ function rolleSetzen(name: string, rolle: "haupt" | "neben"): void {
           </template>
         </li>
       </ol>
+      <div class="treppe-vorrat" role="group" :aria-label="texte.vorrat">
+        <p class="treppe-label">{{ texte.vorrat }}</p>
+        <ul>
+          <li v-for="id in frei" :key="id">
+            <button
+              type="button"
+              class="treppe-karte"
+              :data-karte="id"
+              :aria-pressed="gewaehlt === id"
+              @click="waehlen(id)"
+            >
+              {{ text(id) }}
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div v-if="task.lehren" class="treppe-lehre" role="radiogroup" :aria-label="texte.lehre">
+        <p class="treppe-label">{{ texte.lehre }}</p>
+        <label v-for="l in task.lehren.angebote" :key="l" class="treppe-wahl">
+          <input
+            type="radio"
+            :name="`lehre-${seed}`"
+            :value="l"
+            :checked="lehre === l"
+            @change="
+              lehre = l;
+              melden();
+            "
+          />
+          {{ lehreText(l) }}
+        </label>
+      </div>
       <div v-if="task.ort || task.zeit || task.rollen" class="treppe-fuss" role="group" :aria-label="texte.fuss">
         <p class="treppe-label">{{ texte.fuss }}</p>
         <label v-if="task.ort" class="treppe-feld">
@@ -348,7 +348,7 @@ function rolleSetzen(name: string, rolle: "haupt" | "neben"): void {
 }
 
 .treppe-vorrat {
-  margin-bottom: 1rem;
+  margin: 1rem 0;
   min-height: 2.75rem;
 }
 

@@ -133,22 +133,6 @@ function taste(e: KeyboardEvent): void {
       <dt>{{ texte.schreibform }}</dt>
       <dd>{{ auftrag?.schreibform }}</dd>
     </dl>
-    <div class="fahrplan-vorrat" role="group" :aria-label="texte.vorrat">
-      <p class="fahrplan-label">{{ texte.vorrat }}</p>
-      <ul>
-        <li v-for="id in frei" :key="id">
-          <button
-            type="button"
-            class="fahrplan-karte"
-            :data-karte="id"
-            :aria-pressed="gewaehlt === id"
-            @click="gewaehlt = gewaehlt === id ? undefined : id"
-          >
-            {{ text(id) }}
-          </button>
-        </li>
-      </ul>
-    </div>
     <ol class="fahrplan-linie">
       <li v-for="s in texte.stationen" :key="s.nr" class="fahrplan-halt">
         <button type="button" class="fahrplan-ziel" :disabled="gewaehlt === undefined" @click="ablegen(s.nr)">
@@ -169,6 +153,22 @@ function taste(e: KeyboardEvent): void {
         </ul>
       </li>
     </ol>
+    <div class="fahrplan-vorrat" role="group" :aria-label="texte.vorrat">
+      <p class="fahrplan-label">{{ texte.vorrat }}</p>
+      <ul>
+        <li v-for="id in frei" :key="id">
+          <button
+            type="button"
+            class="fahrplan-karte"
+            :data-karte="id"
+            :aria-pressed="gewaehlt === id"
+            @click="gewaehlt = gewaehlt === id ? undefined : id"
+          >
+            {{ text(id) }}
+          </button>
+        </li>
+      </ul>
+    </div>
     <p class="fahrplan-meldung" aria-live="polite">{{ meldung }}</p>
   </div>
 </template>
@@ -208,7 +208,7 @@ function taste(e: KeyboardEvent): void {
 }
 
 .fahrplan-vorrat {
-  margin-bottom: 1rem;
+  margin: 1rem 0;
   min-height: 2.75rem;
 }
 
