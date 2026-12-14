@@ -99,6 +99,22 @@ function stufenName(i: number): string {
   return fuellen(props.texte.stufe, { n: i + 1, von: zahl.value, name: props.stufenNamen?.[i] ?? "" }).trim();
 }
 
+// Eine neue Aufgabe (anderer seed) beginnt leer. Die Eingabe hängt nur am seed, nie an einem neu berechneten task:
+// So bleibt die Antwort nach „Prüfen“ stehen.
+watch(
+  () => props.seed,
+  () => {
+    stufen.value = task.value.folge.map(() => undefined);
+    gewaehlt.value = undefined;
+    hoehepunkt.value = undefined;
+    ort.value = "";
+    zeit.value = "";
+    rollen.value = {};
+    lehre.value = undefined;
+    meldung.value = "";
+  },
+);
+
 watch(
   () => props.checked,
   (geprueft) => {

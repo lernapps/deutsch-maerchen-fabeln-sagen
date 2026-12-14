@@ -81,6 +81,18 @@ const aufgabe = computed(() =>
   }),
 );
 
+// Eine neue Aufgabe (anderer seed) beginnt leer. Die Eingabe hängt nur am seed, nie an einem neu berechneten task:
+// So bleibt die Antwort nach „Prüfen“ stehen.
+watch(
+  () => props.seed,
+  () => {
+    zonen.value = {};
+    reihe.value = [];
+    gewaehlt.value = undefined;
+    meldung.value = "";
+  },
+);
+
 watch(
   () => props.checked,
   (geprueft) => {

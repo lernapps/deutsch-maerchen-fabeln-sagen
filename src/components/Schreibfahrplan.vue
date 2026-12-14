@@ -66,6 +66,17 @@ const frei = computed(() => task.value.karten.filter((id) => gelegt.value[id] ==
 const an = (nr: number) => task.value.karten.filter((id) => gelegt.value[id] === nr);
 const stationName = (nr: number) => props.texte.stationen.find((s) => s.nr === nr)?.name ?? String(nr);
 
+// Eine neue Aufgabe (anderer seed) beginnt leer. Die Eingabe hängt nur am seed, nie an einem neu berechneten task:
+// So bleibt die Antwort nach „Prüfen“ stehen.
+watch(
+  () => props.seed,
+  () => {
+    gelegt.value = {};
+    gewaehlt.value = undefined;
+    meldung.value = "";
+  },
+);
+
 watch(
   () => props.checked,
   (geprueft) => {

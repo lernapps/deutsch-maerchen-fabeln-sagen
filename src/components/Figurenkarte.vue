@@ -81,6 +81,18 @@ const handlung = computed(() =>
 );
 const angebote = computed(() => (task.value.modus === "eigenschaft" ? task.value.angebote : []));
 
+// Eine neue Aufgabe (anderer seed) beginnt leer. Die Eingabe hängt nur am seed, nie an einem neu berechneten task:
+// So bleibt die Antwort nach „Prüfen“ stehen.
+watch(
+  () => props.seed,
+  () => {
+    gelegt.value = {};
+    gewaehlt.value = undefined;
+    wort.value = undefined;
+    meldung.value = "";
+  },
+);
+
 watch(
   () => props.checked,
   (geprueft) => {

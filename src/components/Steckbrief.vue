@@ -76,6 +76,17 @@ const meldung = ref("");
 const wurzel = ref<HTMLElement | null>(null);
 
 // nach dem Prüfen gilt die Rückmeldung des Explainers, nicht mehr die letzte Meldung des Legens
+// Eine neue Aufgabe (anderer seed) beginnt leer. Die Eingabe hängt nur am seed, nie an einem neu berechneten task:
+// So bleibt die Antwort nach „Prüfen“ stehen.
+watch(
+  () => props.seed,
+  () => {
+    gelegt.value = {};
+    gewaehlt.value = undefined;
+    meldung.value = "";
+  },
+);
+
 watch(
   () => props.checked,
   (geprueft) => {
