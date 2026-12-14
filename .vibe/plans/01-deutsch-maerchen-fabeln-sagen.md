@@ -302,9 +302,10 @@ page, which a link. -->
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: Orchestrator: Plan bleibt auf work; meldet sich, falls die Listing-Prüfung ihn auf main braucht) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Den Katalogeintrag lege ich an; deine Kurzbeschreibung nehme ich.
+- [x] (skipped: Plan bleibt auf work, nichts weiter auf main (Orchestrator)) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
