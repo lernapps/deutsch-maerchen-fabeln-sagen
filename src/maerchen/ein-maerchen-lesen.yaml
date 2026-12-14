@@ -78,16 +78,16 @@ blocks:
               category: Helferin
               passages:
                 - begegnete ihm da eine alte Frau
-            - task: "Feld „Was ist wunderbar?“: Markiere die beiden Stellen, die sagen, was der Topf tut, wenn man ihm das Zauberwort sagt."
+            - task: "Feld „Was ist wunderbar?“: Markiere die beiden Stellen, an denen Zauberei wirkt."
               category: Wunderbares
               passages:
                 - so kochte es guten süßen Hirsenbrei
                 - da steht es und hört auf zu kochen
-            - task: "Feld „Welche Zahlen und Wiederholungen gibt es?“: Markiere die Stelle, an der sich der Brei Schritt für Schritt weiter ausbreitet."
+            - task: "Feld „Welche Zahlen und Wiederholungen gibt es?“: Markiere die Stelle mit einer Aufzählung, die sich Schritt für Schritt steigert."
               category: Wiederholung
               passages:
                 - die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße
-            - task: "Feld „Wann und wo spielt es?“: Markiere die Stelle, die sagt, wohin das Mädchen geht."
+            - task: "Feld „Wann und wo spielt es?“: Markiere die erste Ortsangabe im Märchen. Sie nennt keinen Namen."
               category: Ort
               passages:
                 - Da ging das Kind hinaus in den Wald

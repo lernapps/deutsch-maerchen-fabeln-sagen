@@ -73,7 +73,7 @@ blocks:
               category: Lehre
               passages:
                 - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
-            - task: "Markiere die Aktion des Fuchses und die Reaktion des Storches: was jeder auf den Tisch stellt."
+            - task: Markiere die Aktion des Fuchses und die Reaktion des Storches.
               category: Aktion und Reaktion
               passages:
                 - Er stellte zwei flache Teller mit Suppe auf den Tisch

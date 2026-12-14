@@ -86,6 +86,7 @@ Die Kinder erkennen an seinen Merkmalen, ob ein Text ein Märchen, eine Sage ode
 **Feedback des Creators zur Vorschau (14.12.):**
 - Handlungstreppe: „Die Schritte stehen oberhalb einer Treppe, die man noch nicht sehen kann. Auch die Lehre erscheint oberhalb. Vorschlag: Treppe zuerst, dann die Schritte, zuletzt die Moral.“ Umgesetzt, und nach `feedback-applied-everywhere` in allen Karten-Komponenten: erst das Modell (Steckbrief, Figurenkarte, Treppe, Kurve, Fahrplan), darunter die Karten; bei der Treppe die Lehre zuletzt.
 - „Welche Lehre passt zur Fabel von der Taube und der Ameise? – wo ist dazu die eigentliche Geschichte?“ Die ganze Fabel steht jetzt als Zitat vor den Fragen zu ihr.
+- Die Lehre einer Fabel, Markier-Aufgabe „… was jeder auf den Tisch stellt“: „Das verrät bereits die Lösung.“ Umgesetzt: Die Aufgabe nennt nur noch „Aktion des Fuchses und Reaktion des Storches“. Nach `feedback-applied-everywhere` alle Markier-Aufgaben geprüft; drei in „Ein Märchen lesen“ verrieten die Stelle ebenso und nennen jetzt nur das Merkmal (Zauberei, sich steigernde Aufzählung, erste Ortsangabe). Die übrigen nannten schon nur das Merkmal.
 
 ## Explore
 
