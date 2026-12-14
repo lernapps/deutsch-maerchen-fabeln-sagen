@@ -296,11 +296,11 @@ page, which a link. -->
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: Freigabe des Menschen (über den Orchestrator): Deine App darf online gehen.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -311,6 +311,19 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# Den Eintrag in lernapps/apps legt der Orchestrator an; dies ist der Vorschlag.
+title: Märchen, Fabeln, Sagen
+subject: deutsch
+grades: [5, 6]
+summary: >-
+  Du lernst die Merkmale von Märchen, Sage und Fabel mit einem Steckbrief kennen: Du legst Textstellen auf seine
+  Felder, vergleichst Märchen und Sage, ordnest die Handlung einer Fabel auf einer Treppe und findest ihre Lehre.
+  Am Ende wird der Steckbrief zum Bauplan, und du schreibst selbst eine Fabel oder eine Lügengeschichte.
+url: https://lernapps.net/deutsch-maerchen-fabeln-sagen/
+keywords: [Märchen, Fabel, Sage, Textsorten, Gattungsmerkmale, Steckbrief, Lügengeschichte, Lehre, Moral, Grimm, Erzählen]
+source: https://github.com/lernapps/deutsch-maerchen-fabeln-sagen
+commit: e2ef59734e523925130ae3f580249d7d213e7417
+# creator und fitness: ergänzt der Orchestrator (Name nicht bekannt; Tutor/Speicher prüft der Listing-Check).
 ```
 
 ## Retrospective
@@ -321,10 +334,20 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden; veröffentlicht (Squash e2ef597, Lauf Pages grün, Live-Prüfung bei 360 px ohne Konsolenfehler). Katalogeintrag: vom Orchestrator.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+3: „Weiter“ nach einer Pause (Ratenlimit); Rückmeldung 1 zur Vorschau (Treppe vor den Karten, Lehre zuletzt; Fabel von Taube und Ameise fehlte); Rückmeldung 2 (Markier-Aufgabe verriet die Lösung). Dazu Freigaben über den Orchestrator.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Wiederholung `handlung-erschliessen` nur als Verweis von der Handlungstreppe, keine zweite Wiederholungsseite.
+- Münchhausen: Wikisource nicht erreichbar (HTTP 429), deshalb eigene Nacherzählung nach Bürger (CC BY 4.0) statt des Originaltexts.
+- K-05 Modus `urteil` nicht gebaut; K-07 `planen` prüft die Reihenfolge nicht (gemeldet).
+- Vorlage TextReader/MarkingExercise: `credit` Pflicht und `numberEvery ?? 5`, damit die Typprüfung besteht (gemeldet).
+- Reihenfolge Modell vor Karten erst nach Rückmeldung des Creators; die Konzepte sagten es für die Anzeige nicht eindeutig.
