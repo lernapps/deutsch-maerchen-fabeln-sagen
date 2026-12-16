@@ -67,6 +67,8 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: ss-steckbrief
         component: Steckbrief
@@ -137,7 +139,7 @@ blocks:
             info: Die Formel „Es war einmal“ und die Zahl Drei gehören zum Märchen.
           - text: "„Am Montag besuchte unsere Klasse den Turm in Bingen.“"
             correct: false
-            info: Der Ort ist echt, aber übernatürlich ist nichts. So beginnt ein Bericht über einen Ausflug.
-        explanation: Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Bericht hat nur den Ort, das Märchen nur das Wunderbare.
+            info: Der Ort ist echt, aber es kommt nichts Übernatürliches vor. So beginnt ein Bericht über einen Ausflug.
+        explanation: "Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Berichtssatz nennt nur den echten Ort. Der Märchensatz nennt nur das Wunderbare."
       - type: text
         text: Jetzt kennst du zwei Steckbriefe. Auf der nächsten Seite legst du sie nebeneinander und sortierst, was zum Märchen, zur Sage oder zu beiden gehört.

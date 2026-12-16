@@ -44,7 +44,8 @@ blocks:
         text: |
           Im Sachbuch hat jedes Tier einen Steckbrief: Wie groß ist es? Was frisst es? Wo lebt es? So ähnlich geht es
           mit Geschichten. Auf dieser Seite lernst du den **Steckbrief des Märchens** kennen. Danach kannst du an einer
-          Textstelle zeigen, welches Merkmal sie verrät.
+          Textstelle zeigen, welches Merkmal sie verrät. Eine Textstelle ist eine kleine Stelle im Text, zum Beispiel
+          ein Satz.
 
           Der Steckbrief hat fünf Felder. Jedes Feld ist eine Frage, die du an eine Geschichte stellst. Die Antwort
           darunter sagt, wie es im Märchen meistens ist. Das Zeichen ◆ steht für das Märchen. Später bekommen auch
@@ -85,7 +86,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Auf einem Feld dürfen mehrere Karten liegen, ein Feld darf leer bleiben. Eine Karte, die schon liegt, schickst du durch Antippen zurück.
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Auf einem Feld dürfen mehrere Karten liegen, ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: sm-steckbrief
         component: Steckbrief
@@ -154,7 +155,7 @@ blocks:
           - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an, wie hört es auf?“.
             correct: false
             info: "Ein Märchenanfang klingt wie „Es war einmal“. Das fehlt hier."
-        explanation: Hier antworten die Wörter „in einem großen, dunklen Wald“, ein Ort ohne Namen.
+        explanation: "Die Wörter „in einem großen, dunklen Wald“ zeigen den Ort. Sie nennen keinen Namen."
       - type: true-false
         id: sm-echter-ort
         text: "Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen."
@@ -180,7 +181,7 @@ blocks:
         options:
           - text: "„Kaum berührte sie den Ring, da verwandelte sich der Rabe in einen Menschen.“"
             correct: true
-            info: Eine Verwandlung durch Zauber gibt es nur im Märchen. Das ist wunderbar.
+            info: Eine Verwandlung durch Zauber gibt es in der Wirklichkeit nicht. Das ist wunderbar.
           - text: "„Der Prinz ritt viele Tage lang durch den Wald.“"
             correct: false
             info: Ein langer Ritt ist anstrengend, aber er ist möglich. Ungewöhnlich ist noch nicht wunderbar.

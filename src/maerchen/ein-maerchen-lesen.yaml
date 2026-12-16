@@ -62,7 +62,8 @@ blocks:
     title: Belege finden
     blocks:
       - type: text
-        text: Markiere die Stelle, nach der gefragt ist. Es zählt, dass du die Stelle triffst. Ein Wort mehr oder weniger am Rand ist nicht schlimm.
+        text: Markiere die Stelle, nach der gefragt ist. Ein Beleg ist eine Stelle im Text, die etwas zeigt. Es zählt,
+          dass du die Stelle triffst. Ein Wort mehr oder weniger am Rand ist nicht schlimm.
       - type: vue-component
         id: ml-belege
         component: MarkingExercise
@@ -139,6 +140,6 @@ blocks:
           - text: Die alte Frau hat es verboten.
             correct: false
             info: Die alte Frau kommt nur am Anfang vor. Sie verbietet nichts.
-        explanation: An einem Zauberspruch hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem.
+        explanation: "An einem Zauberspruch, einem Zauberwort, hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem."
       - type: text
         text: Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jedes Feld des Steckbriefs einen hast. Im nächsten Kapitel lernst du eine Nachbarin des Märchens kennen, die Sage.

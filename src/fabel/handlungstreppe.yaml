@@ -43,7 +43,7 @@ blocks:
           4. **Ergebnis:** So geht es aus.
 
           Neben der obersten Stufe steht die **Lehre**. Sie folgt aus der ganzen Handlung, nicht aus einer Einzelheit.
-          Hier siehst du die Treppe der Fabel vom Fuchs und vom Raben. Lies sie von unten nach oben.
+          Hier siehst du die Treppe der Fabel „Der Fuchs und der Rabe“. Lies sie von unten nach oben.
       - type: vue-component
         id: ht-beispiel
         component: HandlungstreppeAnzeige
@@ -145,7 +145,7 @@ blocks:
             info: Der Bach ist nur eine Einzelheit am Anfang. Eine Lehre folgt aus der ganzen Handlung, nicht aus einem Ort.
           - text: Jeder muss allein mit seinen Problemen fertig werden.
             correct: false
-            info: "Die Ameise kommt nur mit Hilfe aus dem Wasser: „wirft ihr ein Blatt ins Wasser“. Die Handlung zeigt das Gegenteil."
+            info: "Die Ameise kommt nur mit Hilfe aus dem Wasser: Die Taube wirft ihr ein Blatt ins Wasser. Die Handlung zeigt das Gegenteil."
         explanation: Die Lehre fasst die ganze Handlung zusammen. Bei dieser Fabel hilft jedes Tier dem anderen einmal.
       - type: single-choice
         id: ht-reaktion
