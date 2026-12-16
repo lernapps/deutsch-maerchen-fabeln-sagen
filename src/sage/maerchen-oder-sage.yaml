@@ -112,7 +112,7 @@ blocks:
             info: Hameln ist eine echte Stadt in Niedersachsen. Ein echter Ort spricht für die Sage.
           - text: "„im Jahr 1284“"
             correct: true
-            info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen sagt nur „vor langer Zeit“.
+            info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen nennt meist keine genaue Zeit.
           - text: "„Bis heute darf in einer Gasse dort keine Musik gespielt werden.“"
             correct: true
             info: Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
@@ -124,7 +124,7 @@ blocks:
         id: ms-hameln
         text: "„Im Jahr 1284 kam ein Mann nach Hameln, der alle Ratten mit seiner Flöte aus der Stadt lockte.“ Das ist ein Märchenanfang."
         answer: false
-        explanation: "„Im Jahr 1284“ und „Hameln“ sind eine genaue Zeit und eine echte Stadt. So beginnt eine Sage. Die Flöte, der die Ratten folgen, ist das Übernatürliche, das beide haben können."
+        explanation: "„Im Jahr 1284“ und „Hameln“ sind eine genaue Zeit und eine echte Stadt. So beginnt eine Sage. Die Flöte, der die Ratten folgen, ist das Übernatürliche. Solches gibt es in Märchen und Sagen."
       - type: single-choice
         id: ms-fehler
         text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"

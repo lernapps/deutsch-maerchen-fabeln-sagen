@@ -31,3 +31,5 @@ blocks:
         info: Der letzte Satz gehört zum Schluss. Dort ist die Spannung schon vorbei.
     right: Genau. Diesen Aufbau nutzt du gleich für die Lügengeschichte.
     wrong: Denk an die Kurve, flach, steigend, oben, fallend. Der Höhepunkt ist der höchste Punkt.
+  - type: text
+    text: Das war die Wiederholung. Auf der nächsten Seite lernst du die Lügengeschichte kennen.

@@ -91,7 +91,7 @@ blocks:
         id: dl-falsche-lehre
         text: "Ein Kind schreibt als Lehre: „Füchse sollten keine Suppe kochen.“ Was ist daran falsch?"
         options:
-          - text: Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
+          - text: Der Satz spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
             correct: true
             info: Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
           - text: Sie ist zu kurz.
@@ -105,7 +105,7 @@ blocks:
         id: dl-storch-gemein
         text: Der Storch zahlt es dem Fuchs mit demselben Trick heim.
         answer: true
-        explanation: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.
+        explanation: "Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. So vergolte der Storch dem Fuchs Gleiches mit Gleichem."
       - type: open-task
         id: dl-eigene-lehre
         task: Schreib die Lehre der Fabel in einem eigenen Satz auf. Nimm nicht den Satz aus dem Text.

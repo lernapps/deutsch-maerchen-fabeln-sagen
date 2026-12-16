@@ -67,11 +67,13 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Welche Eigenschaft ein Tier hat, steht selten im Text. Du erschließt sie aus dem, was es tut. Wer einen anderen mit Lob hereinlegt, ist listig.
+            text: "Welche Eigenschaft ein Tier hat, steht selten im Text. Du erschließt sie aus dem, was es tut. Wer einen anderen mit Lob hereinlegt, ist listig. Hereinlegen heißt hier: täuschen."
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: sf-steckbrief
         component: Steckbrief
