@@ -34,6 +34,7 @@ Die veröffentlichte App besteht die Fable-Prüfung (Nachtrag 4 der Regeln in #4
 - Branch `work` statt `increment/02-fable-pruefung`: so verlangt es der Auftrag des Orchestrators.
 - `main` in `work` geholt mit dem Stand von `main` für alle Dateien außer dem Plan 01; `main` hatte nur die Squash-Version plus Werkzeug-Updates (app-templates 0.45.5, tooling 0.27.0). Build läuft.
 - Checkpoints „Recherche“ und „Plan bestätigen“ mit dem Auftrag des Orchestrators abgehakt, ohne eigene Rückfrage: Der Auftrag legt Prüfen, Beheben und Vorschau-PR fest und verlangt die Meldung erst mit dem PR. (guess)
+- Vorschau-PR #7 (https://github.com/lernapps/deutsch-maerchen-fabeln-sagen/pull/7), Checks grün, Vorschau https://lernapps.net/deutsch-maerchen-fabeln-sagen/pr-preview/pr-7/. Nicht gemergt: Der Orchestrator verlangt es so.
 - `scope` bleibt auf jeder Seite: Die App hat offene Aufgaben, und die neuen offenen Aufgaben liegen auf Seiten, die schon `scope` haben.
 
 ## Notes
@@ -158,7 +159,7 @@ Nur Muster, Komponenten und Daten, die es schon gibt (Content Guide). Keine neue
 
 - [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
