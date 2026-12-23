@@ -348,13 +348,13 @@
       merkmal: anfang
       grund: "„ein ganz gewöhnlicher Montagmorgen“: alltäglich und glaubwürdig. Niemand ahnt, was kommt."
 - id: l-kanonenkugel
-  text: Auf einer fliegenden Kanonenkugel ging der Ritt quer über die Stadt.
+  text: Auf einer fliegenden Kanonenkugel ritt ich quer über die Stadt.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung
       grund: "Auf einer Kanonenkugel reiten kann niemand. Das ist eine riesige Übertreibung."
 - id: l-sumpf
-  text: Am eigenen Zopf zog sich der Reiter mitsamt dem Pferd aus dem Sumpf.
+  text: Am eigenen Zopf zog ich mich mitsamt dem Pferd aus dem Sumpf.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung

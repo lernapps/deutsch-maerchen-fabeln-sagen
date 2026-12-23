@@ -136,7 +136,7 @@ Nur Muster, Komponenten und Daten, die es schon gibt (Content Guide). Keine neue
 - [x] Kapitel maerchen: Markierübung mit kurzen Passagen und eindeutigen Aufgaben (2, 4), offene Aufgabe am Ende (14), Gegenbeispiel ohne Gegenspieler (15), Fakt Zauber (19), Karten mit weniger Feldern (20), Rollen ohne Signalwort (21), sooft (17), Klasse 5b (28). Ich selbst: teilt src/data mit den anderen Kapiteln.
 - [x] Kapitel sage: Feldfrage und Gründe der Ort-Zeit-Karten (5), Unterschied in der Rückmeldung (6), Reihenfolge Entscheiden vor Markieren (7), kurze Passagen (2), Zwerg-Frage (22), Hameln-Reihenfolge (23), Markieraufgabe verständlich (28). Ich selbst.
 - [x] Kapitel fabel: Kasus in der Figurenfrage (3), Reaktion an Fuchs und Rabe statt Taube und Ameise (8), glaubhafte falsche Lehren (9), Distraktoren der Eigenschaften und Löwe (10), dieselbe/gleiche Art (24). Ich selbst.
-- [ ] Kapitel nach-muster-schreiben: offene Aufgabe Vorlage ändern (11), Rückmeldung im Planen (12), Muster für die Lügengeschichte (13), Zonenfrage und Kartentexte (16), Fabel-Kurve und Rückfrage (25), Ich-Form (26), Fahrplankarten (27), Zählformen (28). Ich selbst.
+- [x] Kapitel nach-muster-schreiben: offene Aufgabe Vorlage ändern (11), Rückmeldung im Planen (12), Muster für die Lügengeschichte (13), Zonenfrage und Kartentexte (16), Fabel-Kurve und Rückfrage (25), Ich-Form (26), Fahrplankarten (27), Zählformen (28). Ich selbst.
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.

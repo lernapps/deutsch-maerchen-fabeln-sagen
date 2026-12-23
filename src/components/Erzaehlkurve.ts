@@ -8,7 +8,9 @@
 //   Reihenfolge im Spannungsaufbau ({ zonen, folge }). Richtig, wenn jede Zone stimmt und die Folge eine erlaubte ist.
 // - planen (Kern): Stichworte statt Abschnitten. Antwort: je Stichwort die Zone. Richtig, wenn jedes Stichwort liegt
 //   und genau eines am Höhepunkt; Einleitung und Schluss müssen belegt sein, wenn es mindestens vier Stichworte sind
-//   (offener Punkt 2 der Beschreibung, hier so entschieden).
+//   (offener Punkt 2 der Beschreibung, hier so entschieden). Dazu läuft der Plan nicht rückwärts: Die Stichworte
+//   stehen in den Daten in der Reihenfolge der Geschichte, und kein Stichwort liegt in einer früheren Zone oder im
+//   Spannungsaufbau vor einem, das in den Daten vor ihm steht (Fable-Prüfung, Fund 12; Erweiterung über K-07 hinaus).
 // Nicht gebaut: der Modus pruefen (in der Beschreibung offen) und die Kurve nach der Antwort des Kindes (E11).
 
 import { anders, fuellen, mischen, zufall } from "./Zufall.ts";
@@ -72,6 +74,8 @@ export interface Texte {
   leereZone: string;
   /** planen: kein oder mehr als ein Höhepunkt. */
   einHoehepunkt: string;
+  /** planen: ein Stichwort liegt vor einem, das in der Geschichte vorher kommt, mit {wort} und {vorher}. */
+  falschPlanFolge?: string | undefined;
   unbeantwortet: string;
 }
 
@@ -155,12 +159,27 @@ const gleich = (a: readonly string[], b: readonly string[]) => a.length === b.le
 export function planFehler(
   task: Task,
   answer: Answer,
-): { art: "leer"; zone: ZoneId } | { art: "hoehepunkt" } | undefined {
+): { art: "leer"; zone: ZoneId } | { art: "hoehepunkt" } | { art: "folge"; wort: string; vorher: string } | undefined {
   const belegt = (zone: ZoneId) => task.karten.filter((w) => answer.zonen[w] === zone).length;
   if (task.karten.some((w) => !ZONEN.includes(answer.zonen[w] as ZoneId))) return { art: "leer", zone: "einleitung" };
   if (belegt("hoehepunkt") !== 1) return { art: "hoehepunkt" };
   if (task.karten.length >= 4)
     for (const zone of ["einleitung", "schluss"] as const) if (belegt(zone) === 0) return { art: "leer", zone };
+  // die Reihenfolge der Geschichte: Zone und Platz im Spannungsaufbau dürfen nicht rückwärts laufen
+  const soll = task.folgen[0] ?? [];
+  const folge = Array.isArray(answer.folge) ? answer.folge : [];
+  const rang = (w: string) => {
+    const z = ZONEN.indexOf(answer.zonen[w] as ZoneId);
+    const p = folge.indexOf(w);
+    return z * 100 + (z === 1 && p >= 0 ? p : 0);
+  };
+  for (let i = 1; i < soll.length; i++)
+    for (let j = 0; j < i; j++) {
+      const wort = soll[i];
+      const vorher = soll[j];
+      if (wort !== undefined && vorher !== undefined && rang(wort) < rang(vorher))
+        return { art: "folge", wort, vorher };
+    }
   return undefined;
 }
 
@@ -209,6 +228,13 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const f = planFehler(task, answer);
     if (f === undefined) return undefined;
     if (f.art === "hoehepunkt") return props.texte.einHoehepunkt;
+    if (f.art === "folge")
+      return fuellen(props.texte.falschPlanFolge ?? props.texte.falschFolge, {
+        wort: f.wort,
+        vorher: f.vorher,
+        abschnitt: f.wort,
+        grund: "",
+      });
     const zone = props.texte.zonen.find((z) => z.id === f.zone);
     return fuellen(props.texte.leereZone, { zone: zone?.name ?? f.zone, frage: zone?.frage ?? "" });
   }

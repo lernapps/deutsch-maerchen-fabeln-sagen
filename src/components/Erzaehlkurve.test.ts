@@ -111,3 +111,25 @@ test("planen: jedes Wort liegt, genau ein Höhepunkt, Einleitung und Schluss bel
   expect(reason(task, ohneSchluss, planen)).toBe("Schluss ist leer. Löst es sich?");
   expect(describe(task, planen, "de").task).toContain("Plane eine Lügengeschichte.");
 });
+
+test("planen: ein Plan, der rückwärts läuft, gilt nicht", () => {
+  const task = generate(1, { ...planen, texte: { ...texte, falschPlanFolge: "„{wort}“ vor „{vorher}“?" } });
+  const rueckwaerts = {
+    zonen: { Riesenkürbis: "schluss", Sturm: "einleitung", Mond: "hoehepunkt", Leiter: "spannungsaufbau" },
+    folge: ["Leiter"],
+  };
+  expect(check(task, rueckwaerts)).toBe(false);
+  const tausch = {
+    zonen: { Riesenkürbis: "einleitung", Sturm: "hoehepunkt", Mond: "spannungsaufbau", Leiter: "schluss" },
+    folge: ["Mond"],
+  };
+  expect(check(task, tausch)).toBe(false);
+  expect(reason(task, tausch, { ...planen, texte: { ...texte, falschPlanFolge: "„{wort}“ vor „{vorher}“?" } })).toBe(
+    "„Mond“ vor „Sturm“?",
+  );
+  const gut = {
+    zonen: { Riesenkürbis: "einleitung", Sturm: "spannungsaufbau", Mond: "hoehepunkt", Leiter: "schluss" },
+    folge: ["Sturm"],
+  };
+  expect(check(task, gut)).toBe(true);
+});

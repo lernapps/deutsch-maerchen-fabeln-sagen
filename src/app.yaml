@@ -14,6 +14,9 @@ sources:
     url: https://lernapps.net/apps/map/deutsch/
   - title: Brüder Grimm, Kinder- und Hausmärchen, Ausgabe letzter Hand 1857 (Wikisource)
     url: https://de.wikisource.org/wiki/Kinder-_und_Hausm%C3%A4rchen
+  - title: Brüder Grimm, Deutsche Sagen, Band 1, 1816, Nr. 17 „Das Riesen-Spielzeug“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Das_Riesen-Spielzeug
+  - title: Gottfried August Bürger, Wunderbare Reisen zu Wasser und Lande … des Freiherrn von Münchhausen, 1786 (Vorlage der Nacherzählung „Das Pferd auf dem Kirchturm“)
 scope:
   text: |
     Die App behandelt drei kurze erzählende Textarten und ihre Merkmale. Das Märchen beginnt oft mit „Es war

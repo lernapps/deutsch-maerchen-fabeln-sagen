@@ -51,6 +51,7 @@ const props = defineProps<{
     zurueck: string;
     falschZone: string;
     falschFolge: string;
+    falschPlanFolge?: string;
     leereZone: string;
     einHoehepunkt: string;
     unbeantwortet: string;

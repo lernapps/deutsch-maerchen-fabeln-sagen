@@ -127,6 +127,11 @@ blocks:
           Bauernhof. Handlung: Die Elster sitzt mit einem Ring auf dem Zaun (Ausgangslage). Die Katze lobt ihr Glitzern
           (Aktion). Die Elster will den Ring zeigen und lässt ihn fallen (Reaktion). Die Katze trägt ihn fort (Ergebnis).
           Lehre: Wer angeben will, verliert leicht, was er hat.
+
+          Ein Beispiel für eine Lügengeschichte: Wer erzählt? Ich. Wie fängt es an? Ich gehe mit unserem Dackel Bruno
+          in den Park. Wie wird übertrieben? Bruno zieht mich über die Wiese, dann wie auf Skiern über den Teich, dann
+          hebe ich ab und fliege über die Stadt (Höhepunkt). Schluss: Ich lande auf unserem Balkon. Will sie wahr sein?
+          „Fragt doch Bruno!“
   - type: section
     id: uebung
     title: Schreiben und überarbeiten
@@ -150,6 +155,13 @@ blocks:
           und rief: „Wie schön du glänzt! Zeig mir doch deinen Schatz!“ Die Elster wollte angeben, öffnete den Schnabel,
           und der Ring fiel ins Gras. Die Katze nahm ihn und trug ihn fort. Wer angeben will, verliert leicht, was er
           hat.
+
+          Eine Lügengeschichte nach dem Bauplan oben: Gestern ging ich mit unserem Dackel Bruno in den Park. Plötzlich
+          sah er ein Eichhörnchen und zog so stark an der Leine, dass ich hinter ihm über die Wiese schlitterte. Am Teich
+          wurde er noch schneller, und ich sauste wie auf Skiern über das Wasser. Dann rannte Bruno so schnell, dass ich
+          abhob und hoch über der Stadt flog wie ein Drachen. Erst als das Eichhörnchen auf einem Baum saß, blieb Bruno
+          stehen, und ich landete sanft auf unserem Balkon, gerade rechtzeitig zum Abendessen. Wenn ihr mir nicht
+          glaubt, fragt doch Bruno!
       - type: single-choice
         id: eg-pruefen
         text: "Lea hat eine Lügengeschichte geschrieben. Sie beginnt: „Gestern flog ich auf einem Drachen zum Mond.“ Welche Frage der Checkliste zeigt ihr, was sie verbessern sollte?"

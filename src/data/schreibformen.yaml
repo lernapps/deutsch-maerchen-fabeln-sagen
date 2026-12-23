@@ -16,14 +16,14 @@
       adressat: Kinder im Kindergarten
       schreibform: Fabel
   karten:
-    - { id: fa-k1, text: "Ich überlege, wer meine Fabel lesen wird.", stationen: [1] }
+    - { id: fa-k1, text: "Ich frage mich, wer meine Fabel lesen wird.", stationen: [1] }
     - { id: fa-k2, text: "Ich überlege, warum ich die Fabel schreibe: zum Vorlesen oder für ein Buch.", stationen: [1] }
     - { id: fa-k3, text: "Ich wähle zwei Tiere und ihre Eigenschaften.", stationen: [2] }
     - { id: fa-k4, text: "Ich lege die Lehre fest.", stationen: [2] }
-    - { id: fa-k5, text: "Ich ordne Ausgangslage – Aktion – Reaktion – Ergebnis.", stationen: [2] }
-    - { id: fa-k6, text: "Ich schreibe Rede und Gegenrede der Tiere auf.", stationen: [3] }
-    - { id: fa-k7, text: "Ich schreibe die Lehre als letzten Satz.", stationen: [3] }
-    - { id: fa-k8, text: "Ich prüfe, ob die Lehre zur Handlung passt.", stationen: [4] }
+    - { id: fa-k5, text: "Ich notiere in Stichworten: Ausgangslage – Aktion – Reaktion – Ergebnis.", stationen: [2] }
+    - { id: fa-k6, text: "Ich lasse die Tiere in wörtlicher Rede miteinander sprechen.", stationen: [3] }
+    - { id: fa-k7, text: "Am Ende formuliere ich die Lehre in einem Satz.", stationen: [3] }
+    - { id: fa-k8, text: "Ich lese meinen Text noch einmal: Passt die Lehre zur Handlung?", stationen: [4] }
     - { id: fa-k9, text: "Ich streiche Sätze, die nichts zur Handlung beitragen.", stationen: [4] }
 - id: luegengeschichte
   name: Lügengeschichte
@@ -41,11 +41,11 @@
       adressat: deine Familie
       schreibform: Lügengeschichte
   karten:
-    - { id: lg-k1, text: "Ich überlege, wen meine Geschichte zum Lachen bringen soll.", stationen: [1] }
+    - { id: lg-k1, text: "Ich entscheide, wen meine Geschichte zum Lachen bringen soll.", stationen: [1] }
     - { id: lg-k2, text: "Ich sammle Übertreibungen in einer Liste.", stationen: [2] }
     - { id: lg-k3, text: "Ich ordne die Übertreibungen von klein nach groß.", stationen: [2] }
-    - { id: lg-k4, text: "Ich schreibe einen glaubwürdigen Anfang in der Ich-Form.", stationen: [3] }
-    - { id: lg-k5, text: "Ich schreibe am Schluss, dass alles wahr sei.", stationen: [3] }
-    - { id: lg-k6, text: "Ich prüfe, ob jede Übertreibung größer ist als die davor.", stationen: [4] }
+    - { id: lg-k4, text: "Ich beginne meinen Text mit einem glaubwürdigen Satz in der Ich-Form.", stationen: [3] }
+    - { id: lg-k5, text: "Zum Schluss lasse ich den Erzähler schwören, dass alles wahr sei.", stationen: [3] }
+    - { id: lg-k6, text: "Ich lese nach: Ist jede Übertreibung größer als die davor?", stationen: [4] }
     - { id: lg-k7, text: "Ich lese meine Geschichte zur Probe laut vor.", stationen: [3, 4] }
     - { id: lg-k8, text: "Ich ersetze ein langweiliges Wort durch ein spannenderes.", stationen: [3, 4] }
