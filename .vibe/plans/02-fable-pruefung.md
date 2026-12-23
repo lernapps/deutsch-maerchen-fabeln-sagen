@@ -34,6 +34,7 @@ Die veröffentlichte App besteht die Fable-Prüfung (Nachtrag 4 der Regeln in #4
 - Branch `work` statt `increment/02-fable-pruefung`: so verlangt es der Auftrag des Orchestrators.
 - `main` in `work` geholt mit dem Stand von `main` für alle Dateien außer dem Plan 01; `main` hatte nur die Squash-Version plus Werkzeug-Updates (app-templates 0.45.5, tooling 0.27.0). Build läuft.
 - Checkpoints „Recherche“ und „Plan bestätigen“ mit dem Auftrag des Orchestrators abgehakt, ohne eigene Rückfrage: Der Auftrag legt Prüfen, Beheben und Vorschau-PR fest und verlangt die Meldung erst mit dem PR. (guess)
+- `scope` bleibt auf jeder Seite: Die App hat offene Aufgaben, und die neuen offenen Aufgaben liegen auf Seiten, die schon `scope` haben.
 
 ## Notes
 
@@ -126,12 +127,12 @@ Nur Muster, Komponenten und Daten, die es schon gibt (Content Guide). Keine neue
 - [x] (skipped: Der Orchestrator verlangt den Branch work; work enthält main.) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Ganze App: richtige Option in allen single-choice und self-test an wechselnde Stellen, Längen angleichen (Fund 1). Ich selbst, kein Sub-Agent: berührt alle Seiten.
+- [x] Ganze App: richtige Option in allen single-choice und self-test an wechselnde Stellen, Längen angleichen (Fund 1). Ich selbst, kein Sub-Agent: berührt alle Seiten.
 - [ ] Kapitel maerchen: Markierübung mit kurzen Passagen und eindeutigen Aufgaben (2, 4), offene Aufgabe am Ende (14), Gegenbeispiel ohne Gegenspieler (15), Fakt Zauber (19), Karten mit weniger Feldern (20), Rollen ohne Signalwort (21), sooft (17), Klasse 5b (28). Ich selbst: teilt src/data mit den anderen Kapiteln.
 - [ ] Kapitel sage: Feldfrage und Gründe der Ort-Zeit-Karten (5), Unterschied in der Rückmeldung (6), Reihenfolge Entscheiden vor Markieren (7), kurze Passagen (2), Zwerg-Frage (22), Hameln-Reihenfolge (23), Markieraufgabe verständlich (28). Ich selbst.
 - [ ] Kapitel fabel: Kasus in der Figurenfrage (3), Reaktion an Fuchs und Rabe statt Taube und Ameise (8), glaubhafte falsche Lehren (9), Distraktoren der Eigenschaften und Löwe (10), dieselbe/gleiche Art (24). Ich selbst.

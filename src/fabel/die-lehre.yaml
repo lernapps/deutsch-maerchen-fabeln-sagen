@@ -19,15 +19,15 @@ blocks:
         id: dl-teller
         text: "Der Fuchs lädt den Storch zum Essen ein und serviert die Suppe auf einem flachen Teller. Was passiert wohl?"
         options:
+          - text: Der Storch freut sich und löffelt die Suppe schnell aus.
+            correct: false
+            info: Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
+          - text: Der Fuchs merkt den Fehler und holt einen tiefen Napf.
+            correct: false
+            info: Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
           - text: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
             correct: true
             info: Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
-          - text: Der Storch freut sich über die leckere Suppe.
-            correct: false
-            info: Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
-          - text: Der Fuchs gibt dem Storch einen Löffel.
-            correct: false
-            info: Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
         explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
   - type: section
     id: text
@@ -91,13 +91,13 @@ blocks:
         id: dl-falsche-lehre
         text: "Ein Kind schreibt als Lehre: „Füchse sollten keine Suppe kochen.“ Was ist daran falsch?"
         options:
-          - text: Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
-            correct: true
-            info: Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
-          - text: Sie ist zu kurz.
+          - text: Sie ist zu kurz, denn eine Lehre braucht einen ganzen Absatz.
             correct: false
             info: Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
-          - text: Füchse können wirklich keine Suppe kochen.
+          - text: Sie nennt Tiere und eine Einzelheit, keine Regel für Menschen.
+            correct: true
+            info: Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
+          - text: Sie ist unwahr, denn Füchse können wirklich keine Suppe kochen.
             correct: false
             info: Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
         explanation: Eine gute Lehre lässt die Tiere und die Einzelheiten weg und sagt, was Menschen aus der Geschichte lernen können.

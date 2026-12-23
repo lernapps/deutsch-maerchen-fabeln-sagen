@@ -154,13 +154,13 @@ blocks:
         id: eg-pruefen
         text: "Lea hat eine Lügengeschichte geschrieben. Sie beginnt: „Gestern flog ich auf einem Drachen zum Mond.“ Welche Frage der Checkliste zeigt ihr, was sie verbessern sollte?"
         options:
-          - text: Passt jedes Feld des Steckbriefs? Der Anfang ist nicht glaubwürdig.
-            correct: true
-            info: Eine Lügengeschichte beginnt alltäglich. Mit dem Flug zum Mond ist das Unmögliche schon am Anfang verbraucht.
-          - text: Folgt die Lehre aus der Handlung?
+          - text: Folgt die Lehre aus der Handlung? Sonst fehlt der Sinn.
             correct: false
             info: Diese Frage gilt für die Fabel. Eine Lügengeschichte braucht keine Lehre.
-          - text: Keine, der Anfang ist schön spannend.
+          - text: Passt jedes Feld des Steckbriefs? Der Anfang klingt unglaubwürdig.
+            correct: true
+            info: Eine Lügengeschichte beginnt alltäglich. Mit dem Flug zum Mond ist das Unmögliche schon am Anfang verbraucht.
+          - text: Keine, denn der Anfang ist schön spannend und lustig.
             correct: false
             info: Spannend ja, aber danach kann es nicht mehr steigen. Die größte Übertreibung gehört an den Höhepunkt.
         explanation: Mit der Checkliste prüfst du Feld für Feld. Hier fehlt der glaubwürdige Anfang aus dem Steckbrief.

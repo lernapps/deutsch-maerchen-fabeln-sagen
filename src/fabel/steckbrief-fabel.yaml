@@ -162,12 +162,12 @@ blocks:
         id: sf-wolf
         text: "Ein Wolf wirft einem Lamm vor, es mache ihm das Trinkwasser schmutzig. Dabei trinkt das Lamm weiter unten am Bach. Wofür steht der Wolf?"
         options:
-          - text: Für einen Starken, der einen Vorwand sucht, um dem Schwachen zu schaden.
-            correct: true
-            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
-          - text: Für ein durstiges Tier, das sauberes Wasser will.
+          - text: Für ein durstiges Tier, das nur sauberes Wasser trinken will.
             correct: false
             info: Das wäre die Natur. In der Fabel steht der Wolf für eine Eigenschaft von Menschen.
+          - text: Für einen Starken, der einen Grund sucht, dem Schwachen zu schaden.
+            correct: true
+            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
           - text: Für ein dummes Tier, das nicht weiß, wie ein Bach fließt.
             correct: false
             info: Der Wolf weiß genau, dass das Lamm nichts getan hat. Er ist nicht dumm, er ist ungerecht.

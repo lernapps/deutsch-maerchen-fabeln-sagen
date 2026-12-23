@@ -26,15 +26,15 @@ blocks:
         id: sm-toaster
         text: Welcher dieser Anfänge gehört zu einem Märchen?
         options:
-          - text: "„Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“"
-            correct: true
-            info: "„Vor Zeiten“ sagt nur: irgendwann. Und drei Söhne: Die Drei ist eine Märchenzahl."
-          - text: "„Am Dienstag besuchte die Klasse 5b das Rathaus.“"
+          - text: "„Am Dienstag besuchte unsere Klasse das Rathaus.“"
             correct: false
             info: Ein genauer Tag und ein echter Ort. So beginnt ein Bericht.
           - text: "„Igel fressen vor allem Käfer, Würmer und Schnecken.“"
             correct: false
             info: Dieser Satz informiert wie ein Sachbuch. Er erzählt keine Geschichte.
+          - text: "„Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“"
+            correct: true
+            info: "„Vor Zeiten“ sagt nur: irgendwann. Und drei Söhne: Die Drei ist eine Märchenzahl."
         explanation: "Beim Toaster hast du es an drei Dingen gemerkt: „Es war einmal“, Zauberei und die Drei. Auf dieser Seite lernst du alle Merkmale kennen."
   - type: section
     id: steckbrief
@@ -145,12 +145,12 @@ blocks:
         id: sm-fehler
         text: "Tim legt „Mitten in einem großen, dunklen Wald stand ein kleines Haus“ auf das Feld „Wer handelt?“, weil ein Haus darin vorkommt. Was hat er übersehen?"
         options:
-          - text: Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt.
-            correct: true
-            info: Handeln können nur Figuren. Der Wald ist ein Ort.
           - text: Ein Haus im Wald ist wunderbar, darum gehört es zu „Was ist wunderbar?“.
             correct: false
             info: Ein Haus im Wald gibt es auch in Wirklichkeit. Das ist nicht wunderbar.
+          - text: Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt.
+            correct: true
+            info: Handeln können nur Figuren. Der Wald ist ein Ort.
           - text: Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an, wie hört es auf?“.
             correct: false
             info: "Ein Märchenanfang klingt wie „Es war einmal“. Das fehlt hier."
@@ -164,26 +164,26 @@ blocks:
         id: sm-zahlen
         text: "Der älteste Sohn und der zweite Sohn sind unfreundlich zu dem grauen Männlein und kommen nicht weiter. Jetzt zieht der jüngste Sohn los. Was passiert wahrscheinlich?"
         options:
-          - text: Er ist freundlich zu dem Männlein, bekommt Hilfe und schafft es.
-            correct: true
-            info: "Im Märchen geschieht vieles dreimal, und beim dritten Mal ändert sich etwas. Das Gute wird belohnt."
           - text: Er ist auch unfreundlich und kommt auch nicht weiter.
             correct: false
             info: Im Märchen bringt meist das dritte Mal die Wende.
-          - text: Er bleibt lieber zu Hause.
+          - text: Er hat Angst vor dem Männlein und bleibt zu Hause.
             correct: false
             info: Dann hätte das Märchen keinen Helden.
+          - text: Er ist freundlich, bekommt Hilfe und schafft es.
+            correct: true
+            info: "Im Märchen geschieht vieles dreimal, und beim dritten Mal ändert sich etwas. Das Gute wird belohnt."
         explanation: Zwei Felder helfen beim Vorhersagen. Vieles geschieht dreimal, und das Gute wird belohnt.
       - type: single-choice
         id: sm-wunderbar
         text: "Welche Textstelle gehört in das Feld „Was ist wunderbar?“?"
         options:
+          - text: "„Der Prinz ritt viele Tage und Nächte lang durch den finsteren Wald.“"
+            correct: false
+            info: Ein langer Ritt ist anstrengend, aber er ist möglich. Ungewöhnlich ist noch nicht wunderbar.
           - text: "„Kaum berührte sie den Ring, da verwandelte sich der Rabe in einen Menschen.“"
             correct: true
             info: Eine Verwandlung durch Zauber gibt es nur im Märchen. Das ist wunderbar.
-          - text: "„Der Prinz ritt viele Tage lang durch den Wald.“"
-            correct: false
-            info: Ein langer Ritt ist anstrengend, aber er ist möglich. Ungewöhnlich ist noch nicht wunderbar.
           - text: "„Die Bäckerin backte einen Kuchen, so groß wie ein Wagenrad.“"
             correct: false
             info: Ein sehr großer Kuchen ist erstaunlich, aber kein Zauber. Wunderbar ist, was in Wirklichkeit gar nicht geht.

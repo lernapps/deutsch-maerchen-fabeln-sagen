@@ -24,13 +24,13 @@ blocks:
         id: ms-drachen
         text: Welcher Satz gehört zu einer Sage?
         options:
+          - text: Satz 1, weil darin ein gefährlicher Drache vorkommt.
+            correct: false
+            info: Ein Drache kommt in beiden Sätzen vor. Das Übernatürliche teilen Märchen und Sage, es entscheidet also nicht.
           - text: Satz 2, weil er einen echten Ort und einen Beweis nennt.
             correct: true
             info: "Den Drachenfels bei Königswinter gibt es wirklich, und „noch heute sehen“ ist ein Beweis. Beides spricht für die Sage."
-          - text: Satz 1, weil darin ein Drache vorkommt.
-            correct: false
-            info: Ein Drache kommt in beiden Sätzen vor. Das Übernatürliche teilen Märchen und Sage, es entscheidet also nicht.
-          - text: Beide, weil in beiden ein Drache vorkommt.
+          - text: Beide, weil in beiden Sätzen ein Drache vorkommt.
             correct: false
             info: "Satz 1 hat ein „fernes Land“ und die Zahl Drei. Das sind Merkmale des Märchens."
         explanation: Auf dieser Seite legst du die Steckbriefe von Märchen und Sage nebeneinander. So findest du das Merkmal, das den Unterschied macht.
@@ -110,15 +110,15 @@ blocks:
           - text: "„In Hameln“"
             correct: true
             info: Hameln ist eine echte Stadt in Niedersachsen. Ein echter Ort spricht für die Sage.
+          - text: "„verschwanden viele Kinder“"
+            correct: false
+            info: Das ist das Ereignis selbst. Dass Kinder verschwinden, könnte auch in einem Märchen geschehen.
           - text: "„im Jahr 1284“"
             correct: true
             info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen sagt nur „vor langer Zeit“.
           - text: "„Bis heute darf in einer Gasse dort keine Musik gespielt werden.“"
             correct: true
             info: Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
-          - text: "„verschwanden viele Kinder“"
-            correct: false
-            info: Das ist das Ereignis selbst. Dass Kinder verschwinden, könnte auch in einem Märchen geschehen.
         explanation: "Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht."
       - type: true-false
         id: ms-hameln
@@ -129,15 +129,15 @@ blocks:
         id: ms-fehler
         text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
         options:
-          - text: Zauberei kommt in Märchen und Sagen vor. Sie entscheidet nicht.
-            correct: true
-            info: Das Übernatürliche gehört zu „beide“. Mia müsste nach einem echten Ort oder einem Beweis suchen.
           - text: Zauberei kommt nur in Sagen vor, nicht in Märchen.
             correct: false
             info: Im Märchen ist Zauberei ganz normal, denk an den sprechenden Frosch.
-          - text: Mia hat recht, der Froschkönig ist eine Sage.
+          - text: Mia hat recht, der Froschkönig ist eine bekannte Sage.
             correct: false
             info: Der Froschkönig spielt „in den alten Zeiten“ an keinem echten Ort und will nicht wahr sein. Er ist ein Märchen.
+          - text: Zauberei gibt es in Märchen und Sagen. Sie entscheidet nichts.
+            correct: true
+            info: Das Übernatürliche gehört zu „beide“. Mia müsste nach einem echten Ort oder einem Beweis suchen.
         explanation: Ein Merkmal, das beide Textarten haben, hilft beim Unterscheiden nicht. Such das Merkmal, das nur eine hat.
       - type: text
         text: Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite prüfst du das an zwei ganzen Texten über Riesen.

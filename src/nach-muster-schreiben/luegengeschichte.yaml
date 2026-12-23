@@ -24,13 +24,13 @@ blocks:
         id: lg-zopf
         text: Warum erzählt jemand so etwas?
         options:
-          - text: Er will mit einer unmöglichen Geschichte unterhalten und zum Lachen bringen.
-            correct: true
-            info: Jeder weiß, dass das nicht geht. Gerade darum ist es lustig, dass er es als wahr erzählt.
-          - text: Er will genau berichten, was passiert ist.
+          - text: Er will genau berichten, was ihm wirklich passiert ist.
             correct: false
             info: Ein Bericht erzählt sachlich, was wirklich geschah. Das hier kann gar nicht geschehen sein.
-          - text: Er will eine Lehre für Menschen erzählen.
+          - text: Er will mit Unmöglichem unterhalten und zum Lachen bringen.
+            correct: true
+            info: Jeder weiß, dass das nicht geht. Gerade darum ist es lustig, dass er es als wahr erzählt.
+          - text: Er will den Menschen eine Lehre für ihr Leben geben.
             correct: false
             info: Eine Lehre gehört zur Fabel. Diese Geschichte will vor allem unterhalten.
         explanation: So spricht eine Lügengeschichte. Auf dieser Seite lernst du ihren Steckbrief kennen und siehst, wie sie ihre Spannung aufbaut.

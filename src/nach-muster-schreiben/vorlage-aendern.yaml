@@ -22,18 +22,18 @@ blocks:
         id: va-tiere
         text: Welches Tierpaar passt dafür am besten?
         options:
-          - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
-            correct: true
-            info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
           - text: Zwei fleißige Bienen, die zusammen Honig sammeln.
             correct: false
             info: Hier legt niemand jemanden herein. Mit zwei fleißigen Tieren passt die Lehre nicht.
           - text: Ein eitler Pfau, der eine schlaue Katze lobt, damit sie ihm etwas gibt.
             correct: false
             info: Hier sind die Rollen vertauscht. Der Pfau ist eitel, er schmeichelt nicht. Wer lobt, muss das listige Tier sein.
-          - text: Ein Löwe, der eine Maus freilässt.
+          - text: Ein Löwe, der eine kleine Maus aus seiner Pfote freilässt.
             correct: false
             info: Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
+          - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
+            correct: true
+            info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
         explanation: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage und planst dann selbst.
   - type: section
     id: kurve
@@ -158,15 +158,15 @@ blocks:
         id: va-andere-lehre
         text: "Du lässt Fuchs und Rabe, änderst aber die Lehre: „Wer klug ist, fällt auf Schmeichelei nicht herein.“ Was musst du an der Handlung ändern?"
         options:
-          - text: Der Rabe durchschaut das Lob und behält den Käse.
-            correct: true
-            info: Eine neue Lehre braucht eine neue Handlung. Jetzt gewinnt der kluge Rabe, und die Lehre folgt daraus.
-          - text: Der Fuchs lobt den Raben noch mehr.
+          - text: Der Fuchs lobt den Raben noch mehr und noch lauter.
             correct: false
             info: Dann fällt der Rabe erst recht herein. Die neue Lehre würde nicht aus der Handlung folgen.
           - text: Nichts, die Lehre steht ja am Schluss.
             correct: false
             info: Die Lehre muss aus der Handlung folgen. Wenn der Rabe den Käse verliert, passt die neue Lehre nicht.
+          - text: Der Rabe durchschaut das Lob und behält den Käse.
+            correct: true
+            info: Eine neue Lehre braucht eine neue Handlung. Jetzt gewinnt der kluge Rabe, und die Lehre folgt daraus.
         explanation: Gleiche Tiere, andere Lehre heißt, dass sich die Handlung ändern muss. Die Lehre folgt immer aus dem, was geschieht.
       - type: true-false
         id: va-steil
