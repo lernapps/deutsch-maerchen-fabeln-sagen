@@ -81,7 +81,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
-            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
@@ -103,6 +103,11 @@ blocks:
                 v-zauber: beide
                 v-noch-heute: sage
                 v-gutes-ende: maerchen
+      - type: true-false
+        id: ms-hameln
+        text: "„Vor langer Zeit kam in ein fernes Land ein Mann, der alle Ratten mit seiner Flöte fortlockte.“ Das ist ein Märchenanfang."
+        answer: true
+        explanation: "„Vor langer Zeit“ und „ein fernes Land“: keine genaue Zeit und kein echter Ort. So beginnt ein Märchen. Dieselbe Geschichte als Sage nennt die Stadt und das Jahr: Hameln, 1284. Nicht der Stoff entscheidet, sondern wie erzählt wird."
       - type: multiple-choice
         id: ms-sage-merkmale
         text: "Lies: „In Hameln verschwanden im Jahr 1284 viele Kinder der Stadt. Bis heute darf in einer Gasse dort keine Musik gespielt werden.“ Welche Stellen zeigen, dass es eine Sage ist?"
@@ -120,11 +125,6 @@ blocks:
             correct: true
             info: Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
         explanation: "Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht."
-      - type: true-false
-        id: ms-hameln
-        text: "„Im Jahr 1284 kam ein Mann nach Hameln, der alle Ratten mit seiner Flöte aus der Stadt lockte.“ Das ist ein Märchenanfang."
-        answer: false
-        explanation: "„Im Jahr 1284“ und „Hameln“ sind eine genaue Zeit und eine echte Stadt. So beginnt eine Sage. Die Flöte, der die Ratten folgen, ist das Übernatürliche, das beide haben können."
       - type: single-choice
         id: ms-fehler
         text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"

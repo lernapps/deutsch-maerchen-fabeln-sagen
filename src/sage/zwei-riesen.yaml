@@ -34,29 +34,31 @@ blocks:
           Geschichte erzählt hat. Haslach heißt heute Niederhaslach und liegt im Elsass. Ein paar Wörter sind alt:
           „bestellt ward“ heißt „bestellt wurde“, „spreitete aus“ heißt „breitete aus“, „droben“ heißt „oben“, „artig“
           heißt hier „niedlich“, „angestiftet“ heißt „angerichtet“, „ich leid’s nicht“ heißt „ich dulde es nicht“, und
-          „an den nämlichen Platz“ heißt „an denselben Platz“.
+          „an den nämlichen Platz“ heißt „an denselben Platz“. Dazu: „jäh“ heißt „steil“, „mein Lebtag“ heißt „in
+          meinem ganzen Leben“, „dass du mir murrst“ heißt „dass du schimpfst“, und „Baut der Bauer nicht sein Ackerfeld“
+          heißt „Wenn der Bauer sein Feld nicht bestellt“.
       - type: vue-component
         id: zr-lesen-a
         component: TextReader
         props:
           id: das-riesen-spielzeug
-          name: "Text A: Das Riesen-Spielzeug, Sage der Brüder Grimm"
+          name: "Text A: Das Riesen-Spielzeug"
           categories:
             - { id: ort-zeit, name: Ort und Zeit }
             - { id: figuren, name: Figuren }
             - { id: wunderbares, name: Übernatürliches }
             - { id: wahrheit, name: Will wahr sein }
           text: { file: das-riesen-spielzeug }
-          credit: { file: das-riesen-spielzeug, as: credit }
+          credit: Aufgeschrieben von den Brüdern Grimm, 1816. Die genaue Quelle steht unten auf der Seite.
         nojs: { file: das-riesen-spielzeug }
       - type: text
-        text: "**Text B** ist für diese App geschrieben. Achtung beim Schluss: „… so leben sie noch heute“ ist die Schlussformel des Märchens, kein Beweis. Ein Beweis der Sage zeigt auf etwas, das man heute noch sehen kann."
+        text: "**Text B** ist für diese App geschrieben. Achtung beim Schluss: Nicht jedes „noch heute“ ist ein Beweis. Ein Beweis zeigt auf etwas, das man heute noch sehen oder nachprüfen kann."
       - type: vue-component
         id: zr-lesen-b
         component: TextReader
         props:
           id: das-riesenkind
-          name: "Text B: Das Riesenkind, für diese App geschrieben"
+          name: "Text B: Das Riesenkind"
           categories:
             - { id: anfang-schluss, name: Anfang und Schluss }
             - { id: ort-zeit, name: Ort und Zeit }
@@ -69,6 +71,20 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: zr-welcher
+        text: Welcher Text ist die Sage?
+        options:
+          - text: Text B, weil er mit einem Zauberpflug wunderbarer ist.
+            correct: false
+            info: Mehr Wunder macht einen Text nicht zur Sage. Übernatürliches gibt es in beiden Textarten.
+          - text: Text A, weil er echte Orte nennt und erzählt, als sei es wirklich geschehen.
+            correct: true
+            info: Die Burg Nideck im Elsass und Haslach gibt es wirklich. Text B nennt keinen einzigen Ort.
+          - text: Text A, weil darin ein Riese vorkommt.
+            correct: false
+            info: Riesen kommen in beiden Texten vor. Der Riese entscheidet nicht.
+        explanation: Den Unterschied macht nicht der Riese, sondern ein Merkmal, das nur eine Textart hat. Prüfe deine Entscheidung gleich beim Markieren.
       - type: text
         text: Markiere in Text A die Signale der Sage.
       - type: vue-component
@@ -76,15 +92,17 @@ blocks:
         component: MarkingExercise
         props:
           text: { file: das-riesen-spielzeug }
-          credit: { file: das-riesen-spielzeug, as: credit }
+          credit: Aufgeschrieben von den Brüdern Grimm, 1816. Die genaue Quelle steht unten auf der Seite.
           tasks:
             - task: Markiere die beiden Stellen, die echte Orte nennen.
               category: Echter Ort
+              share: 0.4
               passages:
-                - Im Elsass auf der Burg Nideck
-                - kam bis fast nach Haslach
-            - task: Markiere die Stelle, die zeigt, dass jemand die Geschichte weitererzählt hat, der dafür bürgt.
+                - auf der Burg Nideck
+                - nach Haslach
+            - task: Markiere die Zeile, die sagt, von wem die Brüder Grimm die Geschichte gehört haben.
               category: Will wahr sein
+              share: 0.5
               passages:
                 - Mündlich von einem Förster
         examples:
@@ -93,6 +111,10 @@ blocks:
               answer:
                 - { quote: Im Elsass auf der Burg Nideck }
                 - { quote: kam bis fast nach Haslach }
+            - seed: 1
+              answer:
+                - { quote: Burg Nideck }
+                - { quote: Haslach }
           rejected:
             - seed: 1
               answer:
@@ -108,11 +130,13 @@ blocks:
           tasks:
             - task: Markiere den Anfang und den Schluss, die typisch für ein Märchen sind.
               category: Märchenformel
+              share: 0.4
               passages:
                 - Es war einmal ein Riesenkind
                 - Und wenn sie nicht gestorben sind, so leben sie noch heute
             - task: Markiere das Wunderbare, das es in Text A nicht gibt.
               category: Wunderbares
+              share: 0.2
               passages:
                 - einen goldenen Pflug, der von selbst über jedes Feld fuhr
         examples:
@@ -121,24 +145,19 @@ blocks:
               answer:
                 - { quote: Es war einmal ein Riesenkind }
                 - { quote: "Und wenn sie nicht gestorben sind, so leben sie noch heute" }
+            - seed: 1
+              answer:
+                - { quote: Es war einmal }
+                - { quote: so leben sie noch heute }
+            - seed: 2
+              answer:
+                - { quote: goldenen Pflug }
           rejected:
             - seed: 1
               answer:
                 - { quote: stieg es hinab ins Tal }
-      - type: single-choice
-        id: zr-welcher
-        text: Welcher Text ist die Sage?
-        options:
-          - text: Text B, weil er mit einem Zauberpflug wunderbarer ist.
-            correct: false
-            info: Mehr Wunder macht einen Text nicht zur Sage. Übernatürliches gibt es in beiden Textarten.
-          - text: Text A, weil er echte Orte nennt und erzählt, als sei es wirklich geschehen.
-            correct: true
-            info: Die Burg Nideck im Elsass und Haslach gibt es wirklich. Text B nennt keinen einzigen Ort.
-          - text: Text A, weil darin ein Riese vorkommt.
-            correct: false
-            info: Riesen kommen in beiden Texten vor. Der Riese entscheidet nicht.
-        explanation: Den Unterschied macht der echte Ort. Dazu kommen in Text B die Märchenformeln am Anfang und am Schluss.
+      - type: text
+        text: "Woher die Texte stammen: Text A steht in den „Deutschen Sagen“ der Brüder Grimm (Band 1, 1816, Nr. 17, Rechtschreibung angepasst). Text B ist für diese App als Märchen geschrieben."
       - type: open-task
         id: zr-begruenden
         task: Begründe in zwei bis drei Sätzen, welcher der beiden Texte die Sage und welcher das Märchen ist. Nenne für jeden Text eine Stelle.

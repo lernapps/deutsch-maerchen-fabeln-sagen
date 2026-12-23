@@ -85,7 +85,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
-            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
@@ -113,13 +113,13 @@ blocks:
         pairs:
           - left: "„Im Jahr 1349 brannte die Mühle bei Lindau ab.“"
             right: Wann und wo spielt es?
-          - left: "„Ein Zwerg aus dem Berg kam jede Nacht in die Werkstatt.“"
+          - left: "„Ein Müller aus dem Dorf und seine Frau lebten in großer Armut.“"
             right: Wer handelt?
           - left: "„Das Wasser im Brunnen färbte sich über Nacht rot wie Blut.“"
             right: Was ist wunderbar?
           - left: "„Die Leute im Ort schwören, dass es genau so geschehen ist.“"
             right: Will die Geschichte wahr sein?
-        explanation: "Die Signalwörter: eine Jahreszahl und ein Ortsname, ein Zwerg aus dem Berg, Wasser, das sich unerklärlich färbt, und die Leute, die „schwören“."
+        explanation: "Die Signalwörter: eine Jahreszahl und ein Ortsname, ein Müller aus dem Dorf, Wasser, das sich unerklärlich färbt, und die Leute, die „schwören“."
       - type: true-false
         id: ss-riese-erfunden
         text: Weil in einer Geschichte ein Riese vorkommt, kann sie keine Sage sein.

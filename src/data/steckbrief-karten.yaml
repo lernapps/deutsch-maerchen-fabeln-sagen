@@ -218,22 +218,22 @@
       merkmal: wunderbares
       grund: "Ein Kaiser, der seit vielen Hundert Jahren im Berg schläft, ist übernatürlich."
 - id: s-geist-moor
-  text: In stürmischen Nächten sah man ein Licht über das Moor wandern, und niemand trug es.
+  text: Man sah ein Licht wandern, und niemand trug es.
   zeigt:
     - gattung: sage
       merkmal: wunderbares
       grund: "„niemand trug es“: Etwas Unerklärliches geschieht. Die Leute hielten es für einen Geist."
 - id: s-teufelsbruecke
-  text: Der Teufel baute die Brücke in einer einzigen Nacht.
+  text: Der Teufel selbst half beim Bau der Brücke.
   zeigt:
     - gattung: sage
       merkmal: wunderbares
-      grund: "„in einer einzigen Nacht“: Mit Menschenkraft wäre das unmöglich gewesen."
+      grund: "„Der Teufel selbst half“: Ein übernatürliches Wesen greift in die Welt der Menschen ein."
     - gattung: sage
       merkmal: figuren
       grund: "„Der Teufel“ ist ein übernatürliches Wesen, wie es in Sagen oft vorkommt."
 - id: s-fischer
-  text: Ein Fischer aus dem Dorf am See fuhr spät am Abend noch einmal hinaus.
+  text: Ein armer Fischer aus dem Dorf fuhr noch einmal hinaus.
   zeigt:
     - gattung: sage
       merkmal: figuren
@@ -376,62 +376,62 @@
 - id: v-riesen
   text: Riesen oder Zwerge treten auf.
   art: merkmal
-  unterschied: "Riesen und Zwerge gibt es im Märchen und in der Sage. Das Übernatürliche teilen beide. Darum gehört diese Karte zu „beide“."
+  unterschied: "Zwerge und Riesen sind übernatürliche Wesen. Frag dich: Gibt es Übernatürliches nur in einer der beiden Textarten?"
   zeigt:
     - { gattung: maerchen, merkmal: figuren, grund: "Zwerge sind Märchenfiguren." }
     - { gattung: sage, merkmal: figuren, grund: "Riesen kommen in Sagen vor." }
 - id: v-zauber
   text: Etwas Übernatürliches geschieht.
   art: merkmal
-  unterschied: "Übernatürliches gibt es im Märchen und in der Sage. Daran allein erkennst du nicht, welche Textart es ist."
+  unterschied: "Frag dich: Hat nur das Märchen Übernatürliches, oder hat auch die Sage welches? Denk an die Riesen in der Sage."
   zeigt:
     - { gattung: maerchen, merkmal: wunderbares, grund: "Im Märchen wird gezaubert." }
     - { gattung: sage, merkmal: wunderbares, grund: "In der Sage geschieht Unerklärliches." }
 - id: v-fernes-koenigreich
   text: In einem fernen Königreich, vor langer Zeit …
   art: merkmal
-  unterschied: "„In einem fernen Königreich, vor langer Zeit“ nennt keinen echten Ort und keine genaue Zeit. Das ist typisch für das Märchen. Die Sage nennt oft einen Ort, den es wirklich gibt."
+  unterschied: "„In einem fernen Königreich“: Kannst du diesen Ort auf einer Karte finden? Welche Textart nennt echte Orte, welche nicht?"
   zeigt:
     - { gattung: maerchen, merkmal: ort-zeit, grund: "irgendwo, irgendwann" }
 - id: v-kyffhaeuser
   text: Im Kyffhäuser in Thüringen schläft Kaiser Friedrich.
   art: merkmal
-  unterschied: "„Kyffhäuser in Thüringen“ ist ein Ort, den es gibt. Das spricht für die Sage. Ein Märchen nennt meist keinen echten Ort."
+  unterschied: "„Kyffhäuser in Thüringen“: Gibt es diesen Ort wirklich? Welche Textart nennt echte Orte?"
   zeigt:
     - { gattung: sage, merkmal: ort-zeit, grund: "ein echter Ort" }
 - id: v-will-wahr-sein
   text: Die Geschichte will als wahr gelten.
   art: merkmal
-  unterschied: "Die Sage will wahr sein und nennt oft Beweise. Das Märchen weiß, dass es erfunden ist: „Es war einmal …“"
+  unterschied: "Will die Geschichte als wahr gelten? Denk daran, wie ein Märchen anfängt und was es damit sagt."
   zeigt:
     - { gattung: sage, merkmal: wahrheit, grund: "Die Sage will wahr sein." }
 - id: v-gutes-ende
   text: Am Ende wird das Gute belohnt, und alle leben glücklich.
   art: merkmal
-  unterschied: "Das glückliche Ende ist typisch für das Märchen. Die Sage verspricht kein glückliches Ende, sie erzählt, was angeblich wirklich geschah."
+  unterschied: "Frag dich: Welche Textart verspricht, dass das Gute belohnt wird? Und welche erzählt, was angeblich wirklich geschah?"
   zeigt:
     - { gattung: maerchen, merkmal: anfang-schluss, grund: "glückliches Ende" }
 - id: v-es-war-einmal
   text: Es war einmal …
   art: merkmal
-  unterschied: "„Es war einmal“ ist die Formel des Märchens. Eine Sage beginnt eher mit einem Ort oder einer Zeit: „In Hameln, im Jahr 1284 …“"
+  unterschied: "„Es war einmal“ ist eine feste Formel. In welchem Steckbrief steht sie?"
   zeigt:
     - { gattung: maerchen, merkmal: anfang-schluss, grund: "Märchenanfang" }
 - id: v-noch-heute
   text: Noch heute sieht man die Spuren im Stein.
   art: merkmal
-  unterschied: "„Noch heute sieht man …“ ist ein Beweis. Mit Beweisen will die Sage zeigen, dass sie wahr ist. Ein Märchen braucht keine."
+  unterschied: "„Noch heute sieht man …“ ist ein Beweis. Welche Textart will mit Beweisen zeigen, dass sie wahr ist?"
   zeigt:
     - { gattung: sage, merkmal: wahrheit, grund: "ein Beweis" }
 - id: v-drei-aufgaben
   text: Der Held muss drei Aufgaben lösen.
   art: merkmal
-  unterschied: "Drei Aufgaben, die Märchenzahl Drei: typisch für das Märchen. In der Sage kommt das kaum vor."
+  unterschied: "Die Drei ist eine besondere Zahl. In welchem Steckbrief steht das Feld „Welche Zahlen und Wiederholungen gibt es?“"
   zeigt:
     - { gattung: maerchen, merkmal: zahlen, grund: "die Drei" }
 - id: v-menschen-gegend
   text: Menschen aus einer bestimmten Gegend handeln.
   art: merkmal
-  unterschied: "Menschen aus einer bestimmten Gegend sind typisch für die Sage. Märchenfiguren kommen von irgendwo."
+  unterschied: "„aus einer bestimmten Gegend“: Woher kommen die Figuren im Märchen, woher in der Sage?"
   zeigt:
     - { gattung: sage, merkmal: figuren, grund: "Menschen aus der Gegend" }

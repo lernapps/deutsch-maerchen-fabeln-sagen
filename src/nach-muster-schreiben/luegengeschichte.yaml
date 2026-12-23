@@ -96,7 +96,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
-            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
