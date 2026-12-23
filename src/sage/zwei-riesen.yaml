@@ -78,7 +78,7 @@ blocks:
           - text: Text B, weil er mit einem Zauberpflug wunderbarer ist.
             correct: false
             info: Mehr Wunder macht einen Text nicht zur Sage. Übernatürliches gibt es in beiden Textarten.
-          - text: Text A, weil er echte Orte nennt und erzählt, als sei es wirklich geschehen.
+          - text: Text A, weil er echte Orte nennt.
             correct: true
             info: Die Burg Nideck im Elsass und Haslach gibt es wirklich. Text B nennt keinen einzigen Ort.
           - text: Text A, weil darin ein Riese vorkommt.
