@@ -115,7 +115,7 @@ blocks:
                 m-tischlein: wunderbares
                 m-dreimal-klopfen: zahlen
                 m-hinter-dem-meer: ort-zeit
-                m-als-wuenschen: ort-zeit
+                m-als-wuenschen: wunderbares
                 m-hochzeit: anfang-schluss
           rejected:
             - seed: 1
@@ -124,7 +124,7 @@ blocks:
                 m-tischlein: wunderbares
                 m-dreimal-klopfen: zahlen
                 m-hinter-dem-meer: ort-zeit
-                m-als-wuenschen: ort-zeit
+                m-als-wuenschen: wunderbares
                 m-hochzeit: anfang-schluss
       - type: matching
         id: sm-zuordnen
@@ -183,7 +183,7 @@ blocks:
             info: Ein langer Ritt ist anstrengend, aber er ist möglich. Ungewöhnlich ist noch nicht wunderbar.
           - text: "„Kaum berührte sie den Ring, da verwandelte sich der Rabe in einen Menschen.“"
             correct: true
-            info: Eine Verwandlung durch Zauber gibt es nur im Märchen. Das ist wunderbar.
+            info: Eine Verwandlung durch Zauber gibt es in Wirklichkeit nicht. Das ist wunderbar.
           - text: "„Die Bäckerin backte einen Kuchen, so groß wie ein Wagenrad.“"
             correct: false
             info: Ein sehr großer Kuchen ist erstaunlich, aber kein Zauber. Wunderbar ist, was in Wirklichkeit gar nicht geht.

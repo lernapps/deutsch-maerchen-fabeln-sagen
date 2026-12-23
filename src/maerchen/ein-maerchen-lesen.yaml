@@ -40,8 +40,9 @@ blocks:
           zum Beispiel „Z. 3“. Wenn du willst, markierst du Stellen mit den fünf Feldern des Steckbriefs. Deine
           Markierungen bleiben nur auf diesem Gerät.
 
-          Diese Fassung ist fast 170 Jahre alt. Ein paar Wörter klingen deshalb alt: „ledig sein“ heißt hier „los sein“,
-          „auf eine Zeit“ heißt „einmal“, und „sich durchessen“ heißt, sich den Weg durch den Brei frei zu essen.
+          Diese Fassung ist fast 170 Jahre alt. Ein paar Wörter klingen deshalb alt: „fromm“ heißt „gut und gläubig“,
+          „ledig sein“ heißt hier „los sein“, „auf eine Zeit“ heißt „einmal“, und „sich durchessen“ heißt, sich den Weg
+          durch den Brei frei zu essen. Hirse ist ein Getreide, aus dem man Brei kocht.
       - type: vue-component
         id: ml-lesen
         component: TextReader
@@ -72,34 +73,46 @@ blocks:
           tasks:
             - task: "Feld „Wie fängt es an, wie hört es auf?“: Markiere den Märchenanfang."
               category: Anfang
+              share: 0.4
               passages:
                 - Es war einmal ein armes frommes Mädchen
             - task: "Feld „Wer handelt?“: Markiere die Stelle, an der die Helferin auftaucht."
               category: Helferin
+              share: 0.5
               passages:
-                - begegnete ihm da eine alte Frau
-            - task: "Feld „Was ist wunderbar?“: Markiere die beiden Stellen, an denen Zauberei wirkt."
+                - da eine alte Frau
+            - task: "Feld „Was ist wunderbar?“: Am Ende sagt das Mädchen „Töpfchen, steh“. Markiere, was dann mit dem Töpfchen geschieht."
               category: Wunderbares
+              share: 0.4
               passages:
-                - so kochte es guten süßen Hirsenbrei
                 - da steht es und hört auf zu kochen
             - task: "Feld „Welche Zahlen und Wiederholungen gibt es?“: Markiere die Stelle mit einer Aufzählung, die sich Schritt für Schritt steigert."
               category: Wiederholung
+              share: 0.5
               passages:
                 - die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße
             - task: "Feld „Wann und wo spielt es?“: Markiere die erste Ortsangabe im Märchen. Sie nennt keinen Namen."
               category: Ort
+              share: 0.5
               passages:
-                - Da ging das Kind hinaus in den Wald
+                - hinaus in den Wald
         examples:
           accepted:
             - seed: 1
               answer:
                 - { quote: Es war einmal ein armes frommes Mädchen }
+            - seed: 1
+              answer:
+                - { quote: Es war einmal }
+            - seed: 2
+              answer:
+                - { quote: eine alte Frau }
             - seed: 3
               answer:
-                - { quote: so kochte es guten süßen Hirsenbrei }
-                - { quote: da steht es und hört auf zu kochen }
+                - { quote: hört auf zu kochen }
+            - seed: 5
+              answer:
+                - { quote: in den Wald }
           rejected:
             - seed: 1
               answer:
@@ -140,5 +153,29 @@ blocks:
             correct: true
             info: "„aber sie weiß das Wort nicht“ steht im Text. Der Zauber gehorcht nur dem richtigen Wort."
         explanation: An einem Zauberspruch hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem.
+      - type: true-false
+        id: ml-gegenspieler
+        text: "Im Märchen „Der süße Brei“ gibt es einen Gegenspieler."
+        answer: false
+        explanation: "Niemand will dem Mädchen schaden. Das Problem ist der Topf, der nicht aufhört. Nicht jedes Märchen hat alle Merkmale des Steckbriefs, auch keine Märchenzahl wie die Drei. Es reicht, wenn die meisten Felder passen."
+      - type: open-task
+        id: ml-zeigen
+        task: "Zeige an drei Stellen, dass „Der süße Brei“ ein Märchen ist. Nenne für jede Stelle das Feld des Steckbriefs, die Zeile und ein Zitat."
+        points:
+          - {
+              text: "Drei verschiedene Felder des Steckbriefs, zum Beispiel Anfang, Wunderbares und Ort.",
+              source: /maerchen/steckbrief-maerchen/#steckbrief,
+            }
+          - { text: "Zu jedem Feld eine Stelle aus dem Text, mit Zeile.", source: /maerchen/ein-maerchen-lesen/#text }
+          - {
+              text: "Jede Stelle passt genau zur Frage ihres Feldes.",
+              source: /maerchen/steckbrief-maerchen/#steckbrief,
+            }
+          - { text: "Ganze Sätze, zum Beispiel: „In Z. 1 steht …, das zeigt …“", kind: form }
+        solution: |
+          1. Feld „Wie fängt es an, wie hört es auf?“: In Z. 1 steht „Es war einmal“. Das ist der typische Märchenanfang.
+          2. Feld „Was ist wunderbar?“: In Z. 5 und 6 kocht das Töpfchen auf ein Wort von selbst Brei. Das ist Zauber.
+          3. Feld „Wann und wo spielt es?“: In Z. 3 geht das Kind „in den Wald“. Der Wald hat keinen Namen, das
+             Märchen kann überall spielen.
       - type: text
         text: Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jedes Feld des Steckbriefs einen hast. Im nächsten Kapitel lernst du eine Nachbarin des Märchens kennen, die Sage.

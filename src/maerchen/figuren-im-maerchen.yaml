@@ -64,13 +64,13 @@ blocks:
         id: fm-rollen
         text: Welche Rolle hat jede Figur in ihrem Märchen?
         pairs:
-          - left: Aschenputtel, das von früh bis spät arbeiten muss
-            right: Heldin
-          - left: die Stiefmutter, die Aschenputtel nicht zum Fest lässt
+          - left: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt
+            right: Held
+          - left: die alte Frau im Lebkuchenhaus, die Hänsel in einen Stall sperrt
             right: Gegenspielerin
-          - left: die Tauben, die Aschenputtel die Linsen auslesen helfen
+          - left: der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt
             right: Helfer
-        explanation: Aschenputtel hat das Problem, die Stiefmutter macht es ihr schwer, und die Tauben helfen ihr. So sind die Rollen in fast jedem Märchen verteilt.
+        explanation: "Hänsel hat das Problem: Er findet nicht nach Hause. Die alte Frau will ihm schaden, der Fuchs zeigt dem Königssohn in „Der goldene Vogel“ den Weg. Die Rolle erkennst du am Handeln, nicht an einem Wort wie „böse“."
       - type: text
         text: Jetzt beschreibst du Aschenputtel genauer. Tippe eine Textstelle an und dann das Feld der Figurenkarte, in das sie gehört.
       - type: vue-component

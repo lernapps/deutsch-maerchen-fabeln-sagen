@@ -29,20 +29,14 @@
       merkmal: anfang-schluss
       grund: "„glücklich bis an ihr Ende“ zeigt den Schluss: Das Gute wird belohnt."
 - id: m-als-wuenschen
-  text: In alten Zeiten, als das Wünschen noch geholfen hat, lebte ein König …
+  text: Jeder Wunsch des Königs ging sofort in Erfüllung.
   zeigt:
     - gattung: maerchen
-      merkmal: ort-zeit
-      grund: "„In alten Zeiten“ nennt keine genaue Zeit. So beginnt ein Märchen irgendwann."
-    - gattung: maerchen
-      merkmal: anfang-schluss
-      grund: "„In alten Zeiten …“ ist ein Märchenanfang wie „Es war einmal“."
-    - gattung: maerchen
       merkmal: wunderbares
-      grund: "„als das Wünschen noch geholfen hat“: Wünsche gehen in Erfüllung. Das ist wunderbar."
+      grund: "„Jeder Wunsch … ging sofort in Erfüllung“: Das gibt es in Wirklichkeit nicht. Das ist wunderbar."
     - gattung: maerchen
       merkmal: figuren
-      grund: "„lebte ein König“: Könige und Königskinder sind typische Märchenfiguren."
+      grund: "„des Königs“: Könige und Königskinder sind typische Märchenfiguren."
 # Märchen: Ort und Zeit
 - id: m-dunkler-wald
   text: Mitten in einem großen, dunklen Wald stand ein kleines Haus.
@@ -60,20 +54,14 @@
       merkmal: anfang-schluss
       grund: "„vor langer, langer Zeit“ ist ein typischer Märchenanfang."
 - id: m-sieben-berge
-  text: Hinter den sieben Bergen, bei den sieben Zwergen …
+  text: Hinter den sieben Bergen …
   zeigt:
     - gattung: maerchen
       merkmal: ort-zeit
       grund: "„Hinter den sieben Bergen“ ist kein Ort, den man auf einer Karte findet."
     - gattung: maerchen
       merkmal: zahlen
-      grund: "„sieben Berge“ und „sieben Zwerge“: Die Sieben ist eine Märchenzahl."
-    - gattung: maerchen
-      merkmal: figuren
-      grund: "„bei den sieben Zwergen“: Zwerge sind typische Märchenfiguren."
-    - gattung: maerchen
-      merkmal: wunderbares
-      grund: "„Zwerge“ sind Wesen, die es in Wirklichkeit nicht gibt. Das ist wunderbar."
+      grund: "„sieben Berge“: Die Sieben ist eine Märchenzahl."
 - id: m-hinter-dem-meer
   text: Das Schloss lag weit, weit weg, hinter einem großen Wasser.
   zeigt:
