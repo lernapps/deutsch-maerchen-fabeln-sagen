@@ -41,8 +41,9 @@ blocks:
       - type: text
         text: |
           Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die Grille sorglos, der
-          Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Viele Fabeln stammen von
+          eine Eigenschaft. Manche kennst du vielleicht schon: Der Fuchs ist listig, der Löwe stark und stolz, das Lamm
+          schwach und unschuldig. Bei den anderen erschließt du die Eigenschaft aus dem, was das Tier tut. Vorsicht: Wie
+          ein Tier aussieht oder wie schnell es ist, ist keine Eigenschaft. Viele Fabeln stammen von
           dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
       - type: definition
         term: Fabel
@@ -122,7 +123,7 @@ blocks:
           figuren: { data: figuren }
           auswahl: fuchs,ameise,grille,loewe,hase,schildkroete
           texte:
-            aufgabe: Was sagt diese Handlung über {name}?
+            aufgabe: "Wie ist {name}? Lies, was das Tier tut."
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
@@ -141,10 +142,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: großmütig
+              answer: stolz
           rejected:
             - seed: 1
-              answer: geizig
+              answer: dankbar
       - type: matching
         id: sf-tiere
         text: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?

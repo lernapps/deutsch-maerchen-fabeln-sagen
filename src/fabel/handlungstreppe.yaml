@@ -8,7 +8,8 @@ scope: |
   vorigen. Neben der obersten Stufe steht die Lehre. Die richtige Lehre folgt aus der ganzen Handlung, nicht aus einer
   Einzelheit; eine falsche Lehre widerspricht einer Stelle der Handlung oder passt nur zu einer Nebensache. Beispiele
   sind Fabeln nach Äsop, für diese App nacherzählt: Der Fuchs und der Rabe, Die Ameise und die Grille, Der Löwe und
-  die Maus, Der Hase und die Schildkröte, Die Taube und die Ameise. Die Handlungsschritte zu bestimmen, wurde in der
+  die Maus, Der Hase und die Schildkröte, Der Wolf und der Kranich, Die Taube und die Ameise (diese passt nicht genau
+  auf vier Stufen und wird nur für die Lehre gelesen). Die Handlungsschritte zu bestimmen, wurde in der
   Wiederholung zu Kapitel 1 geübt (Handlung erschließen).
 blocks:
   - type: section
@@ -21,14 +22,14 @@ blocks:
           Das hast du auf der Seite [„Das brauchst du hier“ im Kapitel Märchen](/maerchen/das-brauchst-du/) wiederholt. Bei der Fabel ist das besonders
           leicht, denn sie hat fast immer dieselben vier Schritte.
       - type: ordering
-        id: ht-ordnen-taube
-        text: "Die Taube und die Ameise: Bring die vier Schritte in die Reihenfolge, in der sie geschehen."
+        id: ht-ordnen-wolf
+        text: "Der Wolf und der Kranich: Bring die vier Schritte in die Reihenfolge, in der sie geschehen."
         items:
-          - Eine Ameise fällt in einen Bach und droht zu ertrinken.
-          - Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser.
-          - Die Ameise klettert auf das Blatt und treibt ans Ufer.
-          - Später sticht die Ameise einen Jäger ins Bein, der die Taube fangen will. Die Taube fliegt davon.
-        explanation: Erst die Not der Ameise, dann die Hilfe der Taube, dann die Rettung. Am Ende hilft die Ameise der Taube zurück. Jeder Schritt folgt aus dem davor.
+          - Einem Wolf steckt ein Knochen im Hals. Er kann nicht mehr fressen.
+          - "Der Wolf bittet den Kranich: „Zieh den Knochen heraus, ich belohne dich!“"
+          - Der Kranich steckt seinen langen Hals in das Maul des Wolfs und zieht den Knochen heraus.
+          - "Der Kranich will seinen Lohn. Der Wolf lacht: „Sei froh, dass ich dir den Kopf nicht abgebissen habe.“"
+        explanation: Erst die Not des Wolfs, dann seine Bitte, dann die Hilfe des Kranichs, zuletzt der Lohn, der keiner ist. Jeder Schritt folgt aus dem davor.
   - type: section
     id: treppe
     title: Die Treppe
@@ -122,7 +123,7 @@ blocks:
                   - lm-4
                 lehre: lm-l1
       - type: text
-        text: "Lies jetzt die ganze Fabel, deren Schritte du am Anfang geordnet hast."
+        text: "Nicht jede Fabel passt genau auf vier Stufen. Lies diese Fabel. Ihre Lehre findest du trotzdem, wenn du die ganze Handlung ansiehst."
       - type: quote
         text: |
           **Die Taube und die Ameise.** Eine Ameise wollte am Bach trinken. Da rutschte sie aus, fiel ins Wasser und
@@ -137,9 +138,9 @@ blocks:
         id: ht-lehre-taube
         text: "Welche Lehre passt zur Fabel von der Taube und der Ameise?"
         options:
-          - text: Kleine Tiere sollten nicht in die Nähe von Wasser gehen.
+          - text: Wer klein ist, kann einem Großen nicht helfen.
             correct: false
-            info: Der Bach ist nur eine Einzelheit am Anfang. Eine Lehre folgt aus der ganzen Handlung, nicht aus einem Ort.
+            info: "Die kleine Ameise rettet die Taube vor dem Jäger: „stach ihn kräftig ins Bein“. Die Handlung zeigt das Gegenteil."
           - text: Jeder muss allein mit seinen Problemen fertig werden.
             correct: false
             info: "Die Ameise kommt nur mit Hilfe aus dem Wasser: „wirft ihr ein Blatt ins Wasser“. Die Handlung zeigt das Gegenteil."
@@ -149,17 +150,17 @@ blocks:
         explanation: Die Lehre fasst die ganze Handlung zusammen. Bei dieser Fabel hilft jedes Tier dem anderen einmal.
       - type: single-choice
         id: ht-reaktion
-        text: "Welcher Schritt ist in der Fabel von der Taube und der Ameise die Reaktion?"
+        text: "Welcher Schritt ist in der Fabel vom Wolf und vom Kranich die Reaktion?"
         options:
-          - text: Die Ameise klettert auf das Blatt und treibt ans Ufer.
+          - text: Der Wolf bittet den Kranich, den Knochen herauszuziehen.
+            correct: false
+            info: Hier handelt der Wolf zuerst. Das ist die Aktion, keine Antwort auf etwas.
+          - text: Der Wolf lacht und gibt dem Kranich keinen Lohn.
+            correct: false
+            info: So geht die Fabel aus. Das ist das Ergebnis, die oberste Stufe.
+          - text: Der Kranich zieht dem Wolf den Knochen aus dem Hals.
             correct: true
-            info: Die Ameise antwortet auf das, was die Taube getan hat. Das ist die Reaktion.
-          - text: Eine Taube sieht sie und wirft ihr ein Blatt ins Wasser.
-            correct: false
-            info: Hier handelt die Taube zuerst. Das ist die Aktion, keine Antwort auf etwas.
-          - text: Eine Ameise fällt in einen Bach und droht zu ertrinken.
-            correct: false
-            info: Das ist die Lage am Anfang, die Ausgangslage. Hier handelt noch niemand.
-        explanation: Erst handelt das eine Tier, dann antwortet das andere. Die Reaktion folgt immer auf die Aktion.
+            info: Der Kranich antwortet auf die Bitte des Wolfs. Das ist die Reaktion.
+        explanation: Erst handelt das eine Tier, dann antwortet das andere. Die Reaktion folgt immer auf die Aktion, das Ergebnis kommt danach.
       - type: text
         text: Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel und schreibst ihre Lehre selbst auf.

@@ -75,6 +75,7 @@ blocks:
                 - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
             - task: Markiere die Aktion des Fuchses und die Reaktion des Storches.
               category: Aktion und Reaktion
+              share: 0.5
               passages:
                 - Er stellte zwei flache Teller mit Suppe auf den Tisch
                 - Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch
@@ -103,7 +104,7 @@ blocks:
         explanation: Eine gute Lehre lässt die Tiere und die Einzelheiten weg und sagt, was Menschen aus der Geschichte lernen können.
       - type: true-false
         id: dl-storch-gemein
-        text: Der Storch zahlt es dem Fuchs mit demselben Trick heim.
+        text: Der Storch zahlt es dem Fuchs auf die gleiche Art heim.
         answer: true
         explanation: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.
       - type: open-task

@@ -57,9 +57,9 @@
       richtig: false
       grund: "Die Ameise hilft der Grille gerade nicht: „Dann tanz jetzt im Winter!“ Diese Lehre passt nicht zur Handlung."
     - id: ag-l3
-      text: Im Winter ist es kalt, darum braucht man eine warme Jacke.
+      text: Wer fleißig ist, darf über andere spotten.
       richtig: false
-      grund: Dass die Grille friert, ist nur eine Einzelheit. Es geht darum, dass sie im Sommer nichts gesammelt hat.
+      grund: "Die Ameise spottet zwar: „Dann tanz jetzt im Winter!“ Aber das ist nur eine Einzelheit. Es geht darum, dass die Grille im Sommer nicht vorgesorgt hat."
 - id: loewe-maus
   titel: Der Löwe und die Maus
   quelle: Nacherzählung nach Äsop, für diese App geschrieben
@@ -86,9 +86,9 @@
       richtig: false
       grund: "Der starke Löwe hängt im Netz und braucht Hilfe: „Die Maus nagt die Stricke durch und befreit ihn.“ Die Handlung zeigt das Gegenteil."
     - id: lm-l3
-      text: Wer schläft, verpasst etwas.
+      text: Wer stark ist, darf über Schwächere lachen.
       richtig: false
-      grund: Dass der Löwe schläft, ist nur eine Einzelheit am Anfang. Es geht darum, dass die kleine Maus ihm später hilft.
+      grund: "Der Löwe lacht über die winzige Maus, aber am Ende braucht er sie: „Die Maus nagt die Stricke durch und befreit ihn.“ Die Handlung zeigt das Gegenteil."
 - id: hase-schildkroete
   titel: Der Hase und die Schildkröte
   quelle: Nacherzählung nach Äsop, für diese App geschrieben
@@ -115,6 +115,6 @@
       richtig: false
       grund: "Der schnelle Hase verliert: „Als der Hase aufwacht, ist die Schildkröte schon im Ziel.“ Die Handlung zeigt das Gegenteil."
     - id: hs-l3
-      text: Unter einem Baum kann man gut schlafen.
+      text: Gönn dir eine Pause, wenn du weit vorn liegst.
       richtig: false
-      grund: Der Baum ist nur eine Einzelheit. Es geht darum, dass der Hase sich zu sicher ist und die Schildkröte nicht aufgibt.
+      grund: "Genau das tut der Hase, und er verliert: „Als der Hase aufwacht, ist die Schildkröte schon im Ziel.“ Die Handlung zeigt das Gegenteil."
