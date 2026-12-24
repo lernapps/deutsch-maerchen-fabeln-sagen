@@ -85,7 +85,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
-            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
@@ -113,13 +113,13 @@ blocks:
         pairs:
           - left: "„Im Jahr 1349 brannte die Mühle bei Lindau ab.“"
             right: Wann und wo spielt es?
-          - left: "„Ein Zwerg aus dem Berg kam jede Nacht in die Werkstatt.“"
+          - left: "„Ein Müller aus dem Dorf und seine Frau lebten in großer Armut.“"
             right: Wer handelt?
           - left: "„Das Wasser im Brunnen färbte sich über Nacht rot wie Blut.“"
             right: Was ist wunderbar?
           - left: "„Die Leute im Ort schwören, dass es genau so geschehen ist.“"
             right: Will die Geschichte wahr sein?
-        explanation: "Die Signalwörter: eine Jahreszahl und ein Ortsname, ein Zwerg aus dem Berg, Wasser, das sich unerklärlich färbt, und die Leute, die „schwören“."
+        explanation: "Die Signalwörter: eine Jahreszahl und ein Ortsname, ein Müller aus dem Dorf, Wasser, das sich unerklärlich färbt, und die Leute, die „schwören“."
       - type: true-false
         id: ss-riese-erfunden
         text: Weil in einer Geschichte ein Riese vorkommt, kann sie keine Sage sein.
@@ -129,15 +129,15 @@ blocks:
         id: ss-anfang
         text: Welcher Anfang passt am besten zu einer Sage?
         options:
-          - text: "„Bei Bingen am Rhein steht im Fluss ein alter Turm. Von ihm erzählt man sich Folgendes …“"
-            correct: true
-            info: Ein echter Ort, ein Turm, den man sehen kann, und „man erzählt sich“. Das sind Signale der Sage.
-          - text: "„Es war einmal ein König, der hatte drei Töchter.“"
+          - text: "„Es war einmal ein König, der hatte drei Töchter und einen Turm.“"
             correct: false
             info: Die Formel „Es war einmal“ und die Zahl Drei gehören zum Märchen.
-          - text: "„Am Montag besuchte unsere Klasse den Turm in Bingen.“"
+          - text: "„Am Montag besuchte unsere Klasse den alten Turm in Bingen am Rhein.“"
             correct: false
             info: Der Ort ist echt, aber übernatürlich ist nichts. So beginnt ein Bericht über einen Ausflug.
+          - text: "„Bei Bingen steht im Rhein ein alter Turm. Von ihm erzählt man sich …“"
+            correct: true
+            info: Ein echter Ort, ein Turm, den man sehen kann, und „man erzählt sich“. Das sind Signale der Sage.
         explanation: Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Bericht hat nur den Ort, das Märchen nur das Wunderbare.
       - type: text
         text: Jetzt kennst du zwei Steckbriefe. Auf der nächsten Seite legst du sie nebeneinander und sortierst, was zum Märchen, zur Sage oder zu beiden gehört.

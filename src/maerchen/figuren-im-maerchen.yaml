@@ -18,12 +18,12 @@ blocks:
         id: fm-alte-frau
         text: "Ein armes Mädchen hat nichts zu essen. Im Wald schenkt ihm eine alte Frau ein Töpfchen, das von selbst süßen Brei kocht. Welche Rolle hat die alte Frau?"
         options:
-          - text: Sie ist die Helferin.
-            correct: true
-            info: Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
           - text: Sie ist die Heldin.
             correct: false
             info: Die Heldin ist die Figur, die ein Problem hat. Die alte Frau hat keins, sie weiß schon Bescheid.
+          - text: Sie ist die Helferin.
+            correct: true
+            info: Die alte Frau hilft dem Mädchen aus der Not. Helfer tauchen im Märchen oft plötzlich auf.
           - text: Sie ist die Gegenspielerin.
             correct: false
             info: Eine Gegenspielerin will der Heldin schaden. Die alte Frau tut das Gegenteil.
@@ -64,13 +64,13 @@ blocks:
         id: fm-rollen
         text: Welche Rolle hat jede Figur in ihrem Märchen?
         pairs:
-          - left: Aschenputtel, das von früh bis spät arbeiten muss
-            right: Heldin
-          - left: die Stiefmutter, die Aschenputtel nicht zum Fest lässt
+          - left: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt
+            right: Held
+          - left: die alte Frau im Lebkuchenhaus, die Hänsel in einen Stall sperrt
             right: Gegenspielerin
-          - left: die Tauben, die Aschenputtel die Linsen auslesen helfen
+          - left: der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt
             right: Helfer
-        explanation: Aschenputtel hat das Problem, die Stiefmutter macht es ihr schwer, und die Tauben helfen ihr. So sind die Rollen in fast jedem Märchen verteilt.
+        explanation: "Hänsel hat das Problem: Er findet nicht nach Hause. Die alte Frau will ihm schaden, der Fuchs zeigt dem Königssohn in „Der goldene Vogel“ den Weg. Die Rolle erkennst du am Handeln, nicht an einem Wort wie „böse“."
       - type: text
         text: Jetzt beschreibst du Aschenputtel genauer. Tippe eine Textstelle an und dann das Feld der Figurenkarte, in das sie gehört.
       - type: vue-component
@@ -119,27 +119,27 @@ blocks:
         id: fm-woran
         text: In einem Märchen trifft der Held im Wald eine alte Frau. Woran erkennst du, ob sie Helferin oder Gegenspielerin ist?
         options:
+          - text: Daran, wie alt und wie arm sie ist.
+            correct: false
+            info: Alte, arme Frauen gibt es in beiden Rollen. Alter und Armut sagen nichts über die Rolle.
+          - text: Daran, wie sie aussieht und sich kleidet.
+            correct: false
+            info: Das Aussehen kann täuschen. Auch die Hexe bei Hänsel und Gretel wirkt zuerst freundlich.
           - text: An dem, was sie mit dem Helden tut.
             correct: true
             info: Hilft sie ihm, ist sie Helferin. Will sie ihm schaden, ist sie Gegenspielerin. Die alte Frau im „süßen Brei“ hilft, die Hexe bei Hänsel und Gretel schadet.
-          - text: Daran, wie alt sie ist.
-            correct: false
-            info: Alte Frauen gibt es in beiden Rollen. Das Alter sagt nichts über die Rolle.
-          - text: Daran, wie sie aussieht.
-            correct: false
-            info: Das Aussehen kann täuschen. Auch die Hexe bei Hänsel und Gretel wirkt zuerst freundlich.
         explanation: Die Rolle einer Figur zeigt sich an ihrem Handeln. Das gilt auch für die Eigenschaften auf der Figurenkarte.
       - type: single-choice
         id: fm-juengster
         text: "In einem Märchen lachen alle über den jüngsten Sohn, weil er so gutmütig ist. Welche Rolle hat er wahrscheinlich?"
         options:
-          - text: Er ist der Held und schafft am Ende, was die anderen nicht schaffen.
+          - text: Er ist der Held und schafft am Ende, was keiner schafft.
             correct: true
             info: Im Märchen wird oft gerade der Unterschätzte zum Helden. Sein gutes Herz bringt ihm Hilfe.
           - text: Er ist der Gegenspieler, weil die anderen ihn nicht mögen.
             correct: false
             info: Wer verspottet wird, ist nicht böse. Gegenspieler wollen anderen schaden. Davon steht hier nichts.
-          - text: Er ist ein Helfer der älteren Brüder.
+          - text: Er ist ein Helfer, der den älteren Brüdern dient.
             correct: false
             info: Helfer tauchen meist plötzlich auf, oft als Tiere oder Zwerge. Der jüngste Sohn gehört zur Familie, um die es geht, und zieht selbst los.
         explanation: Der jüngste, ärmste oder kleinste ist im Märchen oft der Held. Das gehört zu den festen Rollen.

@@ -2,7 +2,7 @@
 title: Das Riesenkind
 author: Für diese App geschrieben
 year: 2026
-source: "Eigener Text für diese App, als Gegenstück zur Sage „Das Riesen-Spielzeug“ geschrieben"
+source: "Eigener Text für diese App"
 licence: CC-BY-4.0
 ---
 

@@ -28,7 +28,7 @@
       text: Ich schoss den Zügel entzwei, mein Pferd landete neben mir, und ich ritt weiter.
       zone: schluss
       rang: 1
-      grund: "Hier löst sich alles: Das Pferd ist wieder unten. Das ist der Schluss."
+      grund: "Hier endet die Geschichte: Das Pferd ist wieder unten, und der Erzähler reitet weiter. Das ist der Schluss."
 - id: riesenfisch
   titel: Der Fisch, so groß wie ein Schiff
   abschnitte:
@@ -38,17 +38,17 @@
       rang: 1
       grund: "Ein ganz normaler Anfang: wer, wann, wo. Noch glaubt man alles. Das ist die Einleitung."
     - id: r-hund
-      text: Zuerst biss ein Fisch an, der so groß war wie ein Hund.
+      text: Bald biss ein Fisch an, der so groß war wie ein Hund.
       zone: spannungsaufbau
       rang: 1
       grund: "Die erste Übertreibung ist noch klein: ein Fisch so groß wie ein Hund. Die größeren kommen danach."
     - id: r-boot
-      text: Dann fing ich einen, der war so groß wie unser Boot.
+      text: Mein nächster Fisch war so groß wie unser Boot.
       zone: spannungsaufbau
       rang: 2
       grund: "Die Übertreibung steigert sich: vom Hund zum Boot. Sie steht nach der kleineren."
     - id: r-schiff
-      text: Zum Schluss hing ein Fisch am Haken, so groß wie ein Schiff, und er zog den ganzen See hinter sich her.
+      text: Und plötzlich hing ein Fisch am Haken, so groß wie ein Schiff, und er zog den ganzen See hinter sich her.
       zone: hoehepunkt
       rang: 1
       grund: "Ein Fisch, der einen ganzen See hinter sich herzieht: Hier ist die Übertreibung am größten. Das ist der Höhepunkt."
@@ -71,12 +71,12 @@
       rang: 1
       grund: "Mit dem Lob baut sich die Spannung auf: Fällt der Rabe darauf herein?"
     - id: fk-schnabel
-      text: Der Rabe öffnet den Schnabel, und der Käse fällt herunter.
+      text: Der Rabe fühlt sich geschmeichelt und öffnet den Schnabel, um zu singen.
       zone: hoehepunkt
       rang: 1
-      grund: "Hier entscheidet sich alles: Der Käse fällt. Die Pointe der Fabel ist ihr Höhepunkt."
+      grund: "Hier entscheidet sich alles: Der Rabe fällt auf das Lob herein. Die Pointe der Fabel ist ihr Höhepunkt."
     - id: fk-spott
-      text: "Der Fuchs schnappt den Käse und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
+      text: "Der Käse fällt herunter. Der Fuchs schnappt ihn und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
       zone: schluss
       rang: 1
       grund: "Danach ist alles entschieden. Der Fuchs spricht nur noch aus, was geschehen ist. Das ist der Schluss."

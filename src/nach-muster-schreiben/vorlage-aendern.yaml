@@ -22,18 +22,18 @@ blocks:
         id: va-tiere
         text: Welches Tierpaar passt dafür am besten?
         options:
-          - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
-            correct: true
-            info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
           - text: Zwei fleißige Bienen, die zusammen Honig sammeln.
             correct: false
             info: Hier legt niemand jemanden herein. Mit zwei fleißigen Tieren passt die Lehre nicht.
           - text: Ein eitler Pfau, der eine schlaue Katze lobt, damit sie ihm etwas gibt.
             correct: false
             info: Hier sind die Rollen vertauscht. Der Pfau ist eitel, er schmeichelt nicht. Wer lobt, muss das listige Tier sein.
-          - text: Ein Löwe, der eine Maus freilässt.
+          - text: Ein Löwe, der eine kleine Maus aus seiner Pfote freilässt.
             correct: false
             info: Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
+          - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
+            correct: true
+            info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
         explanation: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage und planst dann selbst.
   - type: section
     id: kurve
@@ -61,19 +61,19 @@ blocks:
           texte:
             aufgabe: "Leg die Abschnitte der Fabel „{titel}“ auf die Erzählkurve."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird es spannender?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Entscheidet es sich hier?" }
-              - { id: schluss, name: Schluss, frage: "Löst es sich?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Abschnitte
-            zone: "{n} {zone}, {anzahl} Abschnitte"
+            zone: "{n} {zone}, Abschnitte: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"
             hoch: hoch
             runter: runter
             leer: hier ablegen
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Liegt wieder bei den Abschnitten: {karte}"
-            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Stellt er vor? Wird es größer? Entscheidet es sich hier? Löst es sich?"
+            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Wer, wann, wo? Wird es spannender? Entscheidet es sich hier? Wie endet die Geschichte?"
             falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
@@ -104,7 +104,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Jetzt planst du selbst. Leg jedes Stichwort an die Stelle der Kurve, an der es in deiner Geschichte vorkommen soll. Es gibt viele gute Pläne. Die App prüft nur, ob jeder Teil der Kurve belegt ist und genau ein Stichwort am Höhepunkt liegt. Ob deine Reihenfolge eine gute Geschichte ergibt, prüfst du selbst.
+        text: Jetzt planst du mit vorgegebenen Stichworten. Leg jedes Stichwort an die Stelle der Kurve, an der es in der Geschichte vorkommen soll. Es gibt mehrere gute Pläne. Die App prüft, ob jeder Teil der Kurve belegt ist, ob genau ein Stichwort am Höhepunkt liegt und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan danach mit dem Beispielplan unter „Lösung“.
       - type: vue-component
         id: va-planen
         component: Erzaehlkurve
@@ -114,12 +114,12 @@ blocks:
           texte:
             aufgabe: "Plane den Aufbau {titel}. Leg jedes Stichwort auf die Kurve."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Wer, wo, wann?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Was wird größer?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Was ist der Gipfel?" }
-              - { id: schluss, name: Schluss, frage: "Wie endet es?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Stichworte
-            zone: "{n} {zone}, {anzahl} Stichworte"
+            zone: "{n} {zone}, Stichworte: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"
             hoch: hoch
             runter: runter
@@ -128,6 +128,7 @@ blocks:
             zurueck: "Liegt wieder bei den Stichworten: {karte}"
             falschZone: "„{abschnitt}“: {grund}"
             falschFolge: "„{abschnitt}“: {grund}"
+            falschPlanFolge: "„{wort}“ liegt bei dir vor „{vorher}“. Frag dich: Was geschieht in deiner Geschichte zuerst, und was wird danach größer?"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Leg genau ein Stichwort an den Höhepunkt. Dort ist deine Geschichte am spannendsten oder am unmöglichsten.
             unbeantwortet: Leg jedes Stichwort an eine Stelle der Kurve. Dann kannst du prüfen.
@@ -158,20 +159,37 @@ blocks:
         id: va-andere-lehre
         text: "Du lässt Fuchs und Rabe, änderst aber die Lehre: „Wer klug ist, fällt auf Schmeichelei nicht herein.“ Was musst du an der Handlung ändern?"
         options:
-          - text: Der Rabe durchschaut das Lob und behält den Käse.
-            correct: true
-            info: Eine neue Lehre braucht eine neue Handlung. Jetzt gewinnt der kluge Rabe, und die Lehre folgt daraus.
-          - text: Der Fuchs lobt den Raben noch mehr.
+          - text: Der Fuchs lobt den Raben noch mehr und noch lauter.
             correct: false
             info: Dann fällt der Rabe erst recht herein. Die neue Lehre würde nicht aus der Handlung folgen.
           - text: Nichts, die Lehre steht ja am Schluss.
             correct: false
             info: Die Lehre muss aus der Handlung folgen. Wenn der Rabe den Käse verliert, passt die neue Lehre nicht.
+          - text: Der Rabe durchschaut das Lob und behält den Käse.
+            correct: true
+            info: Eine neue Lehre braucht eine neue Handlung. Jetzt gewinnt der kluge Rabe, und die Lehre folgt daraus.
         explanation: Gleiche Tiere, andere Lehre heißt, dass sich die Handlung ändern muss. Die Lehre folgt immer aus dem, was geschieht.
       - type: true-false
         id: va-steil
         text: Eine Fabel hat einen langen Spannungsaufbau mit vielen Steigerungen.
         answer: false
         explanation: Die Fabel ist kurz. Ihre Kurve steigt steil an, und die Pointe kommt schnell. Viele Steigerungen gehören eher zur Lügengeschichte.
+      - type: open-task
+        id: va-umbauen
+        task: "Erzähle die Fabel vom Fuchs und vom Raben mit zwei anderen Tieren neu. Die Lehre bleibt: „Trau keinem, der dich nur lobt, weil er etwas von dir will.“ Schreib fünf bis acht Sätze."
+        points:
+          - text: Ein Tier ist listig und lobt, das andere ist eitel und fällt darauf herein.
+            source: /nach-muster-schreiben/vorlage-aendern/#einstieg
+          - text: "Die vier Schritte sind da: Ausgangslage, Aktion (das Lob), Reaktion, Ergebnis."
+            source: /fabel/handlungstreppe/#treppe
+          - text: Die Lehre steht am Schluss und folgt aus der Handlung.
+            source: /fabel/die-lehre/#text
+          - text: Die Tiere sprechen, mindestens einmal in wörtlicher Rede.
+            kind: form
+        solution: |
+          Ein Pfau stand am Teich und trug eine bunte Feder im Schnabel. Da kam eine Katze und sagte: „Wie prächtig du
+          bist! Schlag doch dein Rad, damit ich alle deine Federn sehen kann.“ Der Pfau fühlte sich geschmeichelt, öffnete
+          den Schnabel und schlug ein Rad. Die bunte Feder fiel ins Gras, und die Katze trug sie davon. Trau keinem, der
+          dich nur lobt, weil er etwas von dir will.
       - type: text
         text: Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten Seite schreibst du deine eigene Fabel oder Lügengeschichte.

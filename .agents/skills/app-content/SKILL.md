@@ -79,16 +79,31 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
   `src/data/steckbriefe.yaml` (Gattung fest je Block, Karten wechseln mit der Aufgabennummer). Dazu als Pflichtübung
   eine `matching`-Frage (Textstelle → Frage des Feldes).
 - **Merkmal → Gattung:** `Steckbrief`, Modus `merkmal-gattung` (zwei Gattungen und „beide“); dazu `true-false` mit
-  Begründung im `explanation`.
+  Begründung im `explanation`. Die Rückmeldung zeigt `{unterschied}` der Karte: Er nennt das Signal und stellt die
+  Probe-Frage („Gibt es diesen Ort wirklich? Welche Textart nennt echte Orte?“), sagt aber nicht, wohin die Karte gehört.
 - **Figuren:** Rollen im Märchen als `matching` (Figur → Held/Gegenspieler/Helfer); `Figurenkarte` Modus `felder`
   (Textstellen → Aussehen, Eigenschaften, Wünsche, Beziehungen) und `eigenschaft` (Tier der Fabel → Eigenschaft),
   Daten `src/data/figuren.yaml`.
 - **Handlungstreppe mit Lehre:** `Handlungstreppe` Modus `lehre` auf festen Fabeln aus `src/data/fabeln.yaml`
   (Stufen Ausgangslage, Aktion, Reaktion, Ergebnis; drei Lehren); dazu `ordering` und `single-choice` (Lehre), jede
-  falsche Lehre mit der Stelle, die ihr widerspricht.
+  falsche Lehre mit der Stelle, die ihr widerspricht. Falsche Lehren klingen klug (ein Rat, der einer Stelle
+  widerspricht oder nur eine Einzelheit trifft), nie wie ein Scherz. Stufen nur an Fabeln mit klarer Rede und
+  Gegenrede üben (Fuchs und Rabe, Wolf und Kranich); „Die Taube und die Ameise“ nur für die Lehre.
+- **Eigenschaften (Fabel):** `Figurenkarte` Modus `eigenschaft`; die Ablenker kommen aus dem typischen Fehler: das Lob
+  wörtlich nehmen („freundlich“), Aussehen oder Tempo statt Eigenschaft („klein“, „langsam“, „müde“). Der Erklärtext
+  nennt nicht alle Lösungen.
 - **Belegen im ganzen Text:** `TextReader` zum Lesen, `MarkingExercise` (Plattform, `markingExercise`) mit Zitaten
-  (`passages`); fest.
-- **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml`), `Schreibfahrplan`
+  (`passages`); fest. Passagen so kurz wie das Signal, `share` je Aufgabe 0.2 bis 0.5, damit die kürzeste sinnvolle
+  Markierung („Es war einmal“, „Haslach“) und die ganze Wendung beide gelten; in `examples` beide aufnehmen. Eine
+  Aufgabe fragt nach genau den Stellen, die als Passagen hinterlegt sind („Markiere, was dann geschieht“), nie nach
+  „den beiden Stellen“, wenn der Text mehr hat.
+- **Auswahlfragen:** die richtige Option an wechselnden Plätzen und nicht die längste (die Runtime mischt nicht).
+- **Offene Aufgabe am Kapitelende:** jedes Kapitel endet mit einer `open-task` mit Checkliste und Musterlösung
+  (Märchen: drei Belege zeigen; Sage: begründen; Fabel: eigene Lehre; Schreiben: Vorlage umbauen und eigene
+  Geschichte, mit Muster für Fabel und Lügengeschichte).
+- **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml` und `erzaehlplaene.yaml`;
+  in `planen` stehen die Stichworte in der Reihenfolge der Geschichte, ein Plan, der rückwärts läuft, gilt nicht und
+  bekommt `falschPlanFolge`), `Schreibfahrplan`
   (`anzeigen`, `zuordnen`, Daten `src/data/schreibformen.yaml`), `open-task` mit 2–5 Punkten aus dem Steckbrief, jeder
   mit `source` auf die Seite des Merkmals.
 - Rückmeldung sagt immer, warum, verrät aber die Lösung nicht (Regel im README der Konzepte): Sie nennt die gewählte
@@ -111,7 +126,8 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
 - Für die App geschrieben, gekennzeichnet, `licence: CC-BY-4.0`: `das-riesenkind` (Märchen als Gegenstück zur Sage),
   `fuchs-und-storch` (Fabel nach Äsop), `das-pferd-auf-dem-kirchturm` (Nacherzählung nach Bürgers Münchhausen 1786;
   eine gemeinfreie Fassung war beim Bau nicht erreichbar), die Fabeln in `fabeln.yaml` (Fuchs und Rabe, Ameise und
-  Grille, Löwe und Maus, Hase und Schildkröte, nach Äsop), alle Karten und Textstellen in `src/data/`. Keine modernen
+  Grille, Löwe und Maus, Hase und Schildkröte, nach Äsop), „Der Wolf und der Kranich“ und „Die Taube und die Ameise“
+  (nach Äsop, direkt auf der Seite `handlungstreppe`), alle Karten und Textstellen in `src/data/`. Keine modernen
   Übersetzungen.
 - Datendateien: `steckbriefe.yaml` (Gattungen und Merkmale), `steckbrief-karten.yaml` (Vorrat; `art: merkmal` nur für den
   Vergleich, nur Karten mit `unterschied` kommen in den Vergleich), `figuren.yaml`, `fabeln.yaml`, `erzaehlkurven.yaml`,
@@ -137,3 +153,7 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
 - Texte mit Komma oder Fragezeichen in YAML-Flussschreibweise (`{ … }`) immer in Anführungszeichen setzen.
 
 - „Hase und Igel“ ist keine Fabel nach Äsop, sondern ein Märchen (Grimm KHM 187). Für Fabeln nur Stoffe nach Äsop.
+- Fable-Prüfung (Plan 02): Die richtige Option stand überall an erster Stelle; Markierpassagen waren länger als das
+  Signal; Aufgaben verrieten die Lösung im Wortlaut („helfen“ → Helfer, Verb der Fahrplankarte → Station, „Zuerst“
+  und „Zum Schluss“ auf Kurvenkarten); eine Seite nannte die Textart im Namen des Textes, bevor sie danach fragte.
+  Vorlagen mit `{name}` stehen im Nominativ („Wie ist {name}?“).

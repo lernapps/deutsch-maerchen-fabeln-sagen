@@ -4,7 +4,7 @@ description: "Kurz wiederholt: Einleitung, Hauptteil mit Höhepunkt und Schluss.
 recap: deutsch/erzaehlung-aufbauen
 scope: |
   Wiederholt wird „Aufbau einer Erzählung“: Eine Erzählung hat eine Einleitung (wer, wo, wann), einen Hauptteil, in
-  dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, in dem sich alles löst.
+  dem die Spannung bis zum Höhepunkt steigt, und einen Schluss, der erzählt, wie die Geschichte endet.
 blocks:
   - type: text
     text: |
@@ -12,7 +12,7 @@ blocks:
       und Schluss aufbauen.
 
       Die **Einleitung** stellt vor: wer, wo, wann. Im **Hauptteil** taucht ein Problem auf, und die Spannung steigt bis
-      zum **Höhepunkt**. Dort entscheidet sich, wie es ausgeht. Der **Schluss** löst alles auf. In diesem Kapitel siehst
+      zum **Höhepunkt**. Dort entscheidet sich, wie es ausgeht. Der **Schluss** erzählt, wie die Geschichte endet. In diesem Kapitel siehst
       du das als **Erzählkurve**: flach, dann steigend, oben der Höhepunkt, dann fallend. Den Teil, in dem die Spannung
       steigt, nennt man **Spannungsaufbau**.
 
@@ -20,14 +20,14 @@ blocks:
   - type: self-test
     question: "Wo steht in einer Erzählung der Höhepunkt?"
     options:
-      - text: Am Ende des Hauptteils, kurz vor dem Schluss.
-        correct: true
-        info: Die Spannung steigt im Hauptteil bis zum Höhepunkt. Danach löst sich im Schluss alles.
       - text: Ganz am Anfang, damit es gleich spannend ist.
         correct: false
         info: Am Anfang steht die Einleitung. Sie stellt erst einmal vor, wer, wo und wann.
-      - text: Im letzten Satz.
+      - text: Im allerletzten Satz, ganz am Ende.
         correct: false
         info: Der letzte Satz gehört zum Schluss. Dort ist die Spannung schon vorbei.
+      - text: Am Ende des Hauptteils, kurz vor dem Schluss.
+        correct: true
+        info: Die Spannung steigt im Hauptteil bis zum Höhepunkt. Danach endet die Geschichte im Schluss.
     right: Genau. Diesen Aufbau nutzt du gleich für die Lügengeschichte.
     wrong: Denk an die Kurve, flach, steigend, oben, fallend. Der Höhepunkt ist der höchste Punkt.

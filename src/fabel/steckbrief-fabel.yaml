@@ -41,8 +41,9 @@ blocks:
       - type: text
         text: |
           Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-          eine Eigenschaft: Der Fuchs ist listig, der Löwe stark und stolz, die Ameise fleißig, die Grille sorglos, der
-          Hase übermütig, die Schildkröte ausdauernd, das Lamm schwach und unschuldig. Viele Fabeln stammen von
+          eine Eigenschaft. Manche kennst du vielleicht schon: Der Fuchs ist listig, der Löwe stark und stolz, das Lamm
+          schwach und unschuldig. Bei den anderen erschließt du die Eigenschaft aus dem, was das Tier tut. Vorsicht: Wie
+          ein Tier aussieht oder wie schnell es ist, ist keine Eigenschaft. Viele Fabeln stammen von
           dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
       - type: definition
         term: Fabel
@@ -90,7 +91,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}"
             zurueck: "„{karte}“ liegt wieder bei den Karten."
             falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}: Welche Frage des Steckbriefs beantwortet es?"
-            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich: Hat das nur das Märchen, nur die Sage oder haben es beide? Denk an den echten Ort, an die Märchenformeln und daran, ob die Geschichte wahr sein will."
+            falschGattung: "„{karte}“ passt nicht zu „{gewaehlt}“. {unterschied}"
             unbeantwortet: Leg jede Karte auf ein Feld. Dann kannst du prüfen.
             weitere: "Insgesamt liegen {n} Karten noch nicht richtig."
         examples:
@@ -122,7 +123,7 @@ blocks:
           figuren: { data: figuren }
           auswahl: fuchs,ameise,grille,loewe,hase,schildkroete
           texte:
-            aufgabe: Was sagt diese Handlung über {name}?
+            aufgabe: "Wie ist {name}? Lies, was das Tier tut."
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
@@ -141,10 +142,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: großmütig
+              answer: stolz
           rejected:
             - seed: 1
-              answer: geizig
+              answer: dankbar
       - type: matching
         id: sf-tiere
         text: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?
@@ -162,12 +163,12 @@ blocks:
         id: sf-wolf
         text: "Ein Wolf wirft einem Lamm vor, es mache ihm das Trinkwasser schmutzig. Dabei trinkt das Lamm weiter unten am Bach. Wofür steht der Wolf?"
         options:
-          - text: Für einen Starken, der einen Vorwand sucht, um dem Schwachen zu schaden.
-            correct: true
-            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
-          - text: Für ein durstiges Tier, das sauberes Wasser will.
+          - text: Für ein durstiges Tier, das nur sauberes Wasser trinken will.
             correct: false
             info: Das wäre die Natur. In der Fabel steht der Wolf für eine Eigenschaft von Menschen.
+          - text: Für einen Starken, der einen Grund sucht, dem Schwachen zu schaden.
+            correct: true
+            info: Das Wasser fließt vom Wolf zum Lamm, der Vorwurf kann nicht stimmen. Der Wolf sucht nur einen Grund. So handeln auch Menschen, die ihre Macht ausnutzen.
           - text: Für ein dummes Tier, das nicht weiß, wie ein Bach fließt.
             correct: false
             info: Der Wolf weiß genau, dass das Lamm nichts getan hat. Er ist nicht dumm, er ist ungerecht.

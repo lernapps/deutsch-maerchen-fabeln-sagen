@@ -14,7 +14,7 @@ sollt es sagen: „Töpfchen, koche“, so kochte es guten süßen
 Hirsenbrei, und wenn es sagte: „Töpfchen, steh“, so hörte es wieder
 auf zu kochen. Das Mädchen brachte den Topf seiner Mutter heim, und
 nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen
-Brei, so oft sie wollten. Auf eine Zeit war das Mädchen ausgegangen,
+Brei, sooft sie wollten. Auf eine Zeit war das Mädchen ausgegangen,
 da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst
 sich satt; nun will sie, dass das Töpfchen wieder aufhören soll,
 aber sie weiß das Wort nicht. Also kocht es fort, und der Brei
