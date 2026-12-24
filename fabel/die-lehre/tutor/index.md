@@ -76,9 +76,9 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
 - Aufgabe: Der Fuchs lädt den Storch zum Essen ein und serviert die Suppe auf einem flachen Teller. Was passiert wohl?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Storch freut sich und löffelt die Suppe schnell aus. – Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
+  - ✗ Der Fuchs merkt den Fehler und holt einen tiefen Napf. – Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
   - ✓ Der Storch bekommt mit seinem langen Schnabel kaum etwas ab. – Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
-  - ✗ Der Storch freut sich über die leckere Suppe. – Dafür müsste er an die Suppe herankommen. Auf einem flachen Teller geht das mit seinem Schnabel nicht.
-  - ✗ Der Fuchs gibt dem Storch einen Löffel. – Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
 - Lösung: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
 - Erklärung: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
 - Link: [../?via=tutor#dl-teller](../?via=tutor#dl-teller)
@@ -101,16 +101,16 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
 - Aufgabe: Ein Kind schreibt als Lehre: „Füchse sollten keine Suppe kochen.“ Was ist daran falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung. – Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
-  - ✗ Sie ist zu kurz. – Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
-  - ✗ Füchse können wirklich keine Suppe kochen. – Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
-- Lösung: Sie spricht über Tiere und eine Einzelheit, nicht über Menschen und die ganze Handlung.
+  - ✗ Sie ist zu kurz, denn eine Lehre braucht einen ganzen Absatz. – Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
+  - ✓ Sie nennt Tiere und eine Einzelheit, keine Regel für Menschen. – Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
+  - ✗ Sie ist unwahr, denn Füchse können wirklich keine Suppe kochen. – Darum geht es nicht. In der Fabel stehen die Tiere für Menschen.
+- Lösung: Sie nennt Tiere und eine Einzelheit, keine Regel für Menschen.
 - Erklärung: Eine gute Lehre lässt die Tiere und die Einzelheiten weg und sagt, was Menschen aus der Geschichte lernen können.
 - Link: [../?via=tutor#dl-falsche-lehre](../?via=tutor#dl-falsche-lehre)
 
 ### Aufgabe dl-storch-gemein
 
-- Aufgabe: Der Storch zahlt es dem Fuchs mit demselben Trick heim.
+- Aufgabe: Der Storch zahlt es dem Fuchs auf die gleiche Art heim.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
 - Erklärung: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.

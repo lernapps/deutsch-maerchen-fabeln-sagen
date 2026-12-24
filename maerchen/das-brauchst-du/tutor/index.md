@@ -51,6 +51,6 @@ spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrie
 ihnen zu Feldern.
 
 Kurztest: Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle sie zusammen an. Wo ist der Höhepunkt?
-- Mit einem Ruck springt der Deckel auf. ✓: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach löst sich alles.
 - Lea findet im Keller eine alte Kiste.: Das ist der Anfang. Hier taucht das Problem erst auf.
+- Mit einem Ruck springt der Deckel auf. ✓: Hier ist die Spannung am größten, und hier entscheidet sich, ob Lea die Kiste aufbekommt. Danach endet die Geschichte.
 - Abends schauen alle die Fotos an.: Das ist der Schluss. Die Spannung ist schon vorbei. Der Höhepunkt ist nicht das Ende.
