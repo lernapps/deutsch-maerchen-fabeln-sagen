@@ -61,10 +61,10 @@ blocks:
           texte:
             aufgabe: "Leg die Abschnitte der Fabel „{titel}“ auf die Erzählkurve."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird es spannender?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Entscheidet es sich hier?" }
-              - { id: schluss, name: Schluss, frage: "Löst es sich?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Abschnitte
             zone: "{n} {zone}, Abschnitte: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"
@@ -73,7 +73,7 @@ blocks:
             leer: hier ablegen
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Liegt wieder bei den Abschnitten: {karte}"
-            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Stellt er vor? Wird es spannender? Entscheidet es sich hier? Löst es sich?"
+            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Wer, wann, wo? Wird es spannender? Entscheidet es sich hier? Wie endet die Geschichte?"
             falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.
@@ -114,10 +114,10 @@ blocks:
           texte:
             aufgabe: "Plane den Aufbau {titel}. Leg jedes Stichwort auf die Kurve."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Wer, wo, wann?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Was wird größer?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Was ist der Gipfel?" }
-              - { id: schluss, name: Schluss, frage: "Wie endet es?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Stichworte
             zone: "{n} {zone}, Stichworte: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"

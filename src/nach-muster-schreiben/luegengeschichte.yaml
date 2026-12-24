@@ -128,14 +128,14 @@ blocks:
           texte:
             aufgabe: "Leg die Abschnitte von „{titel}“ auf die Erzählkurve."
             zonen:
-              - { id: einleitung, name: Einleitung, frage: "Stellt es jemanden vor?" }
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - {
                   id: spannungsaufbau,
                   name: Spannungsaufbau,
                   frage: "Wird die Übertreibung größer, oder bereitet es das Unmögliche vor?",
                 }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Ist es jetzt ganz unmöglich?" }
-              - { id: schluss, name: Schluss, frage: "Löst es sich?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Abschnitte
             zone: "{n} {zone}, Abschnitte: {anzahl}"
             platz: "Platz {platz} von {von} im Spannungsaufbau"
@@ -144,7 +144,7 @@ blocks:
             leer: hier ablegen
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Liegt wieder bei den Abschnitten: {karte}"
-            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Stellt er vor? Wird es größer, oder bereitet es etwas vor? Ist es hier am unmöglichsten? Löst es sich?"
+            falschZone: "Dieser Abschnitt passt nicht zu „{gewaehlt}“: {abschnitt} Frag dich: Wer, wann, wo? Wird es größer, oder bereitet es etwas vor? Ist es hier am unmöglichsten? Wie endet die Geschichte?"
             falschFolge: "Die Reihenfolge stimmt noch nicht. Schau dir diesen Abschnitt an: {abschnitt} {grund}"
             leereZone: "{zone} ist noch leer. {frage}"
             einHoehepunkt: Genau ein Stichwort gehört an den Höhepunkt.

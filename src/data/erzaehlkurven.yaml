@@ -28,7 +28,7 @@
       text: Ich schoss den Zügel entzwei, mein Pferd landete neben mir, und ich ritt weiter.
       zone: schluss
       rang: 1
-      grund: "Hier löst sich alles: Das Pferd ist wieder unten. Das ist der Schluss."
+      grund: "Hier endet die Geschichte: Das Pferd ist wieder unten, und der Erzähler reitet weiter. Das ist der Schluss."
 - id: riesenfisch
   titel: Der Fisch, so groß wie ein Schiff
   abschnitte:
