@@ -51,7 +51,7 @@ blocks:
           drei feste Rollen. Um den **Helden** oder die **Heldin** geht es: Diese Figur ist gut und hat ein Problem, oft
           als jüngstes oder ärmstes Kind, über das die anderen lachen. Wer ihr schaden will, ist **Gegenspieler** oder
           **Gegenspielerin**, etwa die Hexe bei Hänsel und Gretel. **Helfer** unterstützen sie, oft als Tier, Zwerg oder
-          altes Männlein. Gut und Böse bleiben klar getrennt, und am Ende wird das Gute belohnt.
+          altes Männlein. Am Ende wird das Gute belohnt.
       - type: definition
         term: Held, Heldin
         explanation: Die Hauptfigur, um die es in der Geschichte geht. Im Märchen ist sie gut und löst am Ende ihre Aufgabe.
@@ -60,11 +60,11 @@ blocks:
         explanation: Die Figur, die dem Helden oder der Heldin schaden will.
       - type: text
         text: |
-          Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
+          Weil die Hexe getäuscht hat, trennt eine **Figurenkarte**, was man an einer Figur sieht
+          und hört, von dem, was man aus ihrem Handeln erschließt. Sie hat vier Felder: **Aussehen**
           (Was kann man sehen oder hören?), **Eigenschaften** (Wie ist die Figur?), **Wünsche** (Was will, hofft oder fürchtet sie?)
           und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
-          erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig. Weißt du das, weißt
-          du beim Vorlesen auch, wie die Figur klingen soll.
+          erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig. 
   - type: section
     id: uebung
     title: Übung
@@ -75,7 +75,7 @@ blocks:
         pairs:
           - left: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt
             right: Held oder Heldin
-          - left: die alte Frau im Lebkuchenhaus, die Hänsel in einen Stall sperrt
+          - left: die alte Frau im Häuschen aus Brot, die Hänsel in einen Stall sperrt
             right: Gegenspieler oder Gegenspielerin
           - left: der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt
             right: Helfer oder Helferin

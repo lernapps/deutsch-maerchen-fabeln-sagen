@@ -113,6 +113,11 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
 - **Rollen:** Etiketten neutral („Held oder Heldin“, „Gegenspieler oder Gegenspielerin“, „Helfer oder Helferin“).
 - **Fabel auf der Erzählkurve:** Der Höhepunkt ist die Pointe (Fuchs und Rabe: der Käse fällt); geübt wird an „Der Wolf
   und der Kranich“, nicht an der Fabel, die der Text vormacht.
+- **Markierpassagen:** die naheliegende kurze Antwort muss gelten (`share` 0.15 bis 0.4, je länger die Passage, desto
+  kleiner); jede kurze Antwort als `accepted` aufnehmen. Kein Satz davor nennt die gesuchte Stelle.
+- **Planen mit Stichworten** (`va-planen`) steht auf der Seite `eigene-geschichte`, nicht bei `vorlage-aendern`.
+- **Karten der Lügengeschichte:** je Feld genügend eindeutige Karten (Test `Steckbrief.test.ts`), sonst lieber den Text
+  der Karte ändern als ein zweites Feld zulassen.
 - **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml` und `erzaehlplaene.yaml`;
   in `planen` stehen die Stichworte in der Reihenfolge der Geschichte, ein Plan, der rückwärts läuft, gilt nicht und
   bekommt `falschPlanFolge`), `Schreibfahrplan`

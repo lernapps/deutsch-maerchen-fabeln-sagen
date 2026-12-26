@@ -74,21 +74,22 @@ blocks:
           text: { file: fuchs-und-storch }
           credit: { file: fuchs-und-storch, as: credit }
           tasks:
-            - task: Markiere den Satz, in dem die Lehre steht.
-              category: Lehre
+            - task: Markiere die Stelle, an der der Storch selbst sagt, warum er so handelt.
+              category: Begründung
+              share: 0.4
               passages:
-                - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
+                - Ich habe dich nur so bewirtet, wie du mich bewirtet hast
             - task: "Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt."
               category: Aktion und Reaktion
-              share: 0.5
+              share: 0.4
               passages:
-                - Er stellte zwei flache Teller mit Suppe auf den Tisch
-                - Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch
+                - zwei flache Teller mit Suppe
+                - zwei Krüge mit einem langen, engen Hals
         examples:
           accepted:
             - seed: 1
               answer:
-                - { quote: "Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht" }
+                - { quote: "Ich habe dich nur so bewirtet, wie du mich bewirtet hast" }
           rejected:
             - seed: 1
               answer:
@@ -131,7 +132,7 @@ blocks:
             source: /fabel/handlungstreppe/#treppe
           - text: "Mit einem Einfall und Schritt für Schritt schafft sie es: Stein um Stein steigt das Wasser."
             source: /fabel/handlungstreppe/#treppe
-          - text: "Meine Lehre passt zu beidem und spricht von Menschen, zum Beispiel: Mit Nachdenken und Geduld kommt man weiter als mit Kraft."
+          - text: "Meine Lehre passt zu beidem und spricht von Menschen, zum Beispiel: Mit Nachdenken und Geduld kommt man weiter als mit Kraft, oder: Not macht erfinderisch."
             source: /fabel/die-lehre/#text
         solution: |
           „Tom, dein Satz erzählt nur, was die Krähe macht, und hilft niemandem, der keinen Krug vor sich hat. In der

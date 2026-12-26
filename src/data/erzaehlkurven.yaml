@@ -71,10 +71,10 @@
       rang: 1
       grund: "Mit dem Versprechen beginnt die Spannung: Wird der Wolf es halten? Danach wird es noch gefährlicher."
     - id: wk-hilfe
-      text: Der Kranich steckt seinen Kopf in das Maul des Wolfs und zieht den Knochen heraus.
+      text: Der Kranich zieht den Knochen heraus.
       zone: spannungsaufbau
       rang: 2
-      grund: "Der Kopf im Maul des Wolfs macht es noch spannender. Das geht erst nach dem Versprechen."
+      grund: "Jetzt ist die Bitte erfüllt, und der Lohn steht noch aus. Das geht erst nach dem Versprechen."
     - id: wk-lohn
       text: "Der Kranich will seinen Lohn, doch der Wolf lacht: „Sei froh, dass dein Kopf noch dran ist!“"
       zone: hoehepunkt

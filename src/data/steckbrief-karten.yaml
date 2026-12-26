@@ -375,7 +375,7 @@
       merkmal: uebertreibung
       grund: "„erst … dann“: Die Übertreibung wird größer und größer."
 - id: l-glaubt-mir
-  text: Ihr dürft mir glauben, jedes Wort davon ist wahr.
+  text: Und jedes einzelne Wort davon ist wahr!
   zeigt:
     - gattung: luegengeschichte
       merkmal: wahrheit

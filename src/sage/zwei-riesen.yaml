@@ -34,8 +34,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Die erste Zeile sagt, wer ihnen die
-          Geschichte erzählt hat. Haslach ist ein Ort im Elsass. Wer wie hier einen Zeugen nennt, sagt damit: Das habe ich mir nicht ausgedacht. Ein paar Wörter sind alt:
+          **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Haslach ist ein Ort im Elsass. Ein paar Wörter sind alt:
           „bestellt ward“ heißt „bestellt wurde“, „spreitete aus“ heißt „breitete aus“, „droben“ heißt „oben“, „artig“
           heißt hier „niedlich“, „angestiftet“ heißt „angerichtet“, „ich leid’s nicht“ heißt „ich dulde es nicht“, und
           „an den nämlichen Platz“ heißt „an denselben Platz“. Dazu: „jäh“ heißt „steil“, „mein Lebtag“ heißt „in
@@ -98,16 +97,15 @@ blocks:
           text: { file: das-riesen-spielzeug }
           credit: Aufgeschrieben von den Brüdern Grimm, 1816. Die genaue Quelle steht unten auf der Seite.
           tasks:
-            - task: Markiere alle drei Stellen, die echte Orte nennen.
+            - task: Markiere die beiden Stellen, die echte Orte nennen. Eine nennt zwei Orte auf einmal.
               category: Echter Ort
-              share: 0.4
+              share: 0.15
               passages:
-                - Im Elsass
-                - auf der Burg Nideck
+                - Im Elsass auf der Burg Nideck
                 - nach Haslach
-            - task: Markiere die Zeile, die sagt, von wem die Brüder Grimm die Geschichte gehört haben.
+            - task: Eine Zeile gehört nicht zur Geschichte selbst. Markiere sie.
               category: Will wahr sein
-              share: 0.5
+              share: 0.25
               passages:
                 - Mündlich von einem Förster
         examples:
@@ -117,6 +115,9 @@ blocks:
                 - { quote: Im Elsass }
                 - { quote: auf der Burg Nideck }
                 - { quote: kam bis fast nach Haslach }
+            - seed: 2
+              answer:
+                - { quote: Förster }
             - seed: 1
               answer:
                 - { quote: Elsass }
@@ -126,6 +127,8 @@ blocks:
             - seed: 1
               answer:
                 - { quote: Im Elsass auf der Burg Nideck }
+      - type: text
+        text: "Die Brüder Grimm schreiben dazu, von wem sie die Geschichte haben. Das heißt: Sie ist nicht für das Buch ausgedacht, sondern wurde erzählt."
       - type: text
         text: Markiere in Text B die Signale des Märchens.
       - type: vue-component

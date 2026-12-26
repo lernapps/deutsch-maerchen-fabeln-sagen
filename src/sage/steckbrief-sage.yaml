@@ -44,7 +44,7 @@ blocks:
       - type: text
         text: |
           Dass ein Wassermann Socken trocknet, ist **übernatürlich**: Nach den Gesetzen der Natur ist es nicht möglich.
-          Das kennst du vom Märchen. Neu ist der Stein. Er liegt an einem Ufer, das es geben soll, und man soll ihn noch
+          Beim Märchen hast du so etwas wunderbar genannt. Neu ist der Stein. Er liegt an einem Ufer, das es geben soll, und man soll ihn noch
           heute ansehen können. Die Geschichte will also als wahr gelten. So redet eine **Sage**. Sie erzählt von einem
           Ort, den es wirklich gibt, oft auch von einem bestimmten Jahr, und beruft sich auf einen Beweis oder auf
           Leute, die es erlebt haben wollen. Oft knüpft sie an etwas an, das es
@@ -71,7 +71,7 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: ss-steckbrief
         component: Steckbrief

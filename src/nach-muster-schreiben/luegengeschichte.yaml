@@ -185,11 +185,11 @@ blocks:
         id: lg-steigern
         text: Ordne die Übertreibungen von der kleinsten zur größten, so wie sie in einer Lügengeschichte aufeinanderfolgen.
         items:
-          - Mein Hund bellt im Takt der Musik.
-          - Mein Hund spricht ein paar Wörter.
-          - Mein Hund hält in der Schule einen Vortrag.
-          - Mein Hund fliegt als Astronaut zum Mond.
-        explanation: Im Takt bellen ist erstaunlich, sprechen noch mehr, ein Vortrag unglaublich, ein Flug zum Mond ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
+          - Mein Hund springt über den Gartenzaun.
+          - Mein Hund springt über unser Haus.
+          - Mein Hund springt über den Kirchturm.
+          - Mein Hund springt bis auf den Mond.
+        explanation: Jeder Sprung ist höher als der davor, der letzte ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
       - type: true-false
         id: lg-anfang
         text: Eine gute Lügengeschichte beginnt gleich mit der größten Übertreibung.

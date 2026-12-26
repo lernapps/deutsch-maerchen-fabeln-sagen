@@ -1,14 +1,12 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Eine Vorlage ändern
-description: Eine Fabel umbauen – andere Tiere, gleiche Lehre – und eine eigene Geschichte auf der Erzählkurve planen.
+description: Eine Fabel umbauen – andere Tiere, gleiche Lehre – und ihren Bau auf der Erzählkurve sehen.
 competencies: [nach-textmuster-schreiben]
 scope: |
   Die Kinder üben das Schreiben nach Muster an einer Vorlage. Eine Fabel lässt sich umbauen: andere Tiere, gleiche
   Lehre (die neuen Tiere brauchen dieselben Eigenschaften, etwa ein listiges und ein eitles Tier), oder gleiche Tiere,
   andere Lehre (dann ändert sich die Handlung). Auf der Erzählkurve ist die Fabel eine kurze, steile Kurve: Einleitung,
-  ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss. Zum Planen legen die Kinder
-  Stichworte auf die Kurve: jedes Stichwort bekommt einen Platz, genau eines kommt an den Höhepunkt, Einleitung und
-  Schluss sind belegt.
+  ein kurzer Spannungsaufbau und die Pointe als Höhepunkt, danach ein kurzer Schluss.
 blocks:
   - type: text
     text: |
@@ -31,7 +29,7 @@ blocks:
             info: Hier legt niemand jemanden herein. Mit zwei fleißigen Tieren passt die Lehre nicht.
           - text: Ein eitler Pfau, der eine schlaue Katze lobt, damit sie ihm etwas gibt.
             correct: false
-            info: Hier sind die Rollen vertauscht. Der Pfau ist eitel, er schmeichelt nicht. Wer lobt, muss das listige Tier sein.
+            info: Hier sind die Rollen vertauscht. In der Vorlage lobt das listige Tier, und das eitle fällt darauf herein.
           - text: Ein Löwe, der eine kleine Maus aus seiner Pfote freilässt.
             correct: false
             info: Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
@@ -48,7 +46,7 @@ blocks:
           Neue Tiere reichen nicht: Auch der Bau der Fabel muss bleiben, sonst verpufft die Lehre. Bei Fuchs und Rabe
           steigt die Spannung schnell. Der Rabe sitzt mit dem Käse da, das ist die Einleitung. Das Lob des Fuchses und
           das Öffnen des Schnabels bauen die Spannung auf. Am Höhepunkt fällt der Käse: Das ist die **Pointe**, auf die
-          alles hinausläuft. Der Spott des Fuchses ist nur noch der Schluss. Die Treppe fragt, wer worauf antwortet, die
+          alles hinausläuft. Dass der Fuchs dann spottet, ist nur noch der Schluss. Die Treppe fragt, wer worauf antwortet, die
           Erzählkurve dagegen, wo es am spannendsten ist. Ordne nun selbst die Fabel vom Wolf und vom Kranich.
       - type: definition
         term: Pointe
@@ -65,7 +63,7 @@ blocks:
             zonen:
               - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
               - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wird es spannender?" }
-              - { id: hoehepunkt, name: Höhepunkt, frage: "Entscheidet es sich hier?" }
+              - { id: hoehepunkt, name: Höhepunkt, frage: "Welche Überraschung löst alles auf?" }
               - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Abschnitte
             zone: "{n} {zone}, Abschnitte: {anzahl}"
@@ -108,58 +106,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: text
-        text: Jetzt planst du mit vorgegebenen Stichworten. Leg jedes Stichwort an die Stelle der Kurve, an der es in der Geschichte vorkommen soll. Es gibt mehrere gute Pläne. Die App prüft, ob jeder Teil der Kurve belegt ist, ob genau ein Stichwort am Höhepunkt liegt und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan danach mit dem Beispielplan unter „Lösung“.
-      - type: vue-component
-        id: va-planen
-        component: Erzaehlkurve
-        props:
-          modus: planen
-          plaene: { data: erzaehlplaene }
-          texte:
-            aufgabe: "Plane den Aufbau {titel}. Leg jedes Stichwort auf die Kurve."
-            zonen:
-              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
-              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wie wird es spannender?" }
-              - { id: hoehepunkt, name: Höhepunkt, frage: "Was ist der Gipfel?" }
-              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
-            vorrat: Stichworte
-            zone: "{n} {zone}, Stichworte: {anzahl}"
-            platz: "Platz {platz} von {von} im Spannungsaufbau"
-            hoch: hoch
-            runter: runter
-            leer: hier ablegen
-            gelegt: "Liegt jetzt bei {ziel}: {karte}"
-            zurueck: "Liegt wieder bei den Stichworten: {karte}"
-            falschZone: "„{abschnitt}“: {grund}"
-            falschFolge: "„{abschnitt}“: {grund}"
-            falschPlanFolge: "„{wort}“ liegt bei dir vor „{vorher}“. Frag dich: Was geschieht in deiner Geschichte zuerst, und was wird danach größer?"
-            leereZone: "{zone} ist noch leer. {frage}"
-            einHoehepunkt: Leg genau ein Stichwort an den Höhepunkt. Dort ist deine Geschichte am spannendsten oder am unmöglichsten.
-            unbeantwortet: Leg jedes Stichwort an eine Stelle der Kurve. Dann kannst du prüfen.
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                zonen:
-                  ein windiger Schulweg: einleitung
-                  der Schirm hebt mich hoch: spannungsaufbau
-                  ich fliege über die Stadt: spannungsaufbau
-                  ich lande auf einer Wolke: hoehepunkt
-                  alles wahr: schluss
-                folge:
-                  - der Schirm hebt mich hoch
-                  - ich fliege über die Stadt
-          rejected:
-            - seed: 1
-              answer:
-                zonen:
-                  alles wahr: hoehepunkt
-                  der Schirm hebt mich hoch: hoehepunkt
-                  ich lande auf einer Wolke: hoehepunkt
-                  ich fliege über die Stadt: hoehepunkt
-                  ein windiger Schulweg: hoehepunkt
-                folge: []
       - type: single-choice
         id: va-andere-lehre
         text: "Du lässt Fuchs und Rabe, änderst aber die Lehre: „Wer klug ist, fällt auf Schmeichelei nicht herein.“ Was musst du an der Handlung ändern?"
@@ -186,10 +132,11 @@ blocks:
           - type: text
             text: |
               **Vorlage:** Ein Rabe sitzt mit einem Stück Käse auf einem Ast. Ein Fuchs lobt seine schöne Stimme.
-              Geschmeichelt öffnet der Rabe den Schnabel, um zu singen. Der Käse fällt, und der Fuchs schnappt ihn.
+              Geschmeichelt öffnet der Rabe den Schnabel, um zu singen. Der Käse fällt, und der Fuchs schnappt ihn. Er spottet:
+              „Schöne Federn hast du, aber wenig Verstand.“
               Lehre: Trau keinem, der dich nur lobt, weil er etwas von dir will.
         points:
-          - text: "Die Katze lobt an der Möwe etwas, worauf die Möwe stolz sein kann, etwa ihre Stimme, und zwar nur, weil sie den Fisch will."
+          - text: "Zuerst hat die Möwe den Fisch im Schnabel. Die Katze lobt an der Möwe etwas, worauf die Möwe stolz sein kann, etwa ihre Stimme, und zwar nur, weil sie den Fisch will."
             source: /nach-muster-schreiben/vorlage-aendern/#einstieg
           - text: "Die Möwe tut, was das Lob verlangt, und muss dafür den Schnabel öffnen."
             source: /nach-muster-schreiben/vorlage-aendern/#kurve
@@ -203,4 +150,4 @@ blocks:
           sich geschmeichelt, riss den Schnabel auf und kreischte los. Da fiel der Fisch herunter, und die Katze
           schnappte ihn. Trau keinem, der dich nur lobt, weil er etwas von dir will.
       - type: text
-        text: Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten Seite schreibst du deine eigene Lügengeschichte.
+        text: Du kannst jetzt eine Vorlage umbauen. Auf der letzten Seite planst und schreibst du deine eigene Lügengeschichte.

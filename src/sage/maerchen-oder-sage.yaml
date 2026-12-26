@@ -130,7 +130,7 @@ blocks:
         explanation: "Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht."
       - type: single-choice
         id: ms-fehler
-        text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
+        text: "Mia sagt: „In der Geschichte vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
         options:
           - text: Zauberei kommt nur in Sagen vor, nicht in Märchen.
             correct: false

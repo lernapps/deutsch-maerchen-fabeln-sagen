@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Deine eigene Geschichte
-description: Mit dem Schreibfahrplan und dem Steckbrief als Bauplan eine eigene Fabel oder Lügengeschichte schreiben und prüfen.
+description: Mit dem Schreibfahrplan und dem Steckbrief als Bauplan eine eigene Lügengeschichte schreiben und prüfen.
 competencies: [nach-textmuster-schreiben]
 scope: |
   Die Kinder schreiben eine eigene Fabel oder Lügengeschichte und fahren dabei den Schreibfahrplan ab: 1 Ziel und
@@ -118,6 +118,58 @@ blocks:
           gattung: luegengeschichte
         nojs: |
           **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
+      - type: text
+        text: "Zum Üben planst du erst einmal mit vorgegebenen Stichworten. Die App prüft, ob Einleitung, Höhepunkt und Schluss belegt sind und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan mit dem Beispielplan unter „Lösung“."
+      - type: vue-component
+        id: va-planen
+        component: Erzaehlkurve
+        props:
+          modus: planen
+          plaene: { data: erzaehlplaene }
+          texte:
+            aufgabe: "Plane den Aufbau {titel}. Leg jedes Stichwort auf die Kurve."
+            zonen:
+              - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
+              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wie wird es spannender?" }
+              - { id: hoehepunkt, name: Höhepunkt, frage: "Was ist der Gipfel?" }
+              - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
+            vorrat: Stichworte
+            zone: "{n} {zone}, Stichworte: {anzahl}"
+            platz: "Platz {platz} von {von} im Spannungsaufbau"
+            hoch: hoch
+            runter: runter
+            leer: hier ablegen
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Liegt wieder bei den Stichworten: {karte}"
+            falschZone: "„{abschnitt}“: {grund}"
+            falschFolge: "„{abschnitt}“: {grund}"
+            falschPlanFolge: "„{wort}“ liegt bei dir vor „{vorher}“. Frag dich: Was geschieht in deiner Geschichte zuerst, und was wird danach größer?"
+            leereZone: "{zone} ist noch leer. {frage}"
+            einHoehepunkt: Leg genau ein Stichwort an den Höhepunkt. Dort ist deine Geschichte am spannendsten oder am unmöglichsten.
+            unbeantwortet: Leg jedes Stichwort an eine Stelle der Kurve. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  ein windiger Schulweg: einleitung
+                  der Schirm hebt mich hoch: spannungsaufbau
+                  ich fliege über die Stadt: spannungsaufbau
+                  ich lande auf einer Wolke: hoehepunkt
+                  alles wahr: schluss
+                folge:
+                  - der Schirm hebt mich hoch
+                  - ich fliege über die Stadt
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  alles wahr: hoehepunkt
+                  der Schirm hebt mich hoch: hoehepunkt
+                  ich lande auf einer Wolke: hoehepunkt
+                  ich fliege über die Stadt: hoehepunkt
+                  ein windiger Schulweg: hoehepunkt
+                folge: []
   - type: section
     id: uebung
     title: Prüfen, dann selbst schreiben
@@ -154,7 +206,7 @@ blocks:
         explanation: "Eine passende Lehre wäre: „Wer anderen hilft, dem wird auch geholfen.“ An Station 4 prüfst du jede Frage der Checkliste."
       - type: open-task
         id: eg-text
-        task: "Du kamst heute zu spät in die Schule. Schreib für die Schülerzeitung die unglaublichste Ausrede dafür, in sieben bis zehn Sätzen mit mindestens drei Übertreibungen, die sich steigern. Dein erster Satz ist: „Mein Wecker klingelte heute wie immer um halb sieben.“ Plane vorher in Stichworten."
+        task: "Du kamst heute zu spät in die Schule. Schreib für die Schülerzeitung die unglaublichste Ausrede dafür, in sieben bis zehn Sätzen mit mindestens drei Übertreibungen, die sich steigern. Die letzte ist der Höhepunkt. Dein erster Satz ist: „Mein Wecker klingelte heute wie immer um halb sieben.“ Plane vorher in Stichworten."
         points:
           - text: "Nach dem Wecker kommt noch mindestens ein ganz alltäglicher Satz, den man mir glauben kann, etwa über Frühstück oder Schulweg."
             source: /nach-muster-schreiben/luegengeschichte/#steckbrief
@@ -164,8 +216,6 @@ blocks:
             source: /nach-muster-schreiben/luegengeschichte/#steckbrief
           - text: "Ich beteuere, dass alles wahr ist, zum Beispiel mit einem Beweis oder einem Zeugen."
             source: /nach-muster-schreiben/luegengeschichte/#steckbrief
-          - text: "Ich habe sieben bis zehn Sätze geschrieben und mit dem vorgegebenen Satz begonnen."
-            kind: form
         solution: |
           Mein Wecker klingelte heute wie immer um halb sieben. Ich aß ein Brot mit Käse und ging los. An der Ecke
           schnappte sich eine Gans mein Pausenbrot. Als ich sie verfolgte, standen plötzlich hundert Gänse auf der
