@@ -85,7 +85,7 @@ Du kannst jetzt eine Vorlage umbauen. Auf der letzten Seite planst und schreibst
   - ✗ Ein Löwe, der eine kleine Maus aus seiner Pfote freilässt. – Das ist eine andere Fabel mit einer anderen Lehre. Der Löwe schmeichelt niemandem.
   - ✓ Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will. – Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
 - Lösung: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
-- Erklärung: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage und planst dann selbst.
+- Erklärung: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage.
 - Link: [../?via=tutor#va-tiere](../?via=tutor#va-tiere)
 
 ### Aufgabe va-fabel-kurve

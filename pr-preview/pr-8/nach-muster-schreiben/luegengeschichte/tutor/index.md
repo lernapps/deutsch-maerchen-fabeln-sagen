@@ -82,7 +82,7 @@ Die Erzählkurve zeigt, wo die Spannung ist: In der Einleitung ist sie flach, im
 
 - Aufgabe `lg-anfang` (unten)
 
-Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um und planst eine Geschichte.
+Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um.
 
 ### Aufgabe lg-zopf
 
