@@ -8,7 +8,7 @@
   schritte:
     - id: fr-1
       text: Ein Rabe sitzt mit einem Stück Käse im Schnabel auf einem Ast. Unten steht ein hungriger Fuchs.
-      grund: "Zuerst muss da sein, worum es geht: der Rabe mit dem Käse und der hungrige Fuchs. Das ist die Ausgangslage."
+      grund: "Zuerst muss da sein, worum es geht: der Rabe mit dem Käse und der hungrige Fuchs."
     - id: fr-2
       text: "Der Fuchs ruft: „Wie schön du bist! Wenn deine Stimme so schön ist wie deine Federn, bist du der König der Vögel.“"
       grund: Der Fuchs lobt den Raben, weil er den Käse haben will. Das geht erst, wenn der Rabe mit dem Käse schon dasitzt.
@@ -17,7 +17,7 @@
       grund: Der Rabe singt, weil der Fuchs ihn gelobt hat. Erst kommt das Lob, dann die Antwort darauf.
     - id: fr-4
       text: "Der Käse fällt herunter. Der Fuchs schnappt ihn und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
-      grund: Der Käse fällt erst, wenn der Rabe den Schnabel öffnet. Das ist das Ergebnis.
+      grund: Der Käse fällt erst, wenn der Rabe den Schnabel öffnet.
   lehren:
     - id: fr-l1
       text: Trau keinem, der dich nur lobt, weil er etwas von dir will.
@@ -37,7 +37,7 @@
   schritte:
     - id: ag-1
       text: Den ganzen Sommer schleppt die Ameise Körner in ihren Bau. Die Grille sitzt in der Sonne und zirpt.
-      grund: Zuerst zeigt die Fabel, was beide im Sommer tun. Das ist die Ausgangslage.
+      grund: Zuerst zeigt die Fabel, was beide im Sommer tun.
     - id: ag-2
       text: Im Winter friert die Grille und hat nichts zu essen. Sie bittet die Ameise um ein paar Körner.
       grund: Die Grille bittet erst im Winter, als ihr das Essen fehlt. Vorher hat sie keinen Grund dazu.
@@ -46,7 +46,7 @@
       grund: Die Ameise antwortet auf die Bitte der Grille. Erst kommt die Bitte, dann die Antwort.
     - id: ag-4
       text: Die Grille muss mit leerem Magen weiterziehen.
-      grund: Die Grille zieht hungrig weiter, weil die Ameise ihr nichts gibt. Das ist das Ergebnis.
+      grund: Die Grille zieht hungrig weiter, weil die Ameise ihr nichts gibt.
   lehren:
     - id: ag-l1
       text: Sorge rechtzeitig vor, dann musst du später keine Not leiden.
@@ -66,7 +66,7 @@
   schritte:
     - id: lm-1
       text: Ein Löwe schläft im Wald. Eine kleine Maus läuft über seine Nase und weckt ihn.
-      grund: Zuerst treffen sich die beiden Tiere. Das ist die Ausgangslage.
+      grund: Zuerst treffen sich die beiden Tiere.
     - id: lm-2
       text: "Der Löwe packt die Maus mit der Tatze. Die Maus bittet: „Lass mich frei! Vielleicht kann ich dir einmal helfen.“"
       grund: Der Löwe packt die Maus, weil sie ihn geweckt hat. Das geht erst, wenn sie über seine Nase gelaufen ist.
@@ -75,7 +75,7 @@
       grund: Der Löwe antwortet auf die Bitte der Maus. Erst bittet sie, dann lässt er sie frei.
     - id: lm-4
       text: Später fängt sich der Löwe in einem Netz. Die Maus nagt die Stricke durch und befreit ihn.
-      grund: Die Maus kann den Löwen nur retten, weil er sie vorher freigelassen hat. Das ist das Ergebnis.
+      grund: Die Maus kann den Löwen nur retten, weil er sie vorher freigelassen hat.
   lehren:
     - id: lm-l1
       text: Auch die Kleinen können den Großen helfen.
@@ -95,7 +95,7 @@
   schritte:
     - id: hs-1
       text: "Der Hase lacht über die langsame Schildkröte. Sie sagt: „Lass uns um die Wette laufen.“"
-      grund: Zuerst kommt es zur Wette. Ohne sie gäbe es kein Rennen. Das ist die Ausgangslage.
+      grund: Zuerst kommt es zur Wette. Ohne sie gäbe es kein Rennen.
     - id: hs-2
       text: Der Hase rennt los und ist bald weit vorn. Er legt sich unter einen Baum und schläft ein.
       grund: Der Hase rennt erst los, als die Wette steht. Er schläft, weil er glaubt, er sei sowieso schneller.
@@ -104,7 +104,7 @@
       grund: Die Schildkröte geht weiter, während der Hase schläft. Das ist ihre Antwort auf seinen Übermut.
     - id: hs-4
       text: Als der Hase aufwacht, ist die Schildkröte schon im Ziel.
-      grund: Der Hase kann erst aufwachen, wenn er eingeschlafen ist. Das ist das Ergebnis.
+      grund: Der Hase kann erst aufwachen, wenn er eingeschlafen ist.
   lehren:
     - id: hs-l1
       text: Wer ausdauernd bleibt, kommt ans Ziel, auch wenn er langsam ist.

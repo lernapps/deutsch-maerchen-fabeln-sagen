@@ -37,10 +37,19 @@ Die Übungs-`id`s je Seite stehen in den Seitendateien; jede Übungs-`id` beginn
 
 ## Content structure
 
-- Jede Seite: Abschnitt `einstieg` (eine erste Aufgabe oder Frage vor der Erklärung, die Seite löst sie auf), dann
-  ein bis zwei Abschnitte zum Inhalt (`steckbrief`, `figuren`, `text`, `vergleich`, `treppe`, `kurve`, `plan`), am Ende
-  `uebung` mit mindestens vier Übungen verschiedener Art, davon mindestens eine eingebaute Frage (Pflichtübung) und
-  höchstens drei Viertel Auswahlaufgaben. Ein Schlusssatz sagt, was als Nächstes kommt.
+Nach Nachtrag 7 der Regeln des Epics #488:
+
+- Erster Block jeder Seite ist ein Absatz (vor dem Einstieg), der an die vorige Seite anschließt und an einer Lage aus
+  dem Leben des Kindes sagt, wozu es das lernt. Nie „Hier lernst du …“.
+- `einstieg`: ein Fund, an dem das Kind selbst etwas bemerkt (zwei Texte vergleichen, zwei Figuren, eine seltsame
+  Stelle), mit einer Aufgabe. Keine Definition.
+- Dann eine zusammenhängende Erklärung im Fließtext, die genau diesen Fund erklärt. Keine „Merke“-Boxen; die
+  Steckbrief-Anzeige ist die einzige Liste der Felder. `definition` nur für ein neues Fachwort.
+- `uebung`: mindestens vier Übungen, davon mindestens eine eingebaute Frage; höchstens drei Viertel Auswahlaufgaben.
+  Ein Schlusssatz sagt, was als Nächstes kommt.
+- Offene Aufgabe am Kapitelende: Lage mit Adressat und Material (`material` mit `type: text`, ausgedachte Texte als
+  ausgedacht gekennzeichnet, mit echtem Ort ausdrücklich „keine überlieferte Sage“), Transfer statt Wiederholung,
+  drei bis vier inhaltliche Checklisten-Punkte am abgedruckten Material, Musterlösung erfüllt genau diese.
 - Höchstens 350 Wörter Lesetext und 350 Wörter in Aufgaben je Seite; ein Lesetext (annotierter Text) höchstens 600
   Wörter.
 - Jede Seite hat `scope` (die App hat eine offene Aufgabe): was die Seite lehrt, damit der Tutor nur danach urteilt.
@@ -98,9 +107,17 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
   Aufgabe fragt nach genau den Stellen, die als Passagen hinterlegt sind („Markiere, was dann geschieht“), nie nach
   „den beiden Stellen“, wenn der Text mehr hat.
 - **Auswahlfragen:** die richtige Option an wechselnden Plätzen und nicht die längste (die Runtime mischt nicht).
-- **Offene Aufgabe am Kapitelende:** jedes Kapitel endet mit einer `open-task` mit Checkliste und Musterlösung
-  (Märchen: drei Belege zeigen; Sage: begründen; Fabel: eigene Lehre; Schreiben: Vorlage umbauen und eigene
-  Geschichte, mit Muster für Fabel und Lügengeschichte).
+- **Offene Aufgaben (Stand):** Märchen: Jonas hält „Der süße Brei“ für kein Märchen; Sage: Mara will den
+  ausgedachten „Zwerg am Rhein“ zu den Märchen legen; Fabel: Lehre zu „Die Krähe und der Krug“ statt Toms Vorschlag;
+  Vorlage ändern: Fabel mit Möwe, Fisch und Katze; letzte Seite: unglaublichste Ausrede fürs Zuspätkommen.
+- **Rollen:** Etiketten neutral („Held oder Heldin“, „Gegenspieler oder Gegenspielerin“, „Helfer oder Helferin“).
+- **Fabel auf der Erzählkurve:** Der Höhepunkt ist die Pointe (Fuchs und Rabe: der Käse fällt); geübt wird an „Der Wolf
+  und der Kranich“, nicht an der Fabel, die der Text vormacht.
+- **Markierpassagen:** die naheliegende kurze Antwort muss gelten (`share` 0.15 bis 0.4, je länger die Passage, desto
+  kleiner); jede kurze Antwort als `accepted` aufnehmen. Kein Satz davor nennt die gesuchte Stelle.
+- **Planen mit Stichworten** (`va-planen`) steht auf der Seite `eigene-geschichte`, nicht bei `vorlage-aendern`.
+- **Karten der Lügengeschichte:** je Feld genügend eindeutige Karten (Test `Steckbrief.test.ts`), sonst lieber den Text
+  der Karte ändern als ein zweites Feld zulassen.
 - **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml` und `erzaehlplaene.yaml`;
   in `planen` stehen die Stichworte in der Reihenfolge der Geschichte, ein Plan, der rückwärts läuft, gilt nicht und
   bekommt `falschPlanFolge`), `Schreibfahrplan`
@@ -129,6 +146,8 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
   Grille, Löwe und Maus, Hase und Schildkröte, nach Äsop), „Der Wolf und der Kranich“ und „Die Taube und die Ameise“
   (nach Äsop, direkt auf der Seite `handlungstreppe`), alle Karten und Textstellen in `src/data/`. Keine modernen
   Übersetzungen.
+- Sage, Bezug zu Wirklichem: https://de.wikipedia.org/wiki/Sage (in `app.yaml`).
+- „Die Krähe und der Krug“ (nach Äsop, für die App nacherzählt, CC BY 4.0) steht im `material` der Seite `die-lehre`.
 - Datendateien: `steckbriefe.yaml` (Gattungen und Merkmale), `steckbrief-karten.yaml` (Vorrat; `art: merkmal` nur für den
   Vergleich, nur Karten mit `unterschied` kommen in den Vergleich), `figuren.yaml`, `fabeln.yaml`, `erzaehlkurven.yaml`,
   `erzaehlplaene.yaml`, `schreibformen.yaml`.

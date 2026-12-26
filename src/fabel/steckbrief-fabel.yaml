@@ -11,6 +11,11 @@ scope: |
   gehen auf den Griechen Äsop zurück, der vor etwa 2500 Jahren gelebt haben soll. Die Eigenschaft eines Tieres
   erschließt man aus seinem Handeln.
 blocks:
+  - type: text
+    text: |
+      Märchen und Sage erzählen von Menschen und Wundern. Vielleicht hat dich aber schon jemand „schlauer Fuchs“ genannt
+      oder von einer „fleißigen Ameise“ gesprochen. Woher solche Bilder kommen und was sie sagen wollen, zeigt dir die
+      Fabel.
   - type: section
     id: einstieg
     title: Eine sprechende Schnecke
@@ -18,8 +23,6 @@ blocks:
       - type: text
         text: |
           Lies diesen Satz: **„Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“**
-
-          Eine Schnecke, die spricht, und ein Rat, der auch für Menschen gilt.
       - type: single-choice
         id: sf-schnecke
         text: Für wen ist der Rat der Schnecke eigentlich gedacht?
@@ -40,11 +43,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-          eine Eigenschaft. Manche kennst du vielleicht schon: Der Fuchs ist listig, der Löwe stark und stolz, das Lamm
-          schwach und unschuldig. Bei den anderen erschließt du die Eigenschaft aus dem, was das Tier tut. Vorsicht: Wie
-          ein Tier aussieht oder wie schnell es ist, ist keine Eigenschaft. Viele Fabeln stammen von
-          dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
+          Die Schnecke spricht mit dem Hasen wie ein Mensch, und ihr Rat trifft eigentlich dich: Wer hetzt, sieht nicht,
+          was am Weg liegt. Das ist der Kern der **Fabel**. Sie ist kurz, braucht kaum Ort und Zeit, und ihre Tiere
+          handeln wie Menschen. Jedes steht für eine Eigenschaft: der Fuchs für List, der Löwe für Stärke und Stolz, das
+          Lamm für Unschuld. Bei anderen Tieren erschließt du die Eigenschaft aus dem, was sie tun, und nicht aus
+          Aussehen oder Tempo. Wer einen anderen mit Lob hereinlegt, also täuscht, ist listig. Am Schluss steht,
+          ausgesprochen oder nicht, eine **Lehre** für Menschen. Viele Fabeln gehen auf den Griechen Äsop zurück, der
+          vor etwa 2500 Jahren gelebt haben soll. Das Zeichen ● steht für die Fabel.
       - type: definition
         term: Fabel
         explanation: Eine kurze Geschichte, in der Tiere wie Menschen sprechen und handeln. Aus ihr kann man eine Lehre ziehen.
@@ -64,15 +69,12 @@ blocks:
           - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“.
           - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet.
           - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Welche Eigenschaft ein Tier hat, steht selten im Text. Du erschließt sie aus dem, was es tut. Wer einen anderen mit Lob hereinlegt, ist listig.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: sf-steckbrief
         component: Steckbrief
@@ -148,17 +150,17 @@ blocks:
               answer: dankbar
       - type: matching
         id: sf-tiere
-        text: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?
+        text: Neue Tiere. Welche Eigenschaft zeigt jedes durch sein Handeln?
         pairs:
-          - left: der Fuchs
-            right: listig
-          - left: die Ameise
+          - left: Eine Biene fliegt vom Morgen bis zum Abend und bringt Vorrat in den Stock.
             right: fleißig
-          - left: der Löwe
-            right: stark und stolz
-          - left: das Lamm
-            right: schwach und unschuldig
-        explanation: In Fabeln haben Tiere feste Eigenschaften. Darum weißt du oft schon am Anfang, was von ihnen zu erwarten ist.
+          - left: Eine Elster zeigt jedem ihren Ring und wartet darauf, bewundert zu werden.
+            right: eitel
+          - left: Ein Hund teilt seinen einzigen Knochen mit einem hungrigen fremden Hund.
+            right: großzügig
+          - left: Ein Reh läuft beim ersten Rascheln davon, ohne nachzusehen.
+            right: ängstlich
+        explanation: Du hast die Eigenschaft aus der Handlung erschlossen. So liest du auch Tiere, die du aus keiner Fabel kennst.
       - type: single-choice
         id: sf-wolf
         text: "Ein Wolf wirft einem Lamm vor, es mache ihm das Trinkwasser schmutzig. Dabei trinkt das Lamm weiter unten am Bach. Wofür steht der Wolf?"
@@ -174,4 +176,4 @@ blocks:
             info: Der Wolf weiß genau, dass das Lamm nichts getan hat. Er ist nicht dumm, er ist ungerecht.
         explanation: In der Fabel stehen Tiere für Menschen. Aus dem, was der Wolf tut, erschließt du, wofür er steht.
       - type: text
-        text: Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.
+        text: Jetzt kennst du den Steckbrief der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.

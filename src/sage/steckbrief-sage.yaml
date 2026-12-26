@@ -10,6 +10,10 @@ scope: |
   erklären konnten. Will die Geschichte wahr sein? Ja: Sie nennt oft einen Beweis („Noch heute zeigt man …“) oder
   beruft sich auf Zeugen. Sagen wurden lange mündlich erzählt; die Brüder Grimm haben sie 1816 und 1818 gesammelt.
 blocks:
+  - type: text
+    text: |
+      Märchen erkennst du nun. Auf einem Ausflug liest du aber vielleicht an einer alten Burg: „Hier soll ein Riese
+      gewohnt haben.“ Ist das ein Märchen? Die Tafel klingt anders, und du willst sagen können, warum.
   - type: section
     id: einstieg
     title: Ein seltsamer Beweis
@@ -39,9 +43,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Sage ist eine Nachbarin des Märchens. Auch in ihr geschieht etwas Wunderbares, man sagt auch
-          **Übernatürliches**: etwas, das nach den Gesetzen der Natur nicht möglich ist. Aber die Sage erzählt von einem
-          Ort, den es wirklich gibt, und will wahr sein. Ihr Zeichen im Steckbrief ist ▲.
+          Dass ein Wassermann Socken trocknet, ist **übernatürlich**: Nach den Gesetzen der Natur ist es nicht möglich.
+          Beim Märchen hast du so etwas wunderbar genannt. Neu ist der Stein. Er liegt an einem Ufer, das es geben soll, und man soll ihn noch
+          heute ansehen können. Die Geschichte will also als wahr gelten. So redet eine **Sage**. Sie erzählt von einem
+          Ort, den es wirklich gibt, oft auch von einem bestimmten Jahr, und beruft sich auf einen Beweis oder auf
+          Leute, die es erlebt haben wollen. Oft knüpft sie an etwas an, das es
+          wirklich gab, etwa ein Ereignis oder eine Person, und schmückt es aus. Sagen wurden lange mündlich weitererzählt, bevor die Brüder Grimm viele von
+          ihnen aufschrieben und 1816 und 1818 herausgaben. Das Zeichen ▲ steht für die Sage.
       - type: definition
         term: Sage
         explanation: Eine alte Geschichte von einem echten Ort, in der etwas Übernatürliches geschieht. Sie wurde lange mündlich erzählt und will als wahr gelten.
@@ -58,15 +66,12 @@ blocks:
           - Wer handelt? Menschen aus der Gegend, manchmal bekannte Personen, und übernatürliche Wesen wie Riesen oder Geister.
           - Was ist wunderbar? Etwas Übernatürliches geschieht, das sich die Leute nicht erklären konnten.
           - Will die Geschichte wahr sein? Ja. Sie nennt oft einen Beweis: „Noch heute kann man … sehen.“
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Ein echter Ort, eine Jahreszahl oder ein Beweis wie „noch heute“ sind die Signale der Sage. Achte auf Namen, die du auf einer Landkarte finden könntest.
   - type: section
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: Tippe eine Karte an und dann das Feld, zu dem sie passt. Ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
       - type: vue-component
         id: ss-steckbrief
         component: Steckbrief
@@ -134,10 +139,10 @@ blocks:
             info: Die Formel „Es war einmal“ und die Zahl Drei gehören zum Märchen.
           - text: "„Am Montag besuchte unsere Klasse den alten Turm in Bingen am Rhein.“"
             correct: false
-            info: Der Ort ist echt, aber übernatürlich ist nichts. So beginnt ein Bericht über einen Ausflug.
+            info: Der Ort ist echt, aber es kommt nichts Übernatürliches vor. So beginnt ein Bericht über einen Ausflug.
           - text: "„Bei Bingen steht im Rhein ein alter Turm. Von ihm erzählt man sich …“"
             correct: true
             info: Ein echter Ort, ein Turm, den man sehen kann, und „man erzählt sich“. Das sind Signale der Sage.
-        explanation: Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Bericht hat nur den Ort, das Märchen nur das Wunderbare.
+        explanation: "Die Sage verbindet einen echten Ort mit etwas Unerklärlichem. Der Satz aus dem Bericht nennt nur den Ort, der Märchensatz nur Wunderbares."
       - type: text
         text: Jetzt kennst du zwei Steckbriefe. Auf der nächsten Seite legst du sie nebeneinander und sortierst, was zum Märchen, zur Sage oder zu beiden gehört.

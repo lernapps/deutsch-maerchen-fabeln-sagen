@@ -12,6 +12,10 @@ scope: |
   steigenden Übertreibungen im Spannungsaufbau, das ganz Unmögliche am Höhepunkt und die Auflösung mit der Beteuerung im
   Schluss.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du Geschichten erkannt. Jetzt geht es ums Selberschreiben, zum Beispiel für die Schülerzeitung. Wer alle
+      zum Lachen bringen will, braucht ein Muster, und eines davon ist die Lügengeschichte.
   - type: section
     id: einstieg
     title: Glaubst du das?
@@ -40,8 +44,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die berühmtesten Lügengeschichten erzählt der Baron von Münchhausen. Den Baron gab es wirklich, die Geschichten
-          aber sind erfunden. Gottfried August Bürger hat sie 1786 auf Deutsch veröffentlicht und erweitert. Der Steckbrief der **Lügengeschichte** hat das Zeichen ■.
+          Der Mann mit dem Zopf will dich nicht hereinlegen wie jemand, der etwas verheimlicht. Er weiß, dass du ihm
+          nicht glaubst, und genau das macht den Spaß. Damit er gelingt, ist die **Lügengeschichte** so gebaut: Ein
+          Ich-Erzähler fängt ganz alltäglich an, damit man zuerst nichts merkt. Dann übertreibt er jedes Mal etwas mehr,
+          bis etwas völlig Unmögliches geschieht, und beteuert dabei, alles sei wahr. Berühmt sind die Geschichten des
+          Barons von Münchhausen. Den Baron gab es wirklich, die Geschichten sind erfunden. Gottfried August Bürger hat
+          sie 1786 auf Deutsch veröffentlicht und erweitert. Das Zeichen ■ steht für die Lügengeschichte.
       - type: definition
         term: Lügengeschichte
         explanation: Eine Geschichte, in der jemand ganz unmögliche Erlebnisse so erzählt, als seien sie wahr. Die Übertreibungen werden immer größer.
@@ -117,7 +125,7 @@ blocks:
                 l-glaubt-mir: wahrheit
                 l-fruehstueck: anfang
       - type: text
-        text: Leg jeden Abschnitt auf die Erzählkurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht.
+        text: "Die Erzählkurve zeigt, wo die Spannung ist: In der Einleitung ist sie flach, im Spannungsaufbau steigt sie, am Höhepunkt ist sie am größten, im Schluss fällt sie. Leg jeden Abschnitt auf die Kurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht."
       - type: vue-component
         id: lg-kurve
         component: Erzaehlkurve
@@ -177,15 +185,15 @@ blocks:
         id: lg-steigern
         text: Ordne die Übertreibungen von der kleinsten zur größten, so wie sie in einer Lügengeschichte aufeinanderfolgen.
         items:
-          - Mein Hund bellt im Takt der Musik.
-          - Mein Hund spricht ein paar Wörter.
-          - Mein Hund hält in der Schule einen Vortrag.
-          - Mein Hund fliegt als Astronaut zum Mond.
-        explanation: Im Takt bellen ist erstaunlich, sprechen noch mehr, ein Vortrag unglaublich, ein Flug zum Mond ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
+          - Mein Hund springt über den Gartenzaun.
+          - Mein Hund springt über unser Haus.
+          - Mein Hund springt über den Kirchturm.
+          - Mein Hund springt bis auf den Mond.
+        explanation: Jeder Sprung ist höher als der davor, der letzte ganz unmöglich. So steigert sich eine Lügengeschichte bis zum Höhepunkt.
       - type: true-false
         id: lg-anfang
         text: Eine gute Lügengeschichte beginnt gleich mit der größten Übertreibung.
         answer: false
         explanation: Sie beginnt glaubwürdig, damit man zuerst nichts merkt. Die größte Übertreibung kommt am Höhepunkt.
       - type: text
-        text: Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um und planst eine eigene Geschichte.
+        text: Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um.

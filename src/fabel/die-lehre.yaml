@@ -9,8 +9,16 @@ scope: |
   hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.“ Die Kinder markieren Aktion, Reaktion und Lehre und
   formulieren die Lehre in einem eigenen Satz. Eine gute eigene Lehre gilt für Menschen, nennt keine Tiere und keine
   Einzelheiten wie Suppe oder Krüge, und sie folgt aus der ganzen Handlung, zum Beispiel „Wie du mir, so ich dir“ oder
-  „Behandle andere so, wie du selbst behandelt werden willst.“
+  „Behandle andere so, wie du selbst behandelt werden willst.“ Zum Schluss beurteilen die Kinder an einer zweiten
+  Fabel, „Die Krähe und der Krug“ (nach Äsop, für diese App nacherzählt: Die durstige Krähe kann den Krug nicht
+  umwerfen und wirft Kieselsteine hinein, bis das Wasser steigt), einen Vorschlag, der nur nacherzählt, und finden
+  eine Lehre für Menschen, etwa dass Nachdenken und Geduld weiter führen als Kraft.
 blocks:
+  - type: text
+    text: |
+      Aus drei Lehren die richtige zu wählen, gelingt dir schon. Im Alltag bietet dir aber niemand drei an. Sammelt deine
+      Klasse ein Fabelbuch und unter einer Fabel fehlt der Schlusssatz, musst du ihn selbst finden. Und er soll mehr sagen,
+      als nur die Geschichte nachzuerzählen.
   - type: section
     id: einstieg
     title: Gleiches mit Gleichem
@@ -28,13 +36,13 @@ blocks:
           - text: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
             correct: true
             info: Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
-        explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
+        explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende zu einer zweiten Fabel die Lehre selbst.
   - type: section
     id: text
     title: Die Fabel
     blocks:
       - type: text
-        text: Lies die Fabel. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre.
+        text: "Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre. Diese Fabel hat zwei Runden: Erst legt der Fuchs den Storch herein, dann der Storch den Fuchs."
       - type: vue-component
         id: dl-lesen
         component: TextReader
@@ -50,14 +58,11 @@ blocks:
           text: { file: fuchs-und-storch }
           credit: { file: fuchs-und-storch, as: credit }
         nojs: { file: fuchs-und-storch }
-      - type: note
-        title: So schreibst du eine Lehre
-        blocks:
-          - type: text
-            text: |
-              Eine Lehre spricht über Menschen, nicht über Tiere. Sie nennt keine Einzelheiten wie Suppe oder Krüge. Und
-              sie passt zur ganzen Handlung. Frag dich: Was hat der Fuchs falsch gemacht, und was ist ihm deshalb
-              passiert?
+      - type: text
+        text: |
+          Am Schluss steht die Lehre als eigener Satz. Ein solcher Satz spricht über Menschen, nicht über Fuchs und
+          Storch, und lässt Einzelheiten wie Suppe oder Krüge weg. Trotzdem passt er zur ganzen Handlung, zum Trick und
+          zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden. Übrigens braucht nicht jede Fabel zwei Tiere, die miteinander reden: Manchmal steht ein Tier allein vor einem Problem.
   - type: section
     id: uebung
     title: Übung
@@ -69,21 +74,26 @@ blocks:
           text: { file: fuchs-und-storch }
           credit: { file: fuchs-und-storch, as: credit }
           tasks:
-            - task: Markiere den Satz, in dem die Lehre steht.
-              category: Lehre
+            - task: Markiere die Stelle, an der der Storch selbst sagt, warum er so handelt.
+              category: Begründung
+              share: 0.4
               passages:
-                - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
-            - task: Markiere die Aktion des Fuchses und die Reaktion des Storches.
+                - Ich habe dich nur so bewirtet, wie du mich bewirtet hast
+            - task: "Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt."
               category: Aktion und Reaktion
-              share: 0.5
+              share: 0.2
               passages:
-                - Er stellte zwei flache Teller mit Suppe auf den Tisch
-                - Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch
+                - zwei flache Teller mit Suppe
+                - zwei Krüge mit einem langen, engen Hals
         examples:
           accepted:
+            - seed: 2
+              answer:
+                - { quote: zwei flache Teller }
+                - { quote: zwei Krüge }
             - seed: 1
               answer:
-                - { quote: "Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht" }
+                - { quote: "Ich habe dich nur so bewirtet, wie du mich bewirtet hast" }
           rejected:
             - seed: 1
               answer:
@@ -95,7 +105,7 @@ blocks:
           - text: Sie ist zu kurz, denn eine Lehre braucht einen ganzen Absatz.
             correct: false
             info: Eine Lehre darf ganz kurz sein, zum Beispiel „Wie du mir, so ich dir“.
-          - text: Sie nennt Tiere und eine Einzelheit, keine Regel für Menschen.
+          - text: Der Satz nennt Tiere und eine Einzelheit, keine Regel für Menschen.
             correct: true
             info: Eine Lehre gilt für Menschen. Die Suppe ist nur eine Einzelheit der Geschichte.
           - text: Sie ist unwahr, denn Füchse können wirklich keine Suppe kochen.
@@ -106,19 +116,31 @@ blocks:
         id: dl-storch-gemein
         text: Der Storch zahlt es dem Fuchs auf die gleiche Art heim.
         answer: true
-        explanation: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. Gleiches wird mit Gleichem vergolten.
+        explanation: Der Fuchs serviert in flachen Tellern, aus denen der Storch nichts bekommt. Der Storch serviert in engen Krügen, aus denen der Fuchs nichts bekommt. So vergalt der Storch Gleiches mit Gleichem.
       - type: open-task
         id: dl-eigene-lehre
-        task: Schreib die Lehre der Fabel in einem eigenen Satz auf. Nimm nicht den Satz aus dem Text.
+        task: "Für das Fabelbuch deiner Klasse fehlt unter dieser Fabel die Lehre. Tom schlägt vor: „Wer Durst hat, soll Steine in einen Krug werfen.“ Schreib Tom in drei bis vier Sätzen, warum das noch keine Lehre ist. Schlag eine bessere vor und sag, aus welchen Stellen sie folgt."
+        material:
+          - type: text
+            text: |
+              **Die Krähe und der Krug** (Nacherzählung nach Äsop, für diese App geschrieben):
+
+              Eine durstige Krähe fand einen Krug, in dem ein wenig Wasser stand. Ihr Schnabel reichte nicht bis hinunter.
+              Sie stieß mit aller Kraft gegen den Krug, um ihn umzuwerfen, aber er war zu schwer. Da holte sie einen
+              Kieselstein und ließ ihn hineinfallen, dann noch einen und noch einen. Das Wasser stieg, bis sie trinken
+              konnte.
         points:
-          - text: Mein Satz spricht über Menschen, nicht über Fuchs und Storch.
+          - text: "Toms Satz erzählt nur nach, was die Krähe tut, mit Steinen und Krug. Eine Lehre gilt für Menschen und auch in anderen Lagen."
             source: /fabel/die-lehre/#text
-          - text: Mein Satz nennt keine Einzelheiten wie Suppe, Teller oder Krüge.
+          - text: "Mit Kraft kommt die Krähe nicht weiter: Sie stößt gegen den Krug, aber er ist zu schwer."
             source: /fabel/handlungstreppe/#treppe
-          - text: Mein Satz passt zur ganzen Handlung, zum Trick und zur Antwort darauf.
+          - text: "Mit einem Einfall und Schritt für Schritt schafft sie es: Stein um Stein steigt das Wasser."
             source: /fabel/handlungstreppe/#treppe
+          - text: "Meine Lehre passt zu beidem und spricht von Menschen, zum Beispiel: Mit Nachdenken und Geduld kommt man weiter als mit Kraft, oder: Not macht erfinderisch."
+            source: /fabel/die-lehre/#text
         solution: |
-          Zum Beispiel: „Wie du mir, so ich dir.“ Oder: „Behandle andere so, wie du selbst behandelt werden willst.“
-          Beide Sätze sprechen über Menschen und passen zur ganzen Handlung: Wer gemein ist, bekommt es zurück.
+          „Tom, dein Satz erzählt nur, was die Krähe macht, und hilft niemandem, der keinen Krug vor sich hat. In der
+          Fabel kommt die Krähe mit Kraft nicht weiter, denn der Krug ist zu schwer. Erst ihr Einfall mit den Steinen
+          hilft, Stein um Stein. Besser wäre: Mit Nachdenken und Geduld kommt man weiter als mit Kraft.“
       - type: text
         text: Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten formulieren. Im nächsten Kapitel wird der Steckbrief zum Bauplan, und du schreibst selbst.

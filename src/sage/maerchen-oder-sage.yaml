@@ -6,10 +6,13 @@ scope: |
   Märchen und Sage werden verglichen. Beide erzählen von Übernatürlichem, etwa von Riesen, Zwergen oder Zauber; das
   gehört zu „beide“. Das Märchen spielt irgendwann und irgendwo („in einem fernen Königreich“), beginnt oft mit „Es
   war einmal“, hat Märchenzahlen wie 3, 7 und 12, sprechende Tiere und ein glückliches Ende, und es will nicht wahr
-  sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, erklärt manchmal, woher ein Ort seinen
-  Namen hat, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“; sie endet oft traurig oder unheimlich.
+  sein. Die Sage nennt einen echten Ort, oft eine Zeit, Menschen aus der Gegend, will als wahr gelten und nennt Beweise wie „noch heute sieht man …“.
   Das Merkmal, das den Unterschied macht, ist meist der echte Ort und der Anspruch, wahr zu sein.
 blocks:
+  - type: text
+    text: |
+      Zwei Steckbriefe hast du jetzt, und sie ähneln sich. Das wird zum Problem, wenn du in der Bücherei ein Buch ins
+      richtige Regal stellen sollst, „Märchen“ oder „Sagen“: In beiden gibt es Riesen, Geister und Zauber.
   - type: section
     id: einstieg
     title: Zwei Drachen
@@ -40,8 +43,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wenn zwei Textarten sich ähnlich sind, hilft ein Vergleich. Lege ihre Steckbriefe nebeneinander und frage bei
-          jedem Merkmal: Gehört es zum Märchen, zur Sage oder zu **beiden**?
+          Der Drache hilft dir nicht weiter, denn er steht in beiden Sätzen. Übernatürliches teilen Märchen und Sage.
+          Was die zwei Sätze trennt, ist der Rest: Satz 1 spielt in einem fernen Land, also nirgends genau, und die Drei
+          kennst du vom Märchen. Satz 2 nennt den Drachenfels bei Königswinter, den du auf einer Karte findest, und
+          verweist auf eine Höhle, die man noch heute sehen kann. Beim Unterscheiden helfen also nur Merkmale, die nicht
+          beide haben, vor allem der echte Ort und der Anspruch, wahr zu sein. Verlass dich dabei nicht auf ein
+          einzelnes: Die „Bremer Stadtmusikanten“ nennen eine echte Stadt und sind doch ein Märchen, weil sie nicht wahr
+          sein wollen. Die beiden Steckbriefe nebeneinander zeigen dir die Unterschiede.
       - type: vue-component
         id: ms-anzeige
         component: SteckbriefAnzeige
@@ -52,11 +60,6 @@ blocks:
           **Märchen** – Anfang und Schluss mit festen Sätzen; meist irgendwann und irgendwo; gute und böse Figuren mit festen Rollen; Zauberei ist ganz normal; oft die Zahlen 3, 7, 12.
 
           **Sage** – an einem echten Ort, oft zu einer genannten Zeit; Menschen aus der Gegend und übernatürliche Wesen; etwas Unerklärliches geschieht; will wahr sein und nennt Beweise.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Das Übernatürliche haben beide. Den Unterschied machen meist der echte Ort und die Frage, ob die Geschichte wahr sein will.
   - type: section
     id: uebung
     title: Übung
@@ -120,14 +123,14 @@ blocks:
             info: Das ist das Ereignis selbst. Dass Kinder verschwinden, könnte auch in einem Märchen geschehen.
           - text: "„im Jahr 1284“"
             correct: true
-            info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen sagt nur „vor langer Zeit“.
+            info: Eine genaue Jahreszahl nennt die Sage oft. Ein Märchen nennt meist keine genaue Zeit.
           - text: "„Bis heute darf in einer Gasse dort keine Musik gespielt werden.“"
             correct: true
             info: Das ist ein Beweis, den man heute noch nachprüfen kann. Damit will die Sage wahr sein.
         explanation: "Ort, Jahreszahl und Beweis: Diese drei Signale machen den Text zur Sage. Das Ereignis selbst verrät die Textart nicht."
       - type: single-choice
         id: ms-fehler
-        text: "Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
+        text: "Mia sagt: „In der Geschichte vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?"
         options:
           - text: Zauberei kommt nur in Sagen vor, nicht in Märchen.
             correct: false

@@ -166,6 +166,9 @@
     - gattung: sage
       merkmal: ort-zeit
       grund: "„Im Jahr 1284“ und „Hameln“: eine genaue Zeit und eine Stadt, die es wirklich gibt."
+    - gattung: sage
+      merkmal: figuren
+      grund: "„ein seltsamer Mann“: Er ist eine Figur, die hier handelt."
 - id: s-burg-nideck
   text: Auf der Burg Nideck im Elsass wohnten vorzeiten Riesen.
   zeigt:
@@ -353,12 +356,18 @@
     - gattung: luegengeschichte
       merkmal: uebertreibung
       grund: "Auf einer Kanonenkugel reiten kann niemand. Das ist eine riesige Übertreibung."
+    - gattung: luegengeschichte
+      merkmal: erzaehler
+      grund: "„ich“: Hier erzählt jemand, der selbst dabei gewesen sein will."
 - id: l-sumpf
   text: Am eigenen Zopf zog ich mich mitsamt dem Pferd aus dem Sumpf.
   zeigt:
     - gattung: luegengeschichte
       merkmal: uebertreibung
       grund: "„Am eigenen Zopf“: Das ist ganz unmöglich, wird aber als wahr erzählt."
+    - gattung: luegengeschichte
+      merkmal: erzaehler
+      grund: "„ich“: Hier erzählt jemand, der selbst dabei gewesen sein will."
 - id: l-erst-dann
   text: Erst biss ein Fisch so groß wie ein Hund an, dann einer so groß wie ein Boot.
   zeigt:
@@ -366,7 +375,7 @@
       merkmal: uebertreibung
       grund: "„erst … dann“: Die Übertreibung wird größer und größer."
 - id: l-glaubt-mir
-  text: Ihr dürft mir glauben, jedes Wort davon ist wahr.
+  text: Und jedes einzelne Wort davon ist wahr!
   zeigt:
     - gattung: luegengeschichte
       merkmal: wahrheit

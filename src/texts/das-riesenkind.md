@@ -7,7 +7,7 @@ licence: CC-BY-4.0
 ---
 
 Es war einmal ein Riesenkind, das wohnte mit seinem Vater auf einem
-Berg, der so hoch war, dass die Wolken an seinen Knien vorbeizogen.
+Berg, der so hoch war, dass die Wolken unter seinem Gipfel vorbeizogen.
 Eines Tages stieg es hinab ins Tal und fand ein Feld, auf dem drei
 Bauern mit ihren Pferden pflügten. „Was für ein schönes Spielzeug!“,
 rief das Riesenkind, hob alles in seine Schürze und trug es heim.

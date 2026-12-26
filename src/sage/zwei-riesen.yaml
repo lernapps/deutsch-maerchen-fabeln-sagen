@@ -6,19 +6,23 @@ scope: |
   Zwei Texte über dasselbe Wesen: die Sage „Das Riesen-Spielzeug“ der Brüder Grimm (Deutsche Sagen, 1816, Nr. 17,
   Rechtschreibung angepasst) und das für diese App geschriebene Märchen „Das Riesenkind“. In beiden trägt ein
   Riesenkind Bauern mit Pflug und Pferden in seiner Schürze nach Hause, und der Vater schickt es zurück. Die Sage nennt
-  echte Orte (die Burg Nideck im Elsass, Haslach, heute Niederhaslach) und nennt mit „Mündlich von einem Förster“ den
+  echte Orte (die Burg Nideck im Elsass, Haslach im Elsass) und nennt mit „Mündlich von einem Förster“ den
   Erzähler, von dem sie stammt; so will sie als wahr gelten. Das Märchen beginnt mit „Es war einmal“, nennt keinen Ort, hat einen Zauberpflug, die Zahl
   drei und die Schlussformel „Und wenn sie nicht gestorben sind …“. Die Kinder markieren die Signale und begründen,
   welcher Text die Sage ist: mit dem echten Ort und mit einem Merkmal des Märchens im anderen Text.
 blocks:
+  - type: text
+    text: |
+      Märchen und Sage kannst du an einzelnen Sätzen trennen. In echten Büchern ist es schwerer: Zwei Geschichten erzählen
+      fast dasselbe, und du sollst sagen, welche ins Sagenbuch eurer Gegend gehört.
   - type: section
     id: einstieg
-    title: Welcher Riese ist echt?
+    title: Welche Geschichte will wahr sein?
     blocks:
       - type: text
         text: |
           Auf dieser Seite liest du zwei Geschichten über ein Riesenkind. In beiden passiert fast dasselbe. Trotzdem ist
-          die eine eine Sage und die andere ein Märchen. Am Ende begründest du, welche welche ist.
+          die eine eine Sage und die andere ein Märchen. Am Ende prüfst du mit dem, was du herausgefunden hast, einen dritten Text.
       - type: true-false
         id: zr-riese
         text: Weil in beiden Texten ein Riese vorkommt, kann man sie daran nicht unterscheiden.
@@ -30,8 +34,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Die erste Zeile sagt, wer ihnen die
-          Geschichte erzählt hat. Haslach heißt heute Niederhaslach und liegt im Elsass. Ein paar Wörter sind alt:
+          **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Haslach ist ein Ort im Elsass. Ein paar Wörter sind alt:
           „bestellt ward“ heißt „bestellt wurde“, „spreitete aus“ heißt „breitete aus“, „droben“ heißt „oben“, „artig“
           heißt hier „niedlich“, „angestiftet“ heißt „angerichtet“, „ich leid’s nicht“ heißt „ich dulde es nicht“, und
           „an den nämlichen Platz“ heißt „an denselben Platz“. Dazu: „jäh“ heißt „steil“, „mein Lebtag“ heißt „in
@@ -94,31 +97,38 @@ blocks:
           text: { file: das-riesen-spielzeug }
           credit: Aufgeschrieben von den Brüdern Grimm, 1816. Die genaue Quelle steht unten auf der Seite.
           tasks:
-            - task: Markiere die beiden Stellen, die echte Orte nennen.
+            - task: Markiere die beiden Stellen, die echte Orte nennen. Eine nennt zwei Orte auf einmal.
               category: Echter Ort
-              share: 0.4
+              share: 0.15
               passages:
-                - auf der Burg Nideck
+                - Im Elsass auf der Burg Nideck
                 - nach Haslach
-            - task: Markiere die Zeile, die sagt, von wem die Brüder Grimm die Geschichte gehört haben.
+            - task: Eine Zeile gehört nicht zur Geschichte selbst. Markiere sie.
               category: Will wahr sein
-              share: 0.5
+              share: 0.25
               passages:
                 - Mündlich von einem Förster
         examples:
           accepted:
             - seed: 1
               answer:
-                - { quote: Im Elsass auf der Burg Nideck }
+                - { quote: Im Elsass }
+                - { quote: auf der Burg Nideck }
                 - { quote: kam bis fast nach Haslach }
+            - seed: 2
+              answer:
+                - { quote: Förster }
             - seed: 1
               answer:
+                - { quote: Elsass }
                 - { quote: Burg Nideck }
                 - { quote: Haslach }
           rejected:
             - seed: 1
               answer:
                 - { quote: Im Elsass auf der Burg Nideck }
+      - type: text
+        text: "Die Brüder Grimm schreiben dazu, von wem sie die Geschichte haben. Das heißt: Sie ist nicht für das Buch ausgedacht, sondern wurde erzählt."
       - type: text
         text: Markiere in Text B die Signale des Märchens.
       - type: vue-component
@@ -160,20 +170,27 @@ blocks:
         text: "Woher die Texte stammen: Text A steht in den „Deutschen Sagen“ der Brüder Grimm (Band 1, 1816, Nr. 17, Rechtschreibung angepasst). Text B ist für diese App als Märchen geschrieben."
       - type: open-task
         id: zr-begruenden
-        task: Begründe in zwei bis drei Sätzen, welcher der beiden Texte die Sage und welcher das Märchen ist. Nenne für jeden Text eine Stelle.
+        task: "Deine Klasse baut eine Ausstellung mit zwei Tischen, „Märchen“ und „Sagen“. Mara will den Text unten zu den Märchen legen: „Da kommt ein Zwerg vor, und er erfüllt drei Wünsche. Das ist doch ein Märchen!“ Hat sie recht? Antworte ihr in vier bis fünf Sätzen."
+        material:
+          - type: text
+            text: |
+              **Der Zwerg am Rhein** (für diese Aufgabe ausgedacht, keine überlieferte Sage aus Bingen):
+
+              „Bei Bingen am Rhein, so erzählen die Leute, lebte im Jahr 1432 ein Zwerg. Er erfüllte einem armen Fischer
+              drei Wünsche. Den Stein, auf dem er saß, zeigt man noch heute am Ufer.“
         points:
-          - text: Text A ist die Sage, denn er nennt echte Orte wie die Burg Nideck im Elsass oder Haslach.
-            source: /sage/steckbrief-sage/#steckbrief
-          - text: Text B ist das Märchen, denn er beginnt mit „Es war einmal“ und endet mit „Und wenn sie nicht gestorben sind …“.
-            source: /maerchen/steckbrief-maerchen/#steckbrief
-          - text: Das Übernatürliche, der Riese, kommt in beiden vor und entscheidet deshalb nicht.
+          - text: "Zwerg und Wünsche sind wunderbar. Das entscheidet aber nichts, denn Übernatürliches gibt es in Märchen und Sagen."
             source: /sage/maerchen-oder-sage/#vergleich
-          - text: Ich habe ganze Sätze mit „weil“ oder „denn“ geschrieben.
-            kind: form
+          - text: "Der Text nennt einen echten Ort, Bingen am Rhein, und ein Jahr, 1432. Ein Märchen tut das meist nicht."
+            source: /sage/steckbrief-sage/#steckbrief
+          - text: "Mit „so erzählen die Leute“ und dem Stein, den man „noch heute“ zeigt, will der Text wahr sein."
+            source: /sage/steckbrief-sage/#steckbrief
+          - text: "Die Drei ist zwar eine Märchenzahl, aber ein Merkmal allein entscheidet nicht. Der Text gehört zu den Sagen."
+            source: /maerchen/steckbrief-maerchen/#steckbrief
         solution: |
-          Text A ist eine Sage, weil er echte Orte nennt: die Burg Nideck im Elsass und Haslach. Er erzählt so, als sei
-          es vorzeiten wirklich geschehen. Text B ist ein Märchen, denn er beginnt mit „Es war einmal“ und endet mit
-          „Und wenn sie nicht gestorben sind, so leben sie noch heute“. Dass ein Riese vorkommt, hilft nicht beim
-          Unterscheiden, denn den gibt es in beiden.
+          „Mara, der Zwerg und die Wünsche sind wunderbar, das gibt es aber auch in Sagen. Der Text nennt Bingen am
+          Rhein, einen echten Ort, und sogar das Jahr 1432. Außerdem will er wahr sein, denn ‚so erzählen die Leute‘,
+          und den Stein zeigt man ‚noch heute‘. Die Drei passt zwar zum Märchen, ein Merkmal allein reicht aber nicht.
+          Der Text ist wie eine Sage gebaut und gehört auf den Sagentisch.“
       - type: text
         text: Du kannst jetzt eine Sage von einem Märchen unterscheiden und deine Entscheidung begründen. Im nächsten Kapitel lernst du eine ganz andere Textart kennen, in der Tiere sprechen, die Fabel.
