@@ -43,27 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Woran du ein Märchen erkennst – fünf Fragen auf einer Karte, und Textstellen, die sie beantworten.
 
-### Ein seltsamer Anfang
+Wer handelt und was geschieht, kannst du sagen. Jetzt stell dir vor, du sollst im Kindergarten ein Märchen
+vorlesen und greifst nach einem Buch voller Geschichten. Welche davon ist ein Märchen? Der Titel verrät es nicht
+immer. Du musst es am Text erkennen.
 
-Lies diesen Satz: **„Es war einmal ein Toaster, der konnte drei Wünsche erfüllen.“**
+### Zweimal ein Topf
 
-Ein Toaster in einer Geschichte? Das klingt lustig. Und trotzdem weißt du sofort, welche Art von Geschichte
-jetzt kommt. Woran merkst du das?
+Lies beide Anfänge. In beiden geht es um einen Topf, der Suppe kocht.
+
+**A:** „Am Dienstag kaufte Frau Weber in Hannover einen neuen Topf. Darin war die Suppe in 20 Minuten fertig.“
+
+**B:** „Es war einmal eine arme Frau, die fand einen Topf. Dreimal klopfte sie daran, und er kochte Suppe ganz
+von selbst.“
 
 - Aufgabe `sm-toaster` (unten)
 
 ### Der Steckbrief
 
-Im Sachbuch hat jedes Tier einen Steckbrief: Wie groß ist es? Was frisst es? Wo lebt es? So ähnlich geht es
-mit Geschichten. Auf dieser Seite lernst du den **Steckbrief des Märchens** kennen. Danach kannst du an einer
-Textstelle zeigen, welches Merkmal sie verrät.
+In B hast du drei Spuren gefunden. „Es war einmal“ ist eine Formel für den Anfang. Ein Topf, der von selbst
+kocht, ist **wunderbar**. Das heißt hier nicht „toll“, sondern: So etwas gibt es in Wirklichkeit nicht. Und die
+Drei ist eine Zahl, die in Märchen oft wiederkehrt. A hat keine dieser Spuren.
 
-Der Steckbrief hat fünf Felder. Jedes Feld ist eine Frage, die du an eine Geschichte stellst. Die Antwort
-darunter sagt, wie es im Märchen meistens ist. Das Zeichen ◆ steht für das Märchen. Später bekommen auch
-andere Textarten einen Steckbrief, jede mit ihrem eigenen Zeichen.
-
-Ein Wort brauchst du gleich: **wunderbar** heißt hier nicht „toll“. Wunderbar ist, was es in Wirklichkeit
-nicht gibt, zum Beispiel ein Tier, das spricht.
+Damit du eine Geschichte nicht nur nach Gefühl einordnest, stellst du ihr immer dieselben fünf Fragen, wie bei
+einem **Steckbrief** im Sachbuch. Außer nach Anfang, Wunderbarem und Zahlen fragt er nach Ort und Zeit und nach
+den Figuren. Eine **Textstelle**, also ein paar Wörter aus dem Text, kann zwei Fragen zugleich beantworten:
+„Hinter den sieben Bergen“ nennt einen Ort, den es nicht gibt, und die Zahl Sieben. Kein Merkmal entscheidet
+allein. Erst wenn mehrere passen, ist es wohl ein Märchen. Das Zeichen ◆ steht für das Märchen.
 
 - **Märchen**: Eine alte, erfundene Geschichte, die man sich schon vor langer Zeit erzählt hat. Die Brüder Grimm haben viele Märchen gesammelt und aufgeschrieben.
 
@@ -71,15 +76,9 @@ nicht gibt, zum Beispiel ein Tier, das spricht.
 
 Interaktiv: **Märchen** - Wie fängt es an, wie hört es auf? Oft mit Sätzen, die in vielen Märchen gleich sind: „Es war einmal …“ am Anfang, am Schluss ein glückliches Ende wie „… und wenn sie nicht gestorben sind, so leben sie noch heute“. - Wann und wo spielt es? Meist irgendwann und irgendwo, ohne echten Ort und ohne genaue Zeit. - Wer handelt? Gute und böse Figuren. Es gibt einen Helden oder eine Heldin, einen Gegenspieler und oft Helfer, zum Beispiel Königskinder, arme Leute, Hexen, Zwerge oder Tiere. - Was ist wunderbar? Etwas, das es in Wirklichkeit nicht gibt, ist hier ganz normal: Tiere und Dinge sprechen, es wird gezaubert, Wünsche gehen in Erfüllung. - Welche Zahlen und Wiederholungen gibt es? Oft die Zahlen 3, 7 oder 12. Vieles geschieht dreimal.
 
-**Merke: Merke**
-
-Eine Textstelle verrät ihr Merkmal durch ein paar Wörter. „Es war einmal“ zeigt den Anfang. Manche
-Stellen passen zu zwei Feldern: „Hinter den sieben Bergen“ nennt einen Ort, den es nicht gibt, und die
-Märchenzahl Sieben. Dann ist jedes der beiden Felder richtig.
-
 ### Übung
 
-Tippe eine Karte an und dann das Feld, zu dem sie passt. Auf einem Feld dürfen mehrere Karten liegen, ein Feld darf leer bleiben. Eine Karte, die schon liegt, schickst du durch Antippen zurück.
+Tippe eine Karte an und dann das Feld, zu dem sie passt. Auf einem Feld dürfen mehrere Karten liegen, ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
 
 - Aufgabe `sm-steckbrief` (unten)
 
@@ -97,14 +96,16 @@ Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust 
 
 ### Aufgabe sm-toaster
 
-- Aufgabe: Welcher dieser Anfänge gehört zu einem Märchen?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: B klingt nach Märchen. Welche Wörter aus B verraten dir das?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Am Dienstag besuchte unsere Klasse das Rathaus.“ – Ein genauer Tag und ein echter Ort. So beginnt ein Bericht.
-  - ✗ „Igel fressen vor allem Käfer, Würmer und Schnecken.“ – Dieser Satz informiert wie ein Sachbuch. Er erzählt keine Geschichte.
-  - ✓ „Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“ – „Vor Zeiten“ sagt nur: irgendwann. Und drei Söhne: Die Drei ist eine Märchenzahl.
-- Lösung: „Vor Zeiten hatte ein Müller drei Söhne und einen Esel.“
-- Erklärung: Beim Toaster hast du es an drei Dingen gemerkt: „Es war einmal“, Zauberei und die Drei. Auf dieser Seite lernst du alle Merkmale kennen.
+  - ✓ „Es war einmal“ – So fangen viele Märchen an.
+  - ✗ „einen Topf“ – Einen Topf gibt es auch in A. Er allein verrät nichts.
+  - ✓ „Dreimal klopfte sie“ – Die Drei kommt in Märchen besonders oft vor.
+  - ✗ „kochte Suppe“ – Suppe kocht auch in A. Das ist ganz alltäglich.
+  - ✓ „ganz von selbst“ – Ein Topf, der ohne Herd und Koch arbeitet, ist Zauberei.
+- Lösung: „Es war einmal“; „Dreimal klopfte sie“; „ganz von selbst“
+- Erklärung: Drei Stellen verraten das Märchen, jede auf ihre Art.
 - Link: [../?via=tutor#sm-toaster](../?via=tutor#sm-toaster)
 
 ### Aufgabe sm-steckbrief
@@ -170,15 +171,15 @@ Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust 
   - ✓ Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt. – Handeln können nur Figuren. Der Wald ist ein Ort.
   - ✗ Der Satz ist ein Märchenanfang, darum gehört er zu „Wie fängt es an, wie hört es auf?“. – Ein Märchenanfang klingt wie „Es war einmal“. Das fehlt hier.
 - Lösung: Ein Haus handelt nicht. Der Satz sagt, wo die Geschichte spielt.
-- Erklärung: Hier antworten die Wörter „in einem großen, dunklen Wald“, ein Ort ohne Namen.
+- Erklärung: „In einem großen, dunklen Wald“ zeigt den Ort ohne Namen.
 - Link: [../?via=tutor#sm-fehler](../?via=tutor#sm-fehler)
 
 ### Aufgabe sm-echter-ort
 
-- Aufgabe: Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen.
+- Aufgabe: Die „Bremer Stadtmusikanten“ nennen eine echte Stadt. Also können sie kein Märchen sein.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Andere Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen. Ein Merkmal allein entscheidet nicht.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Esel, Hund, Katze und Hahn sprechen wie Menschen, und mehrere weitere Merkmale passen. Eines allein entscheidet nicht.
 - Link: [../?via=tutor#sm-echter-ort](../?via=tutor#sm-echter-ort)
 
 ### Aufgabe sm-zahlen

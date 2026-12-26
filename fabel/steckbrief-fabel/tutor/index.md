@@ -43,21 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Woran du eine Fabel erkennst – Tiere, die wie Menschen handeln, eine kurze Handlung und eine Lehre.
 
+Märchen und Sage erzählen von Menschen und Wundern. Vielleicht hat dich aber schon jemand „schlauer Fuchs“ genannt
+oder von einer „fleißigen Ameise“ gesprochen. Woher solche Bilder kommen und was sie sagen wollen, zeigt dir die
+Fabel.
+
 ### Eine sprechende Schnecke
 
 Lies diesen Satz: **„Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“**
-
-Eine Schnecke, die spricht, und ein Rat, der auch für Menschen gilt.
 
 - Aufgabe `sf-schnecke` (unten)
 
 ### Der Steckbrief
 
-Die **Fabel** ist eine kurze Geschichte, in der Tiere sprechen und handeln wie Menschen. Jedes Tier steht für
-eine Eigenschaft. Manche kennst du vielleicht schon: Der Fuchs ist listig, der Löwe stark und stolz, das Lamm
-schwach und unschuldig. Bei den anderen erschließt du die Eigenschaft aus dem, was das Tier tut. Vorsicht: Wie
-ein Tier aussieht oder wie schnell es ist, ist keine Eigenschaft. Viele Fabeln stammen von
-dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im Steckbrief ist ●.
+Die Schnecke spricht mit dem Hasen wie ein Mensch, und ihr Rat trifft eigentlich dich: Wer hetzt, sieht nicht,
+was am Weg liegt. Das ist der Kern der **Fabel**. Sie ist kurz, braucht kaum Ort und Zeit, und ihre Tiere
+handeln wie Menschen. Jedes steht für eine Eigenschaft: der Fuchs für List, der Löwe für Stärke und Stolz, das
+Lamm für Unschuld. Bei anderen Tieren erschließt du die Eigenschaft aus dem, was sie tun, und nicht aus
+Aussehen oder Tempo. Wer einen anderen mit Lob hereinlegt, also täuscht, ist listig. Am Schluss steht,
+ausgesprochen oder nicht, eine **Lehre** für Menschen. Viele Fabeln gehen auf den Griechen Äsop zurück, der
+vor etwa 2500 Jahren gelebt haben soll. Das Zeichen ● steht für die Fabel.
 
 - **Fabel**: Eine kurze Geschichte, in der Tiere wie Menschen sprechen und handeln. Aus ihr kann man eine Lehre ziehen.
 
@@ -65,11 +69,9 @@ dem Griechen Äsop, der vor etwa 2500 Jahren gelebt haben soll. Ihr Zeichen im S
 
 Interaktiv: **Fabel** - Wer handelt? Tiere, die sprechen und handeln wie Menschen. Jedes Tier steht für eine Eigenschaft. - Wann und wo spielt es? Kaum Ort und Zeit, oft nur „an einem Fluss“ oder „im Wald“. - Wie läuft die Handlung ab? Kurz, oft mit Rede und Gegenrede: Ein Tier handelt, das andere antwortet. - Was lehrt die Geschichte? Sie hat eine Lehre für Menschen. Oft steht sie am Ende als eigener Satz.
 
-**Merke: Merke**
-
-Welche Eigenschaft ein Tier hat, steht selten im Text. Du erschließt sie aus dem, was es tut. Wer einen anderen mit Lob hereinlegt, ist listig.
-
 ### Übung
+
+Tippe eine Karte an und dann das Feld, zu dem sie passt. Ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
 
 - Aufgabe `sf-steckbrief` (unten)
 
@@ -81,7 +83,7 @@ Welche Eigenschaft zeigt das Tier? Lies, was es tut, und wähle das passende Wor
 
 - Aufgabe `sf-wolf` (unten)
 
-Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.
+Jetzt kennst du den Steckbrief der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.
 
 ### Aufgabe sf-schnecke
 
@@ -137,8 +139,7 @@ Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Hand
   - Nr. 30: Welches Merkmal der Fabel zeigt jede Textstelle? Leg jede Karte auf ein Feld. Karten: - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ - „‚Ich habe keine Zeit‘, antwortete die Ameise und schleppte weiter ihr Korn.“ - „Und die Moral von der Geschicht: Wer im Sommer faul ist, hungert im Winter.“ - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ - „Es geschah einmal an einem heißen Tag am Waldrand.“ Felder: - Wer handelt? - Wann und wo spielt es? - Wie läuft die Handlung ab? - Was lehrt die Geschichte? → Lösung: - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ → Wer handelt? - „‚Ich habe keine Zeit‘, antwortete die Ameise und schleppte weiter ihr Korn.“ → Wie läuft die Handlung ab? oder Wer handelt? - „Und die Moral von der Geschicht: Wer im Sommer faul ist, hungert im Winter.“ → Was lehrt die Geschichte? - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ → Wer handelt? - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ → Wer handelt? oder Wie läuft die Handlung ab? oder Was lehrt die Geschichte? - „Es geschah einmal an einem heißen Tag am Waldrand.“ → Wann und wo spielt es?
   - Nr. 31: Welches Merkmal der Fabel zeigt jede Textstelle? Leg jede Karte auf ein Feld. Karten: - „Hochmut kommt vor dem Fall.“ - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ - „Es geschah einmal an einem heißen Tag am Waldrand.“ - „An einem Bach trafen sich einmal ein Wolf und ein Lamm.“ Felder: - Wer handelt? - Wann und wo spielt es? - Wie läuft die Handlung ab? - Was lehrt die Geschichte? → Lösung: - „Hochmut kommt vor dem Fall.“ → Was lehrt die Geschichte? - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ → Wer handelt? oder Wie läuft die Handlung ab? oder Was lehrt die Geschichte? - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ → Wer handelt? - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ → Wer handelt? - „Es geschah einmal an einem heißen Tag am Waldrand.“ → Wann und wo spielt es? - „An einem Bach trafen sich einmal ein Wolf und ein Lamm.“ → Wann und wo spielt es? oder Wer handelt?
   - Nr. 32: Welches Merkmal der Fabel zeigt jede Textstelle? Leg jede Karte auf ein Feld. Karten: - „Und die Moral von der Geschicht: Wer im Sommer faul ist, hungert im Winter.“ - „‚Ich habe keine Zeit‘, antwortete die Ameise und schleppte weiter ihr Korn.“ - „Hochmut kommt vor dem Fall.“ - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ - „Es geschah einmal an einem heißen Tag am Waldrand.“ Felder: - Wer handelt? - Wann und wo spielt es? - Wie läuft die Handlung ab? - Was lehrt die Geschichte? → Lösung: - „Und die Moral von der Geschicht: Wer im Sommer faul ist, hungert im Winter.“ → Was lehrt die Geschichte? - „‚Ich habe keine Zeit‘, antwortete die Ameise und schleppte weiter ihr Korn.“ → Wie läuft die Handlung ab? oder Wer handelt? - „Hochmut kommt vor dem Fall.“ → Was lehrt die Geschichte? - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ → Wer handelt? oder Wie läuft die Handlung ab? oder Was lehrt die Geschichte? - „Der stolze Löwe brüllte, alle Tiere müssten ihm gehorchen.“ → Wer handelt? - „Es geschah einmal an einem heißen Tag am Waldrand.“ → Wann und wo spielt es?
-  - Nr. 33: Welches Merkmal der Fabel zeigt jede Textstelle? Leg jede Karte auf ein Feld. Karten: - „Es geschah einmal an einem heißen Tag am Waldrand.“ - „An einem Bach trafen sich einmal ein Wolf und ein Lamm.“ - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ - „Trau keinem, der dich lobt, nur weil er etwas von dir will.“ - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ - „Hochmut kommt vor dem Fall.“ Felder: - Wer handelt? - Wann und wo spielt es? - Wie läuft die Handlung ab? - Was lehrt die Geschichte? → Lösung: - „Es geschah einmal an einem heißen Tag am Waldrand.“ → Wann und wo spielt es? - „An einem Bach trafen sich einmal ein Wolf und ein Lamm.“ → Wann und wo spielt es? oder Wer handelt? - „Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“ → Wer handelt? oder Wie läuft die Handlung ab? oder Was lehrt die Geschichte? - „Trau keinem, der dich lobt, nur weil er etwas von dir will.“ → Was lehrt die Geschichte? - „Der listige Fuchs überlegte, wie er an die Trauben kommen könnte.“ → Wer handelt? - „Hochmut kommt vor dem Fall.“ → Was lehrt die Geschichte?
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sf-eigenschaft
 
@@ -183,14 +184,17 @@ Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Hand
   - Nr. 31: Wie ist der Hase? Lies, was das Tier tut. Der Hase ist weit vorn und legt sich mitten im Wettrennen schlafen. - schnell - ängstlich - geduldig - übermütig → Lösung: übermütig
   - Nr. 32: Wie ist die Grille? Lies, was das Tier tut. Die Grille sitzt den ganzen Sommer in der Sonne und singt. An den Winter denkt sie nicht. - vorsorgend - geizig - leichtsinnig - sorglos → Lösung: sorglos oder leichtsinnig
   - Nr. 33: Wie ist der Löwe? Lies, was das Tier tut. Die Maus verspricht, ihm einmal zu helfen. Der Löwe lacht: „Du winziges Ding willst mir helfen?“ - stolz - ängstlich - dankbar - höflich → Lösung: stolz
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 34: Wie ist der Löwe? Lies, was das Tier tut. Die Maus verspricht, ihm einmal zu helfen. Der Löwe lacht: „Du winziges Ding willst mir helfen?“ - hochmütig - dankbar - stolz - höflich → Lösung: stolz oder hochmütig
+  - Nr. 35: Wie ist der Fuchs? Lies, was das Tier tut. Der Fuchs lobt die schöne Stimme des Raben, damit der den Käse fallen lässt. - listig - höflich - freundlich - bewundernd → Lösung: listig
+  - Nr. 36: Wie ist die Schildkröte? Lies, was das Tier tut. Die Schildkröte geht ohne Pause weiter, Schritt für Schritt, obwohl der Hase viel schneller ist. - geduldig - ausdauernd - langsam - übermütig → Lösung: ausdauernd oder geduldig
+- Hier stehen die Nummern 1 bis 36 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe sf-tiere
 
-- Aufgabe: Für welche Eigenschaft steht jedes Tier in vielen Fabeln?
+- Aufgabe: Neue Tiere. Welche Eigenschaft zeigt jedes durch sein Handeln?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: der Fuchs – listig; die Ameise – fleißig; der Löwe – stark und stolz; das Lamm – schwach und unschuldig
-- Erklärung: In Fabeln haben Tiere feste Eigenschaften. Darum weißt du oft schon am Anfang, was von ihnen zu erwarten ist.
+- Lösung: Eine Biene fliegt vom Morgen bis zum Abend und bringt Vorrat in den Stock. – fleißig; Eine Elster zeigt jedem ihren Ring und wartet darauf, bewundert zu werden. – eitel; Ein Hund teilt seinen einzigen Knochen mit einem hungrigen fremden Hund. – großzügig; Ein Reh läuft beim ersten Rascheln davon, ohne nachzusehen. – ängstlich
+- Erklärung: Du hast die Eigenschaft aus der Handlung erschlossen. So liest du auch Tiere, die du aus keiner Fabel kennst.
 - Link: [../?via=tutor#sf-tiere](../?via=tutor#sf-tiere)
 
 ### Aufgabe sf-wolf

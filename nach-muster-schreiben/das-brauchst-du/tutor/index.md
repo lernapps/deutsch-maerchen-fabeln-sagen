@@ -43,6 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt: Einleitung, Hauptteil mit Höhepunkt und Schluss.
 
+Bald schreibst du selbst eine Geschichte, über die andere lachen oder nachdenken sollen. Dafür muss sie spannend
+gebaut sein, sonst hört niemand bis zum Ende zu.
+
 Kannst du das schon? **Aufbau einer Erzählung:** Ich kann eine Erzählung mit Einleitung, Hauptteil mit Höhepunkt
 und Schluss aufbauen.
 
@@ -57,3 +60,5 @@ Kurztest: Wo steht in einer Erzählung der Höhepunkt?
 - Ganz am Anfang, damit es gleich spannend ist.: Am Anfang steht die Einleitung. Sie stellt erst einmal vor, wer, wo und wann.
 - Im allerletzten Satz, ganz am Ende.: Der letzte Satz gehört zum Schluss. Dort ist die Spannung schon vorbei.
 - Am Ende des Hauptteils, kurz vor dem Schluss. ✓: Die Spannung steigt im Hauptteil bis zum Höhepunkt. Danach endet die Geschichte im Schluss.
+
+Das war die Wiederholung. Auf der nächsten Seite lernst du die Lügengeschichte kennen.
