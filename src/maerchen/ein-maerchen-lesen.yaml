@@ -80,7 +80,7 @@ blocks:
           text: { file: der-suesse-brei }
           credit: { file: der-suesse-brei, as: credit }
           tasks:
-            - task: "Feld „Wie fängt es an, wie hört es auf?“: Markiere den Märchenanfang."
+            - task: "Feld „Wie fängt es an, wie hört es auf?“: Markiere den Märchenanfang. Die ersten Wörter reichen."
               category: Anfang
               share: 0.4
               passages:
@@ -92,14 +92,14 @@ blocks:
                 - begegnete ihm da eine alte Frau, die wusste seinen Jammer schon
             - task: "Feld „Was ist wunderbar?“: Am Ende sagt das Mädchen „Töpfchen, steh“. Markiere, was dann mit dem Töpfchen geschieht."
               category: Wunderbares
-              share: 0.3
+              share: 0.2
               passages:
                 - da steht es und hört auf zu kochen
             - task: "Feld „Welche Zahlen und Wiederholungen gibt es?“: Markiere die Stelle mit einer Aufzählung, die sich Schritt für Schritt steigert."
               category: Wiederholung
-              share: 0.5
+              share: 0.15
               passages:
-                - die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße
+                - "Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immer zu, die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße"
             - task: "Feld „Wann und wo spielt es?“: Markiere die erste Ortsangabe im Märchen. Sie nennt keinen Namen."
               category: Ort
               share: 0.3
@@ -113,6 +113,18 @@ blocks:
             - seed: 1
               answer:
                 - { quote: Es war einmal }
+            - seed: 4
+              answer:
+                - { quote: "die Küche und das ganze Haus voll" }
+            - seed: 4
+              answer:
+                - { quote: "das zweite Haus und dann die Straße" }
+            - seed: 3
+              answer:
+                - { quote: "hört auf" }
+            - seed: 3
+              answer:
+                - { quote: "steht es" }
             - seed: 2
               answer:
                 - { quote: eine alte Frau }

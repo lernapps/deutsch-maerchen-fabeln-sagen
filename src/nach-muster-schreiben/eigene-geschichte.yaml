@@ -47,7 +47,7 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
           station: 2
-          planHinweis: "Dein Plan: der Steckbrief weiter unten"
+          planHinweis: "Dein Plan: der Steckbrief unter „Dein Bauplan“"
           checkliste:
             - Passt jedes Feld des Steckbriefs?
             - Hat die Geschichte einen Höhepunkt?
@@ -56,7 +56,7 @@ blocks:
           Auftrag: Die Schülerzeitung sucht die unglaublichste Ausrede fürs Zuspätkommen. Adressat: die Leserinnen und Leser der Schülerzeitung. Schreibform: Lügengeschichte.
 
           1. Ziel und Adressat: Für wen schreibe ich, und wozu?
-          2. Plan (du bist hier): Welche Ideen brauche ich, und in welcher Reihenfolge? Dein Plan: der Steckbrief weiter unten.
+          2. Plan (du bist hier): Welche Ideen brauche ich, und in welcher Reihenfolge? Dein Plan: der Steckbrief unter „Dein Bauplan“.
           3. Schreiben: Wie sage ich meinen Plan in Sätzen?
           4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Passt jedes Feld des Steckbriefs? Hat die Geschichte einen Höhepunkt? Steigern sich die Übertreibungen?
       - type: text

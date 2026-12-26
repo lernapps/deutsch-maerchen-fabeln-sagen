@@ -36,7 +36,7 @@ blocks:
           - text: Eine schlaue Katze, die einem eitlen Pfau seine Federn abschwatzen will.
             correct: true
             info: Ein listiges und ein eitles Tier, wie Fuchs und Rabe. Die Lehre bleibt gleich, nur die Tiere sind neu.
-        explanation: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage und planst dann selbst.
+        explanation: Wer eine Fabel umbaut, braucht Tiere mit denselben Eigenschaften. Auf dieser Seite änderst du eine Vorlage.
   - type: section
     id: kurve
     title: Die Fabel auf der Kurve

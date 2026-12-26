@@ -81,12 +81,16 @@ blocks:
                 - Ich habe dich nur so bewirtet, wie du mich bewirtet hast
             - task: "Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt."
               category: Aktion und Reaktion
-              share: 0.4
+              share: 0.2
               passages:
                 - zwei flache Teller mit Suppe
                 - zwei Krüge mit einem langen, engen Hals
         examples:
           accepted:
+            - seed: 2
+              answer:
+                - { quote: zwei flache Teller }
+                - { quote: zwei Krüge }
             - seed: 1
               answer:
                 - { quote: "Ich habe dich nur so bewirtet, wie du mich bewirtet hast" }
