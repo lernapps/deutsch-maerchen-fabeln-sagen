@@ -161,9 +161,9 @@ blocks:
         explanation: "„In einem großen, dunklen Wald“ zeigt den Ort ohne Namen."
       - type: true-false
         id: sm-echter-ort
-        text: "Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen."
-        answer: true
-        explanation: "Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Andere Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen. Ein Merkmal allein entscheidet nicht."
+        text: "Lia sagt: „Bremen gibt es wirklich. Also sind die ‚Bremer Stadtmusikanten‘ eine Sage.“ Hat Lia recht?"
+        answer: false
+        explanation: "Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Esel, Hund, Katze und Hahn sprechen wie Menschen, und die Geschichte will nicht wahr sein. Ein Merkmal allein entscheidet nicht."
       - type: single-choice
         id: sm-zahlen
         text: "Der älteste Sohn und der zweite Sohn sind unfreundlich zu dem grauen Männlein und kommen nicht weiter. Jetzt zieht der jüngste Sohn los. Was passiert wahrscheinlich?"

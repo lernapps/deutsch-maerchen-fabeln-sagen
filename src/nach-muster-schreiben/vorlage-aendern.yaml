@@ -46,10 +46,10 @@ blocks:
       - type: text
         text: |
           Neue Tiere reichen nicht: Auch der Bau der Fabel muss bleiben, sonst verpufft die Lehre. Bei Fuchs und Rabe
-          steigt die Spannung schnell. Der Rabe sitzt mit dem Käse da, das ist die Einleitung. Das Lob des Fuchses baut
-          die Spannung auf. Am Höhepunkt öffnet der eitle Rabe den Schnabel, und gleich darauf ist der Käse weg, das ist
-          der Schluss. Das sind die vier Stufen der Handlungstreppe. Die Kurve zeigt zusätzlich, wie steil es nach oben
-          geht.
+          steigt die Spannung schnell. Der Rabe sitzt mit dem Käse da, das ist die Einleitung. Das Lob des Fuchses und
+          das Öffnen des Schnabels bauen die Spannung auf. Am Höhepunkt fällt der Käse: Das ist die **Pointe**, auf die
+          alles hinausläuft. Der Spott des Fuchses ist nur noch der Schluss. Die Treppe fragt, wer worauf antwortet, die
+          Erzählkurve dagegen, wo es am spannendsten ist. Ordne nun selbst die Fabel vom Wolf und vom Kranich.
       - type: definition
         term: Pointe
         explanation: Der überraschende Höhepunkt am Ende einer kurzen Geschichte, auf den alles hinausläuft.
@@ -85,22 +85,25 @@ blocks:
             - seed: 1
               answer:
                 zonen:
-                  fk-ast: einleitung
-                  fk-lob: spannungsaufbau
-                  fk-schnabel: hoehepunkt
-                  fk-spott: schluss
+                  wk-knochen: einleitung
+                  wk-bitte: spannungsaufbau
+                  wk-hilfe: spannungsaufbau
+                  wk-lohn: hoehepunkt
+                  wk-fort: schluss
                 folge:
-                  - fk-lob
+                  - wk-bitte
+                  - wk-hilfe
           rejected:
             - seed: 1
               answer:
                 zonen:
-                  fk-ast: einleitung
-                  fk-lob: spannungsaufbau
-                  fk-schnabel: schluss
-                  fk-spott: schluss
+                  wk-knochen: einleitung
+                  wk-bitte: spannungsaufbau
+                  wk-hilfe: hoehepunkt
+                  wk-lohn: schluss
+                  wk-fort: schluss
                 folge:
-                  - fk-lob
+                  - wk-bitte
   - type: section
     id: uebung
     title: Übung
@@ -117,7 +120,7 @@ blocks:
             aufgabe: "Plane den Aufbau {titel}. Leg jedes Stichwort auf die Kurve."
             zonen:
               - { id: einleitung, name: Einleitung, frage: "Wer, wann, wo?" }
-              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Was wird größer?" }
+              - { id: spannungsaufbau, name: Spannungsaufbau, frage: "Wie wird es spannender?" }
               - { id: hoehepunkt, name: Höhepunkt, frage: "Was ist der Gipfel?" }
               - { id: schluss, name: Schluss, frage: "Wie endet die Geschichte?" }
             vorrat: Stichworte
@@ -200,4 +203,4 @@ blocks:
           sich geschmeichelt, riss den Schnabel auf und kreischte los. Da fiel der Fisch herunter, und die Katze
           schnappte ihn. Trau keinem, der dich nur lobt, weil er etwas von dir will.
       - type: text
-        text: Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten Seite schreibst du deine eigene Fabel oder Lügengeschichte.
+        text: Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten Seite schreibst du deine eigene Lügengeschichte.

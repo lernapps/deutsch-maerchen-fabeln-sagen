@@ -125,7 +125,7 @@ blocks:
                 l-glaubt-mir: wahrheit
                 l-fruehstueck: anfang
       - type: text
-        text: Leg jeden Abschnitt auf die Erzählkurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht.
+        text: "Die Erzählkurve zeigt, wo die Spannung ist: In der Einleitung ist sie flach, im Spannungsaufbau steigt sie, am Höhepunkt ist sie am größten, im Schluss fällt sie. Leg jeden Abschnitt auf die Kurve. Im Spannungsaufbau ordnest du mit „hoch“ und „runter“ in der Reihenfolge, in der es geschieht."
       - type: vue-component
         id: lg-kurve
         component: Erzaehlkurve
@@ -196,4 +196,4 @@ blocks:
         answer: false
         explanation: Sie beginnt glaubwürdig, damit man zuerst nichts merkt. Die größte Übertreibung kommt am Höhepunkt.
       - type: text
-        text: Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um und planst eine eigene Geschichte.
+        text: Jetzt kennst du zwei Muster zum Schreiben, die Fabel und die Lügengeschichte. Auf der nächsten Seite baust du eine Fabel um und planst eine Geschichte.

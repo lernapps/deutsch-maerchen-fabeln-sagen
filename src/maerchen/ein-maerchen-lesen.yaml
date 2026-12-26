@@ -50,7 +50,8 @@ blocks:
           durch den Brei frei zu essen. Hirse ist ein Getreide, aus dem man Brei kocht.
 
           Achte beim Lesen auch darauf, was fehlt. Nicht jedes Märchen erfüllt alle fünf Felder, und nicht jedes hat
-          alle drei Rollen. Ein Märchen bleibt es, wenn mehrere deutliche Merkmale da sind.
+          alle drei Rollen. Ein Märchen bleibt es, wenn mehrere deutliche Merkmale da sind. Wiederholen kann sich auch
+          etwas, das dabei Schritt für Schritt größer wird.
       - type: vue-component
         id: ml-lesen
         component: TextReader
@@ -168,7 +169,7 @@ blocks:
         explanation: "Niemand will dem Mädchen schaden. Das Problem ist der Topf, der nicht aufhört. Nicht jedes Märchen hat alle Merkmale des Steckbriefs, auch keine Märchenzahl wie die Drei. Es reicht, wenn die meisten Felder passen."
       - type: open-task
         id: ml-zeigen
-        task: "Jonas schreibt dir diese Nachricht (ausgedacht). Antworte ihm in vier bis fünf Sätzen. Nenne Stellen aus „Der süße Brei“ (Brüder Grimm, Ausgabe 1857) mit Zeile."
+        task: "Jonas schreibt dir diese Nachricht (ausgedacht). Antworte ihm in vier bis fünf Sätzen. Zeig ihm Anfang, Wunderbares und Ort an Stellen aus „Der süße Brei“ (Brüder Grimm, Ausgabe 1857) mit Zeile."
         material:
           - type: text
             text: "**Jonas:** „Der süße Brei ist gar kein Märchen! Da kommt keine Hexe vor, niemand heiratet, und die Zahl Drei fehlt auch.“"

@@ -36,13 +36,13 @@ blocks:
           - text: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
             correct: true
             info: Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
-        explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
+        explanation: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende zu einer zweiten Fabel die Lehre selbst.
   - type: section
     id: text
     title: Die Fabel
     blocks:
       - type: text
-        text: Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre.
+        text: "Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre. Diese Fabel hat zwei Runden: Erst legt der Fuchs den Storch herein, dann der Storch den Fuchs."
       - type: vue-component
         id: dl-lesen
         component: TextReader
@@ -62,7 +62,7 @@ blocks:
         text: |
           Am Schluss steht die Lehre als eigener Satz. Ein solcher Satz spricht über Menschen, nicht über Fuchs und
           Storch, und lässt Einzelheiten wie Suppe oder Krüge weg. Trotzdem passt er zur ganzen Handlung, zum Trick und
-          zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden.
+          zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden. Übrigens braucht nicht jede Fabel zwei Tiere, die miteinander reden: Manchmal steht ein Tier allein vor einem Problem.
   - type: section
     id: uebung
     title: Übung
@@ -78,7 +78,7 @@ blocks:
               category: Lehre
               passages:
                 - Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht
-            - task: Markiere die Aktion des Fuchses und die Reaktion des Storches.
+            - task: "Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt."
               category: Aktion und Reaktion
               share: 0.5
               passages:

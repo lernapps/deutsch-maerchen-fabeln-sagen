@@ -157,4 +157,4 @@ blocks:
             info: Der Kranich antwortet auf die Bitte des Wolfs. Das ist die Reaktion.
         explanation: Erst handelt das eine Tier, dann antwortet das andere. Die Reaktion folgt immer auf die Aktion, das Ergebnis kommt danach.
       - type: text
-        text: Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel und schreibst ihre Lehre selbst auf.
+        text: Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel. Danach schreibst du zu einer zweiten die Lehre selbst.

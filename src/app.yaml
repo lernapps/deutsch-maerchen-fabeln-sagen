@@ -6,10 +6,12 @@ intro: |
   Woran erkennst du ein Märchen? Was macht eine Sage aus, und was lehrt eine Fabel? Hier bekommt jede dieser
   Textarten einen Steckbrief, wie ein Tier im Sachbuch. Du legst Textstellen auf seine Felder, vergleichst Märchen
   und Sage, ordnest die Handlung einer Fabel und findest ihre Lehre. Am Ende wird der Steckbrief zum Bauplan: Du
-  schreibst selbst eine Fabel oder eine Lügengeschichte.
+  erzählst eine Fabel neu und schreibst selbst eine Lügengeschichte.
 languages: [de]
 chapters: [maerchen, sage, fabel, nach-muster-schreiben]
 sources:
+  - title: Sage (Wikipedia), Bezug zu wirklichen Orten, Ereignissen und Personen
+    url: https://de.wikipedia.org/wiki/Sage
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
   - title: Brüder Grimm, Kinder- und Hausmärchen, Ausgabe letzter Hand 1857 (Wikisource)

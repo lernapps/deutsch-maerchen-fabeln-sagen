@@ -6,7 +6,7 @@ scope: |
   Zwei Texte über dasselbe Wesen: die Sage „Das Riesen-Spielzeug“ der Brüder Grimm (Deutsche Sagen, 1816, Nr. 17,
   Rechtschreibung angepasst) und das für diese App geschriebene Märchen „Das Riesenkind“. In beiden trägt ein
   Riesenkind Bauern mit Pflug und Pferden in seiner Schürze nach Hause, und der Vater schickt es zurück. Die Sage nennt
-  echte Orte (die Burg Nideck im Elsass, Haslach, heute Niederhaslach) und nennt mit „Mündlich von einem Förster“ den
+  echte Orte (die Burg Nideck im Elsass, Haslach im Elsass) und nennt mit „Mündlich von einem Förster“ den
   Erzähler, von dem sie stammt; so will sie als wahr gelten. Das Märchen beginnt mit „Es war einmal“, nennt keinen Ort, hat einen Zauberpflug, die Zahl
   drei und die Schlussformel „Und wenn sie nicht gestorben sind …“. Die Kinder markieren die Signale und begründen,
   welcher Text die Sage ist: mit dem echten Ort und mit einem Merkmal des Märchens im anderen Text.
@@ -17,12 +17,12 @@ blocks:
       fast dasselbe, und du sollst sagen, welche ins Sagenbuch eurer Gegend gehört.
   - type: section
     id: einstieg
-    title: Welcher Riese ist echt?
+    title: Welche Geschichte will wahr sein?
     blocks:
       - type: text
         text: |
           Auf dieser Seite liest du zwei Geschichten über ein Riesenkind. In beiden passiert fast dasselbe. Trotzdem ist
-          die eine eine Sage und die andere ein Märchen. Am Ende begründest du, welche welche ist.
+          die eine eine Sage und die andere ein Märchen. Am Ende prüfst du mit dem, was du herausgefunden hast, einen dritten Text.
       - type: true-false
         id: zr-riese
         text: Weil in beiden Texten ein Riese vorkommt, kann man sie daran nicht unterscheiden.
@@ -35,7 +35,7 @@ blocks:
       - type: text
         text: |
           **Text A** haben die Brüder Grimm vor über 200 Jahren aufgeschrieben. Die erste Zeile sagt, wer ihnen die
-          Geschichte erzählt hat. Haslach heißt heute Niederhaslach und liegt im Elsass. Ein paar Wörter sind alt:
+          Geschichte erzählt hat. Haslach ist ein Ort im Elsass. Wer wie hier einen Zeugen nennt, sagt damit: Das habe ich mir nicht ausgedacht. Ein paar Wörter sind alt:
           „bestellt ward“ heißt „bestellt wurde“, „spreitete aus“ heißt „breitete aus“, „droben“ heißt „oben“, „artig“
           heißt hier „niedlich“, „angestiftet“ heißt „angerichtet“, „ich leid’s nicht“ heißt „ich dulde es nicht“, und
           „an den nämlichen Platz“ heißt „an denselben Platz“. Dazu: „jäh“ heißt „steil“, „mein Lebtag“ heißt „in
@@ -98,10 +98,11 @@ blocks:
           text: { file: das-riesen-spielzeug }
           credit: Aufgeschrieben von den Brüdern Grimm, 1816. Die genaue Quelle steht unten auf der Seite.
           tasks:
-            - task: Markiere die beiden Stellen, die echte Orte nennen.
+            - task: Markiere alle drei Stellen, die echte Orte nennen.
               category: Echter Ort
               share: 0.4
               passages:
+                - Im Elsass
                 - auf der Burg Nideck
                 - nach Haslach
             - task: Markiere die Zeile, die sagt, von wem die Brüder Grimm die Geschichte gehört haben.
@@ -113,10 +114,12 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                - { quote: Im Elsass auf der Burg Nideck }
+                - { quote: Im Elsass }
+                - { quote: auf der Burg Nideck }
                 - { quote: kam bis fast nach Haslach }
             - seed: 1
               answer:
+                - { quote: Elsass }
                 - { quote: Burg Nideck }
                 - { quote: Haslach }
           rejected:

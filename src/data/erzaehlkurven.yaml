@@ -58,25 +58,30 @@
       rang: 1
       grund: "Hier endet es, und der Erzähler beteuert, dass alles wahr ist. Das ist der Schluss."
 - id: fabel-kurve
-  titel: Der Fuchs und der Rabe
+  titel: Der Wolf und der Kranich
   abschnitte:
-    - id: fk-ast
-      text: Ein Rabe sitzt mit einem Stück Käse auf einem Ast. Unten steht ein hungriger Fuchs.
+    - id: wk-knochen
+      text: Einem Wolf steckt ein Knochen im Hals.
       zone: einleitung
       rang: 1
-      grund: "Dieser Abschnitt stellt die beiden Tiere und die Lage vor. Das ist die Einleitung."
-    - id: fk-lob
-      text: Der Fuchs lobt den Raben und bittet ihn, zu singen.
+      grund: "Dieser Abschnitt stellt das Tier und seine Not vor. Das ist die Einleitung."
+    - id: wk-bitte
+      text: Der Wolf verspricht dem Kranich eine Belohnung, wenn er den Knochen herauszieht.
       zone: spannungsaufbau
       rang: 1
-      grund: "Mit dem Lob baut sich die Spannung auf: Fällt der Rabe darauf herein?"
-    - id: fk-schnabel
-      text: Der Rabe fühlt sich geschmeichelt und öffnet den Schnabel, um zu singen.
+      grund: "Mit dem Versprechen beginnt die Spannung: Wird der Wolf es halten? Danach wird es noch gefährlicher."
+    - id: wk-hilfe
+      text: Der Kranich steckt seinen Kopf in das Maul des Wolfs und zieht den Knochen heraus.
+      zone: spannungsaufbau
+      rang: 2
+      grund: "Der Kopf im Maul des Wolfs macht es noch spannender. Das geht erst nach dem Versprechen."
+    - id: wk-lohn
+      text: "Der Kranich will seinen Lohn, doch der Wolf lacht: „Sei froh, dass dein Kopf noch dran ist!“"
       zone: hoehepunkt
       rang: 1
-      grund: "Hier entscheidet sich alles: Der Rabe fällt auf das Lob herein. Die Pointe der Fabel ist ihr Höhepunkt."
-    - id: fk-spott
-      text: "Der Käse fällt herunter. Der Fuchs schnappt ihn und sagt: „Schöne Federn hast du, aber wenig Verstand.“"
+      grund: "Hier kommt die Überraschung, auf die alles hinausläuft: Es gibt keinen Lohn. Das ist der Höhepunkt, die Pointe."
+    - id: wk-fort
+      text: Der Kranich fliegt ohne Lohn davon.
       zone: schluss
       rang: 1
-      grund: "Danach ist alles entschieden. Der Fuchs spricht nur noch aus, was geschehen ist. Das ist der Schluss."
+      grund: "Jetzt ist alles entschieden. Das ist der Schluss."
