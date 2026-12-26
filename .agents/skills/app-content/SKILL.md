@@ -120,7 +120,7 @@ Aufgabe für Startwert 1: Nach jeder Änderung am Vorrat neu berechnen (Lösung 
   der Karte ändern als ein zweites Feld zulassen.
 - **Schreiben:** `Erzaehlkurve` (`legen`, `planen`, Daten `src/data/erzaehlkurven.yaml` und `erzaehlplaene.yaml`;
   in `planen` stehen die Stichworte in der Reihenfolge der Geschichte, ein Plan, der rückwärts läuft, gilt nicht und
-  bekommt `falschPlanFolge`), `Schreibfahrplan`
+  bekommt `falschPlanFolge`; ab vier Stichworten müssen alle vier Teile der Kurve belegt sein), `Schreibfahrplan`
   (`anzeigen`, `zuordnen`, Daten `src/data/schreibformen.yaml`), `open-task` mit 2–5 Punkten aus dem Steckbrief, jeder
   mit `source` auf die Seite des Merkmals.
 - Rückmeldung sagt immer, warum, verrät aber die Lösung nicht (Regel im README der Konzepte): Sie nennt die gewählte

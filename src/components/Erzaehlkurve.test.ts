@@ -95,7 +95,7 @@ test("legen: Steigerung in falscher Reihenfolge wird erkannt, erlaubte zweite Fo
   expect(check(t2, undefined)).toBe(false);
 });
 
-test("planen: jedes Wort liegt, genau ein Höhepunkt, Einleitung und Schluss belegt", () => {
+test("planen: jedes Wort liegt, genau ein Höhepunkt, Einleitung, Spannungsaufbau und Schluss belegt", () => {
   for (let seed = 1; seed <= 50; seed++) {
     const task = generate(seed, planen);
     expect(check(task, solution(task))).toBe(true);
@@ -110,6 +110,12 @@ test("planen: jedes Wort liegt, genau ein Höhepunkt, Einleitung und Schluss bel
   expect(check(task, ohneSchluss)).toBe(false);
   expect(reason(task, ohneSchluss, planen)).toBe("Schluss ist leer. Wie endet die Geschichte?");
   expect(describe(task, planen, "de").task).toContain("Plane eine Lügengeschichte.");
+  const ohneAufbau = {
+    zonen: { Riesenkürbis: "einleitung", Sturm: "einleitung", Mond: "hoehepunkt", Leiter: "schluss" },
+    folge: [],
+  };
+  expect(check(task, ohneAufbau)).toBe(false);
+  expect(reason(task, ohneAufbau, planen)).toBe("Spannungsaufbau ist leer. Wird das Problem größer?");
 });
 
 test("planen: ein Plan, der rückwärts läuft, gilt nicht", () => {
