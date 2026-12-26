@@ -53,13 +53,13 @@ als nur die Geschichte nachzuerzählen.
 
 ### Die Fabel
 
-Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre.
+Lies die Fabel und achte darauf, was der Fuchs tut und was ihm deshalb passiert. Wenn du willst, markierst du darin die Stufen der Handlungstreppe und die Lehre. Diese Fabel hat zwei Runden: Erst legt der Fuchs den Storch herein, dann der Storch den Fuchs.
 
 Interaktiv: Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.
 
 Am Schluss steht die Lehre als eigener Satz. Ein solcher Satz spricht über Menschen, nicht über Fuchs und
 Storch, und lässt Einzelheiten wie Suppe oder Krüge weg. Trotzdem passt er zur ganzen Handlung, zum Trick und
-zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden.
+zur Antwort darauf. Deshalb kann man ihn auch auf ganz andere Lagen anwenden. Übrigens braucht nicht jede Fabel zwei Tiere, die miteinander reden: Manchmal steht ein Tier allein vor einem Problem.
 
 ### Übung
 
@@ -82,7 +82,7 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
   - ✗ Der Fuchs merkt den Fehler und holt einen tiefen Napf. – Das wäre freundlich. Aber in Fabeln ist der Fuchs listig, nicht freundlich.
   - ✓ Der Storch bekommt mit seinem langen Schnabel kaum etwas ab. – Mit einem langen, spitzen Schnabel kann man von einem flachen Teller nicht schlürfen. Der Fuchs weiß das.
 - Lösung: Der Storch bekommt mit seinem langen Schnabel kaum etwas ab.
-- Erklärung: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende die Lehre selbst auf.
+- Erklärung: Lies die ganze Fabel und finde heraus, wie der Storch antwortet. Auf dieser Seite schreibst du am Ende zu einer zweiten Fabel die Lehre selbst.
 - Link: [../?via=tutor#dl-teller](../?via=tutor#dl-teller)
 
 ### Aufgabe dl-markieren
@@ -96,7 +96,7 @@ Du kannst jetzt die Merkmale einer Fabel nennen und ihre Lehre in eigenen Worten
 - Link zu Nummer n: `../?dl-markieren=n&via=tutor#dl-markieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Markiere den Satz, in dem die Lehre steht. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 12: „Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht.“
-  - Nr. 2: Markiere die Aktion des Fuchses und die Reaktion des Storches. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 1–2: „Er stellte zwei flache Teller mit Suppe auf den Tisch.“ - Z. 6–7: „Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch.“
+  - Nr. 2: Markiere, womit der Fuchs den Storch hereinlegt und womit der Storch es ihm heimzahlt: die beiden Stellen, an denen das Essen auf den Tisch kommt. Der Fuchs lud einmal den Storch zum Essen ein. Er stellte zwei flache Teller mit Suppe auf den Tisch. „Lass es dir schmecken!“, sagte der Fuchs und schleckte seinen Teller leer. Der Storch aber tippte mit seinem langen Schnabel nur auf den Teller und bekam keinen Tropfen. Hungrig ging er nach Hause. Ein paar Tage später lud der Storch den Fuchs ein. Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch. Darin lag duftendes Fleisch. Der Storch steckte seinen Schnabel in den Krug und aß sich satt. Der Fuchs aber kam mit seiner Schnauze nicht hinein und konnte nur am Rand lecken. „Warum ärgerst du dich?“, fragte der Storch. „Ich habe dich nur so bewirtet, wie du mich bewirtet hast.“ Wer andere hereinlegt, muss damit rechnen, dass es ihm genauso ergeht. → Lösung: - Z. 1–2: „Er stellte zwei flache Teller mit Suppe auf den Tisch.“ - Z. 6–7: „Er stellte zwei Krüge mit einem langen, engen Hals auf den Tisch.“
 
 ### Aufgabe dl-falsche-lehre
 

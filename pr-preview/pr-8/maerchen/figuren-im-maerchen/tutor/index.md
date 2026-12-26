@@ -73,7 +73,8 @@ altes Männlein. Gut und Böse bleiben klar getrennt, und am Ende wird das Gute 
 Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
 (Was kann man sehen oder hören?), **Eigenschaften** (Wie ist die Figur?), **Wünsche** (Was will, hofft oder fürchtet sie?)
 und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
-erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig.
+erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig. Weißt du das, weißt
+du beim Vorlesen auch, wie die Figur klingen soll.
 
 ### Übung
 

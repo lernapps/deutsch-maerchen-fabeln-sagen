@@ -62,7 +62,8 @@ Diese Fassung ist fast 170 Jahre alt. Ein paar Wörter klingen deshalb alt: „f
 durch den Brei frei zu essen. Hirse ist ein Getreide, aus dem man Brei kocht.
 
 Achte beim Lesen auch darauf, was fehlt. Nicht jedes Märchen erfüllt alle fünf Felder, und nicht jedes hat
-alle drei Rollen. Ein Märchen bleibt es, wenn mehrere deutliche Merkmale da sind.
+alle drei Rollen. Ein Märchen bleibt es, wenn mehrere deutliche Merkmale da sind. Wiederholen kann sich auch
+etwas, das dabei Schritt für Schritt größer wird.
 
 Interaktiv: Es war einmal ein armes frommes Mädchen, das lebte mit seiner Mutter allein, und sie hatten nichts mehr zu essen. Da ging das Kind hinaus in den Wald, und begegnete ihm da eine alte Frau, die wusste seinen Jammer schon und schenkte ihm ein Töpfchen, zu dem sollt es sagen: „Töpfchen, koche“, so kochte es guten süßen Hirsenbrei, und wenn es sagte: „Töpfchen, steh“, so hörte es wieder auf zu kochen. Das Mädchen brachte den Topf seiner Mutter heim, und nun waren sie ihrer Armut und ihres Hungers ledig und aßen süßen Brei, sooft sie wollten. Auf eine Zeit war das Mädchen ausgegangen, da sprach die Mutter: „Töpfchen, koche“, da kocht es, und sie isst sich satt; nun will sie, dass das Töpfchen wieder aufhören soll, aber sie weiß das Wort nicht. Also kocht es fort, und der Brei steigt über den Rand hinaus und kocht immer zu, die Küche und das ganze Haus voll, und das zweite Haus und dann die Straße, als wollt’s die ganze Welt satt machen, und ist die größte Not, und kein Mensch weiß sich da zu helfen. Endlich, wie nur noch ein einziges Haus übrig ist, da kommt das Kind heim und spricht nur: „Töpfchen, steh“, da steht es und hört auf zu kochen; und wer wieder in die Stadt wollte, der musste sich durchessen.
 
@@ -154,7 +155,7 @@ Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jed
 
 ### Aufgabe ml-zeigen
 
-- Aufgabe: Jonas schreibt dir diese Nachricht (ausgedacht). Antworte ihm in vier bis fünf Sätzen. Nenne Stellen aus „Der süße Brei“ (Brüder Grimm, Ausgabe 1857) mit Zeile.
+- Aufgabe: Jonas schreibt dir diese Nachricht (ausgedacht). Antworte ihm in vier bis fünf Sätzen. Zeig ihm Anfang, Wunderbares und Ort an Stellen aus „Der süße Brei“ (Brüder Grimm, Ausgabe 1857) mit Zeile.
 - Material:
   - **Jonas:** „Der süße Brei ist gar kein Märchen! Da kommt keine Hexe vor, niemand heiratet, und die Zahl Drei fehlt auch.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren

@@ -84,7 +84,7 @@ Nicht jede Fabel passt genau auf vier Stufen. Lies diese Fabel. Ihre Lehre finde
 
 - Aufgabe `ht-reaktion` (unten)
 
-Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel und schreibst ihre Lehre selbst auf.
+Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. Auf der nächsten Seite liest du eine ganze Fabel. Danach schreibst du zu einer zweiten die Lehre selbst.
 
 ### Aufgabe ht-ordnen-wolf
 

@@ -85,7 +85,7 @@ Welche Eigenschaft zeigt das Tier? Lies, was es tut, und wähle das passende Wor
 
 - Aufgabe `sf-wolf` (unten)
 
-Jetzt kennst du die Tiere der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.
+Jetzt kennst du den Steckbrief der Fabel. Auf der nächsten Seite ordnest du die Handlung einer Fabel als Treppe und findest heraus, welche Lehre aus ihr folgt.
 
 ### Aufgabe sf-schnecke
 

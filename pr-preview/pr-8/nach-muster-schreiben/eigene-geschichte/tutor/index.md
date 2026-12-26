@@ -53,7 +53,7 @@ Jetzt bist du an Station 2: Der Steckbrief wird zu deinem Bauplan.
 
 Interaktiv: Auftrag: Die Schülerzeitung sucht die unglaublichste Ausrede fürs Zuspätkommen. Adressat: die Leserinnen und Leser der Schülerzeitung. Schreibform: Lügengeschichte. 1. Ziel und Adressat: Für wen schreibe ich, und wozu? 2. Plan (du bist hier): Welche Ideen brauche ich, und in welcher Reihenfolge? Dein Plan: der Steckbrief weiter unten. 3. Schreiben: Wie sage ich meinen Plan in Sätzen? 4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Passt jedes Feld des Steckbriefs? Hat die Geschichte einen Höhepunkt? Steigern sich die Übertreibungen?
 
-Welcher Schritt gehört an welche Station? Tippe eine Karte an und dann eine Station, oder drück die Ziffer 1 bis 4.
+Adressat heißt: die Leute, für die du schreibst. Die Karten unten passen zu beiden Mustern, mal zur Fabel, mal zur Lügengeschichte. Welcher Schritt gehört an welche Station? Tippe eine Karte an und dann eine Station, oder drück die Ziffer 1 bis 4.
 
 - Aufgabe `eg-zuordnen` (unten)
 
@@ -65,13 +65,15 @@ klein nach groß, so weißt du, was am Höhepunkt passiert.
 
 Interaktiv: **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
 
-### Schreiben und überarbeiten
+### Prüfen, dann selbst schreiben
 
-- Aufgabe `eg-text` (unten)
+Prüf zuerst zwei Entwürfe von anderen. Danach schreibst du deinen eigenen.
 
 - Aufgabe `eg-pruefen` (unten)
 
 - Aufgabe `eg-ueberarbeiten` (unten)
+
+- Aufgabe `eg-text` (unten)
 
 Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und selbst nach einem Muster schreiben. Die vier Steckbriefe bleiben dein Werkzeug, auch für spätere Geschichten.
 
@@ -136,29 +138,16 @@ Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und se
   - Nr. 49: An welche Station des Schreibfahrplans gehört jede Karte? Anlass: Du liest im Kindergarten eine Geschichte vor, aus der man etwas lernen kann. Adressat: Kinder im Kindergarten Schreibform: Fabel - „Ich lasse die Tiere in wörtlicher Rede miteinander sprechen.“ - „Ich überlege, warum ich die Fabel schreibe: zum Vorlesen oder für ein Buch.“ - „Ich notiere in Stichworten: Ausgangslage – Aktion – Reaktion – Ergebnis.“ - „Ich streiche Sätze, die nichts zur Handlung beitragen.“ - „Ich lese meinen Text noch einmal: Passt die Lehre zur Handlung?“ → Lösung: - „Ich lasse die Tiere in wörtlicher Rede miteinander sprechen.“ → 3 Schreiben - „Ich überlege, warum ich die Fabel schreibe: zum Vorlesen oder für ein Buch.“ → 1 Ziel und Adressat - „Ich notiere in Stichworten: Ausgangslage – Aktion – Reaktion – Ergebnis.“ → 2 Plan - „Ich streiche Sätze, die nichts zur Handlung beitragen.“ → 4 Überarbeiten - „Ich lese meinen Text noch einmal: Passt die Lehre zur Handlung?“ → 4 Überarbeiten
 - Hier stehen die Nummern 1 bis 49 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe eg-text
-
-- Aufgabe: Du kamst heute zu spät in die Schule. Schreib für die Schülerzeitung die unglaublichste Ausrede dafür, in sieben bis zehn Sätzen. Dein erster Satz ist: „Mein Wecker klingelte heute wie immer um halb sieben.“ Plane vorher in Stichworten.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Nach dem Wecker kommt noch mindestens ein ganz alltäglicher Satz, den man mir glauben kann, etwa über Frühstück oder Schulweg. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
-  - P2 (Inhalt) Auf meinem Weg passieren mindestens drei unwahrscheinliche Dinge, und jedes ist größer als das davor. Quelle: [/nach-muster-schreiben/luegengeschichte/#uebung](../../../nach-muster-schreiben/luegengeschichte/#uebung)
-  - P3 (Inhalt) Am Höhepunkt geschieht etwas völlig Unmögliches, und am Ende bin ich trotzdem in der Schule, nur zu spät. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
-  - P4 (Inhalt) Ich beteuere, dass alles wahr ist, zum Beispiel mit einem Beweis oder einem Zeugen. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
-- Musterantwort: Mein Wecker klingelte heute wie immer um halb sieben. Ich aß ein Brot mit Käse und ging los. An der Ecke schnappte sich eine Gans mein Pausenbrot. Als ich sie verfolgte, standen plötzlich hundert Gänse auf der Kreuzung und ließen niemanden durch. Dann hoben sie mich an der Jacke hoch und flogen mit mir dreimal um die Erde. Erst über dem Schulhof ließen sie los, und ich landete genau im Fahrradständer, als es längst geklingelt hatte. Wenn Sie mir nicht glauben: In meiner Jackentasche steckt noch eine Feder!
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eg-text](../?via=tutor#eg-text)
-
 ### Aufgabe eg-pruefen
 
-- Aufgabe: Lea hat eine Lügengeschichte geschrieben. Sie beginnt: „Gestern flog ich auf einem Drachen zum Mond.“ Welche Frage der Checkliste zeigt ihr, was sie verbessern sollte?
+- Aufgabe: Lea hat geschrieben: „Gestern flog ich auf einem Drachen zum Mond. Dort aß ich ein Brot. Auf dem Heimweg sah ich eine große Pfütze. Ehrenwort!“ Was sollte sie zuerst ändern?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Folgt die Lehre aus der Handlung? Sonst fehlt der Sinn. – Diese Frage gilt für die Fabel. Eine Lügengeschichte braucht keine Lehre.
-  - ✓ Passt jedes Feld des Steckbriefs? Der Anfang klingt unglaubwürdig. – Eine Lügengeschichte beginnt alltäglich. Mit dem Flug zum Mond ist das Unmögliche schon am Anfang verbraucht.
-  - ✗ Keine, denn der Anfang ist schön spannend und lustig. – Spannend ja, aber danach kann es nicht mehr steigen. Die größte Übertreibung gehört an den Höhepunkt.
-- Lösung: Passt jedes Feld des Steckbriefs? Der Anfang klingt unglaubwürdig.
-- Erklärung: Mit der Checkliste prüfst du Feld für Feld. Hier fehlt der glaubwürdige Anfang aus dem Steckbrief.
+  - ✗ Sie sollte am Ende eine Lehre für die Leser dazuschreiben. – Eine Lehre gehört zur Fabel. Eine Lügengeschichte braucht keine.
+  - ✓ Sie sollte alltäglich anfangen, damit es sich noch steigern kann. – Nach dem Flug zum Mond kann nichts Größeres mehr kommen. Brot und Pfütze sind viel kleiner.
+  - ✗ Sie sollte das „Ehrenwort“ streichen, denn es ist gelogen. – Gerade die Beteuerung gehört zur Lügengeschichte.
+- Lösung: Sie sollte alltäglich anfangen, damit es sich noch steigern kann.
+- Erklärung: Die größte Übertreibung gehört an den Höhepunkt, nicht an den Anfang.
 - Link: [../?via=tutor#eg-pruefen](../?via=tutor#eg-pruefen)
 
 ### Aufgabe eg-ueberarbeiten
@@ -172,3 +161,17 @@ Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und se
 - Lösung: Folgt die Lehre aus der Handlung?
 - Erklärung: Eine passende Lehre wäre: „Wer anderen hilft, dem wird auch geholfen.“ An Station 4 prüfst du jede Frage der Checkliste.
 - Link: [../?via=tutor#eg-ueberarbeiten](../?via=tutor#eg-ueberarbeiten)
+
+### Aufgabe eg-text
+
+- Aufgabe: Du kamst heute zu spät in die Schule. Schreib für die Schülerzeitung die unglaublichste Ausrede dafür, in sieben bis zehn Sätzen mit mindestens drei Übertreibungen, die sich steigern. Dein erster Satz ist: „Mein Wecker klingelte heute wie immer um halb sieben.“ Plane vorher in Stichworten.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Nach dem Wecker kommt noch mindestens ein ganz alltäglicher Satz, den man mir glauben kann, etwa über Frühstück oder Schulweg. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
+  - P2 (Inhalt) Auf meinem Weg passieren mindestens drei unwahrscheinliche Dinge, und jedes ist größer als das davor. Quelle: [/nach-muster-schreiben/luegengeschichte/#uebung](../../../nach-muster-schreiben/luegengeschichte/#uebung)
+  - P3 (Inhalt) Am Höhepunkt geschieht etwas völlig Unmögliches, und am Ende bin ich trotzdem in der Schule, nur zu spät. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
+  - P4 (Inhalt) Ich beteuere, dass alles wahr ist, zum Beispiel mit einem Beweis oder einem Zeugen. Quelle: [/nach-muster-schreiben/luegengeschichte/#steckbrief](../../../nach-muster-schreiben/luegengeschichte/#steckbrief)
+  - P5 (Form) Ich habe sieben bis zehn Sätze geschrieben und mit dem vorgegebenen Satz begonnen.
+- Musterantwort: Mein Wecker klingelte heute wie immer um halb sieben. Ich aß ein Brot mit Käse und ging los. An der Ecke schnappte sich eine Gans mein Pausenbrot. Als ich sie verfolgte, standen plötzlich hundert Gänse auf der Kreuzung und ließen niemanden durch. Dann hoben sie mich an der Jacke hoch und flogen mit mir dreimal um die Erde. Erst über dem Schulhof ließen sie los, und ich landete genau im Fahrradständer, als es längst geklingelt hatte. Wenn ihr mir nicht glaubt: In meiner Jackentasche steckt noch eine Feder!
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eg-text](../?via=tutor#eg-text)

@@ -176,10 +176,10 @@ Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust 
 
 ### Aufgabe sm-echter-ort
 
-- Aufgabe: Im Märchen „Die Bremer Stadtmusikanten“ kommt die echte Stadt Bremen vor. Trotzdem ist es ein Märchen.
+- Aufgabe: Lia sagt: „Bremen gibt es wirklich. Also sind die ‚Bremer Stadtmusikanten‘ eine Sage.“ Hat Lia recht?
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Andere Felder zeigen es trotzdem: Esel, Hund, Katze und Hahn sprechen wie Menschen. Ein Merkmal allein entscheidet nicht.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Esel, Hund, Katze und Hahn sprechen wie Menschen, und die Geschichte will nicht wahr sein. Ein Merkmal allein entscheidet nicht.
 - Link: [../?via=tutor#sm-echter-ort](../?via=tutor#sm-echter-ort)
 
 ### Aufgabe sm-zahlen
