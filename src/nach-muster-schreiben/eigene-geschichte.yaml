@@ -119,7 +119,7 @@ blocks:
         nojs: |
           **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
       - type: text
-        text: "Zum Üben planst du erst einmal mit vorgegebenen Stichworten. Die App prüft, ob Einleitung, Höhepunkt und Schluss belegt sind und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan mit dem Beispielplan unter „Lösung“."
+        text: "Zum Üben planst du erst einmal mit vorgegebenen Stichworten. Die App prüft, ob jeder Teil der Kurve belegt ist, ob genau ein Stichwort am Höhepunkt liegt und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan mit dem Beispielplan unter „Lösung“."
       - type: vue-component
         id: va-planen
         component: Erzaehlkurve

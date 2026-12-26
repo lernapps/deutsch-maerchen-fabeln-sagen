@@ -44,6 +44,10 @@ Die Kinder verstehen auf jeder Seite, wozu sie das lernen und wie die Teile zusa
 
 **Quellen:** Keine neuen Tatsachen. Neue Texte sind ausgedacht und als solche gekennzeichnet; die neue Fabel „Die Krähe und der Krug“ ist eine eigene Nacherzählung nach Äsop. Die Orte in neuen Texten kommen schon in der App vor (Bingen am Rhein).
 
+**Nachzug** (Branch `ueberarbeitung-nachzug`, nach dem Merge von PR #8): „Das Riesen-Spielzeug“ Wort für Wort mit
+Wikisource (Band 1, 1816, S. 24–25) verglichen: nur Rechtschreibung und Zeichensetzung weichen ab, nichts zu ändern.
+Der Plan-Modus der Erzählkurve verlangt ab vier Stichworten auch den Spannungsaufbau (Test ergänzt).
+
 **Offen:** PR #3 (claude/sprachpruefung, Sprachglättung an 11 Dateien in `src/`) ist offen und wird nach dem Umbau nicht mehr sauber mergen.
 
 ## Explore
@@ -165,20 +169,22 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist (Creator, weitergegeben vom Orchestrator)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Den Katalogeintrag pflegen Mensch und Orchestrator.) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main: Der Plan geht mit dem Nachzug-PR.) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Den Katalogeintrag pflegen Mensch und Orchestrator.) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: PR #8 ist gemergt (Orchestrator).
+- [x] (skipped: Kein Push auf main.) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -186,15 +192,18 @@ page, which a link. -->
 
 ### Phases reached
 
-Code abgeschlossen, Commit bis zum Vorschau-PR. Checkpoints Recherche und Plan bestätigt. Veröffentlichen und Merge
-liegen beim Orchestrator.
+Commit. Checkpoints Recherche, Plan und Veröffentlichen bestätigt. PR #8 ist gemergt, die Seite ist online; ein
+kleiner Nachzug folgt als zweiter PR.
 
 ### Creator turns after the plan
 
-Keine vom Creator. Vom Orchestrator: Freigabe (zweimal) und ein „Weiter“ nach dem Nutzungslimit.
+Keine direkten. Über den Orchestrator: Freigabe (zweimal), „Weiter“ nach dem Nutzungslimit, Merge mit Auftrag für den
+Nachzug.
 
 ### Where I had to guess
 
-- Offen gelassene „Kann“-Befunde der letzten Prüfung: im PR mit Grund aufgeführt.
+- Offen gelassene „Kann“-Befunde der letzten Prüfung: in PR #8 mit Grund aufgeführt.
 - Die neue Sage-Aufgabe nennt einen echten Ort und ist deshalb als ausgedacht gekennzeichnet.
 - Der Vitest-Zwischenspeicher wurde erst vor den letzten Prüfläufen geleert, nicht vor jedem.
+- Leerer Spannungsaufbau: in der ersten Runde als Absicht der Komponente stehen gelassen, im Nachzug abgelehnt, ab
+  vier Stichworten wie Einleitung und Schluss.

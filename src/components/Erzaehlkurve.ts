@@ -7,8 +7,8 @@
 // - legen (Kern): drei bis acht Abschnitte einer Geschichte, gemischt. Antwort: je Abschnitt die Zone, dazu die
 //   Reihenfolge im Spannungsaufbau ({ zonen, folge }). Richtig, wenn jede Zone stimmt und die Folge eine erlaubte ist.
 // - planen (Kern): Stichworte statt Abschnitten. Antwort: je Stichwort die Zone. Richtig, wenn jedes Stichwort liegt
-//   und genau eines am Höhepunkt; Einleitung und Schluss müssen belegt sein, wenn es mindestens vier Stichworte sind
-//   (offener Punkt 2 der Beschreibung, hier so entschieden). Dazu läuft der Plan nicht rückwärts: Die Stichworte
+//   und genau eines am Höhepunkt; Einleitung, Spannungsaufbau und Schluss müssen belegt sein, wenn es mindestens vier
+//   Stichworte sind (offener Punkt 2 der Beschreibung, hier so entschieden). Dazu läuft der Plan nicht rückwärts: Die Stichworte
 //   stehen in den Daten in der Reihenfolge der Geschichte, und kein Stichwort liegt in einer früheren Zone oder im
 //   Spannungsaufbau vor einem, das in den Daten vor ihm steht (Fable-Prüfung, Fund 12; Erweiterung über K-07 hinaus).
 // Nicht gebaut: der Modus pruefen (in der Beschreibung offen) und die Kurve nach der Antwort des Kindes (E11).
@@ -164,7 +164,8 @@ export function planFehler(
   if (task.karten.some((w) => !ZONEN.includes(answer.zonen[w] as ZoneId))) return { art: "leer", zone: "einleitung" };
   if (belegt("hoehepunkt") !== 1) return { art: "hoehepunkt" };
   if (task.karten.length >= 4)
-    for (const zone of ["einleitung", "schluss"] as const) if (belegt(zone) === 0) return { art: "leer", zone };
+    for (const zone of ["einleitung", "spannungsaufbau", "schluss"] as const)
+      if (belegt(zone) === 0) return { art: "leer", zone };
   // die Reihenfolge der Geschichte: Zone und Platz im Spannungsaufbau dürfen nicht rückwärts laufen
   const soll = task.folgen[0] ?? [];
   const folge = Array.isArray(answer.folge) ? answer.folge : [];
@@ -291,7 +292,7 @@ export const about = {
   task: "Erzählkurve: Einleitung, Spannungsaufbau, Höhepunkt und Schluss liegen als Kurve da. Das Kind legt Abschnitte einer Geschichte (oder Stichworte für einen eigenen Plan) in die Zonen und ordnet den Spannungsaufbau mit „hoch“ und „runter“. Dann drückt es „Prüfen“.",
   answer: "Je Abschnitt oder Stichwort die Zone, dazu die Reihenfolge im Spannungsaufbau.",
   correct:
-    "Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung und Schluss belegt (ab vier Stichworten).",
+    "Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung, Spannungsaufbau und Schluss belegt (ab vier Stichworten).",
   mistakes: [
     "Ein Abschnitt, der die Spannung schon löst, in den Spannungsaufbau oder an den Höhepunkt gelegt.",
     "Die Steigerungen in falscher Reihenfolge: Die größte Übertreibung steht vor einer kleineren.",
