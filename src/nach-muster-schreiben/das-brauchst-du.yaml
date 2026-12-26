@@ -8,6 +8,9 @@ scope: |
 blocks:
   - type: text
     text: |
+      Bald schreibst du selbst eine Geschichte, über die andere lachen oder nachdenken sollen. Dafür muss sie spannend
+      gebaut sein, sonst hört niemand bis zum Ende zu.
+
       Kannst du das schon? **Aufbau einer Erzählung:** Ich kann eine Erzählung mit Einleitung, Hauptteil mit Höhepunkt
       und Schluss aufbauen.
 
@@ -31,3 +34,5 @@ blocks:
         info: Die Spannung steigt im Hauptteil bis zum Höhepunkt. Danach endet die Geschichte im Schluss.
     right: Genau. Diesen Aufbau nutzt du gleich für die Lügengeschichte.
     wrong: Denk an die Kurve, flach, steigend, oben, fallend. Der Höhepunkt ist der höchste Punkt.
+  - type: text
+    text: Das war die Wiederholung. Auf der nächsten Seite lernst du die Lügengeschichte kennen.

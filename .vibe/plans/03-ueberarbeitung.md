@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -34,6 +34,7 @@ Die Kinder verstehen auf jeder Seite, wozu sie das lernen und wie die Teile zusa
 - Branch `ueberarbeitung` statt `increment/03-…`, PR nach `main`: Auftrag des Orchestrators.
 - Die Checkpoints beantwortet der Orchestrator an Stelle des Creators; den Merge macht er.
 - Keine neuen Kompetenzen, Seiten oder Komponenten: Umbau nach Nachtrag 7 im Bestand.
+- `scope` bleibt auf jeder Seite: Die App hat offene Aufgaben.
 
 ## Notes
 
@@ -66,8 +67,9 @@ Die Kinder verstehen auf jeder Seite, wozu sie das lernen und wie die Teile zusa
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Keine neue Art von Inhalt: Umbau in bestehenden Mustern.) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Ja zu Recherche und Plan. Weiter bis „Fertig“ ohne Zwischenstopp, mit den Übernahmen aus PR #3.
 
 ### Answers
 
@@ -82,16 +84,17 @@ Die Kinder verstehen auf jeder Seite, wozu sie das lernen und wie die Teile zusa
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] (skipped: Keine neuen Kompetenzen und damit keine neuen Slices je Kompetenz: Umbau der bestehenden Seiten.) Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente und keine neue interaktive Übung.) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Ja zu Recherche und Plan. Weiter bis „Fertig“ ohne Zwischenstopp, mit den Übernahmen aus PR #3.
 
 ### Content method
 
@@ -128,15 +131,16 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Der Orchestrator verlangt den Branch ueberarbeitung; er ist von main abgezweigt und der Plan committet.) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [x] Die 14 Seiten nach Nachtrag 7 umbauen, mit den Übernahmen aus PR #3 (ich selbst, kein Sub-Agent: gemeinsame Daten und durchgehender roter Faden).
+<!-- tasks: slices (1 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.

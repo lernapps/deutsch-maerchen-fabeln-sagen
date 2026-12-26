@@ -11,23 +11,31 @@ scope: |
   Fabel: zwei Tiere mit Eigenschaften, kaum Ort und Zeit, Ausgangslage, Aktion, Reaktion, Ergebnis, eine Lehre am Ende.
   Bei der Lügengeschichte: Ich-Erzähler, glaubwürdiger Anfang, steigende Übertreibungen bis zu etwas ganz Unmöglichem,
   Beteuerung der Wahrheit.
+  Die Schreibaufgabe der Seite ist eine Lügengeschichte: die unglaublichste Ausrede fürs Zuspätkommen in der
+  Schülerzeitung, sieben bis zehn Sätze, erster Satz „Mein Wecker klingelte heute wie immer um halb sieben.“ Gut ist
+  sie, wenn nach dem Anfang noch Alltägliches kommt, mindestens drei Übertreibungen sich steigern, der Höhepunkt ganz
+  unmöglich ist, die Erzählerin oder der Erzähler trotzdem zu spät ankommt und alles als wahr beteuert.
 blocks:
+  - type: text
+    text: |
+      Die Muster kennst du, jetzt schreibst du selbst. Die Schülerzeitung sucht die unglaublichste Ausrede fürs
+      Zuspätkommen, und alle sollen lachen. Das gelingt eher, wenn du zuerst planst, statt gleich loszuschreiben.
   - type: section
     id: einstieg
     title: Dein Fahrplan
     blocks:
       - type: text
         text: |
-          Schreiben ist wie eine Fahrt mit vier Haltestellen. Auf dieser Seite fährst du sie ab und schreibst am Ende
-          deine eigene Fabel oder Lügengeschichte. Du bist jetzt an Station 2: Der Steckbrief wird zu deinem Bauplan.
+          Schreiben ist wie eine Fahrt mit vier Haltestellen. Den Anlass und die Leser kennst du schon, das war Station 1.
+          Jetzt bist du an Station 2: Der Steckbrief wird zu deinem Bauplan.
       - type: vue-component
         id: eg-fahrplan
         component: SchreibfahrplanAnzeige
         props:
           auftrag:
-            anlass: Die Klasse sammelt eigene Geschichten für ein Buch.
-            adressat: deine Mitschülerinnen und Mitschüler
-            schreibform: Fabel oder Lügengeschichte
+            anlass: Die Schülerzeitung sucht die unglaublichste Ausrede fürs Zuspätkommen.
+            adressat: die Leserinnen und Leser der Schülerzeitung
+            schreibform: Lügengeschichte
           texte:
             anlass: Anlass
             adressat: Adressat
@@ -43,15 +51,14 @@ blocks:
           checkliste:
             - Passt jedes Feld des Steckbriefs?
             - Hat die Geschichte einen Höhepunkt?
-            - Folgt die Lehre aus der Handlung (Fabel)?
-            - Steigern sich die Übertreibungen (Lügengeschichte)?
+            - Steigern sich die Übertreibungen?
         nojs: |
-          Auftrag: Die Klasse sammelt eigene Geschichten für ein Buch. Adressat: deine Mitschülerinnen und Mitschüler. Schreibform: Fabel oder Lügengeschichte.
+          Auftrag: Die Schülerzeitung sucht die unglaublichste Ausrede fürs Zuspätkommen. Adressat: die Leserinnen und Leser der Schülerzeitung. Schreibform: Lügengeschichte.
 
           1. Ziel und Adressat: Für wen schreibe ich, und wozu?
           2. Plan (du bist hier): Welche Ideen brauche ich, und in welcher Reihenfolge? Dein Plan: der Steckbrief weiter unten.
           3. Schreiben: Wie sage ich meinen Plan in Sätzen?
-          4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Passt jedes Feld des Steckbriefs? Hat die Geschichte einen Höhepunkt? Folgt die Lehre aus der Handlung (Fabel)? Steigern sich die Übertreibungen (Lügengeschichte)?
+          4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Passt jedes Feld des Steckbriefs? Hat die Geschichte einen Höhepunkt? Steigern sich die Übertreibungen?
       - type: text
         text: "Welcher Schritt gehört an welche Station? Tippe eine Karte an und dann eine Station, oder drück die Ziffer 1 bis 4."
       - type: vue-component
@@ -100,68 +107,39 @@ blocks:
     blocks:
       - type: text
         text: |
-          Wähle: Fabel oder Lügengeschichte? Dann beantwortest du jede Frage ihres Steckbriefs mit einer eigenen Idee.
-          Schreib deine Ideen auf, in der App oder auf ein Blatt.
+          Für deine Ausrede ist der Steckbrief der Lügengeschichte der Bauplan. Zu jeder seiner vier Fragen brauchst du
+          eine eigene Idee. Notiere sie in Stichworten, bevor du schreibst. Die Übertreibungen ordnest du gleich von
+          klein nach groß, so weißt du, was am Höhepunkt passiert.
       - type: vue-component
         id: eg-steckbriefe
         component: SteckbriefAnzeige
         props:
           gattungen: { data: steckbriefe }
-          gattung: fabel,luegengeschichte
+          gattung: luegengeschichte
         nojs: |
-          **Fabel:** Wer handelt? Tiere, die wie Menschen handeln, jedes mit einer Eigenschaft. Wann und wo? Kaum Ort und Zeit. Wie läuft die Handlung ab? Kurz, mit Rede und Gegenrede: Ausgangslage, Aktion, Reaktion, Ergebnis. Was lehrt die Geschichte? Eine Lehre für Menschen, oft am Ende.
-
           **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
-      - type: open-task
-        id: eg-plan
-        task: Schreib deinen Bauplan auf. Beantworte jede Frage des Steckbriefs deiner Textart mit einer eigenen Idee, in Stichworten.
-        points:
-          - text: Ich habe für jede Frage des Steckbriefs eine eigene Idee.
-            source: /nach-muster-schreiben/eigene-geschichte/#plan
-          - text: "Fabel: Meine Tiere haben je eine Eigenschaft, und meine Lehre steht fest. Lügengeschichte: Meine Übertreibungen sind von klein nach groß geordnet."
-            source: /nach-muster-schreiben/vorlage-aendern/#kurve
-          - text: Ich weiß, was am Höhepunkt passiert.
-            source: /nach-muster-schreiben/luegengeschichte/#uebung
-        solution: |
-          Ein Beispiel für eine Fabel: Wer handelt? Eine eitle Elster und eine schlaue Katze. Wann und wo? Auf einem
-          Bauernhof. Handlung: Die Elster sitzt mit einem Ring auf dem Zaun (Ausgangslage). Die Katze lobt ihr Glitzern
-          (Aktion). Die Elster will den Ring zeigen und lässt ihn fallen (Reaktion). Die Katze trägt ihn fort (Ergebnis).
-          Lehre: Wer angeben will, verliert leicht, was er hat.
-
-          Ein Beispiel für eine Lügengeschichte: Wer erzählt? Ich. Wie fängt es an? Ich gehe mit unserem Dackel Bruno
-          in den Park. Wie wird übertrieben? Bruno zieht mich über die Wiese, dann wie auf Skiern über den Teich, dann
-          hebe ich ab und fliege über die Stadt (Höhepunkt). Schluss: Ich lande auf unserem Balkon. Will sie wahr sein?
-          „Fragt doch Bruno!“
   - type: section
     id: uebung
     title: Schreiben und überarbeiten
     blocks:
       - type: open-task
         id: eg-text
-        task: Schreib jetzt deine Fabel oder Lügengeschichte nach deinem Bauplan. Prüf sie danach mit der Checkliste.
+        task: "Du kamst heute zu spät in die Schule. Schreib für die Schülerzeitung die unglaublichste Ausrede dafür, in sieben bis zehn Sätzen. Dein erster Satz ist: „Mein Wecker klingelte heute wie immer um halb sieben.“ Plane vorher in Stichworten."
         points:
-          - text: Jedes Feld des Steckbriefs passt zu meiner Geschichte.
-            source: /nach-muster-schreiben/eigene-geschichte/#plan
-          - text: Meine Geschichte hat einen Höhepunkt.
-            source: /nach-muster-schreiben/vorlage-aendern/#kurve
-          - text: "Fabel: Die Lehre folgt aus der Handlung."
-            source: /fabel/handlungstreppe/#treppe
-          - text: "Lügengeschichte: Die Übertreibungen steigern sich."
+          - text: "Nach dem Wecker kommt noch mindestens ein ganz alltäglicher Satz, den man mir glauben kann, etwa über Frühstück oder Schulweg."
+            source: /nach-muster-schreiben/luegengeschichte/#steckbrief
+          - text: "Auf meinem Weg passieren mindestens drei unwahrscheinliche Dinge, und jedes ist größer als das davor."
             source: /nach-muster-schreiben/luegengeschichte/#uebung
-          - text: Ich habe meine Geschichte zur Probe laut gelesen und unklare Sätze verbessert.
-            kind: form
+          - text: "Am Höhepunkt geschieht etwas völlig Unmögliches, und am Ende bin ich trotzdem in der Schule, nur zu spät."
+            source: /nach-muster-schreiben/luegengeschichte/#steckbrief
+          - text: "Ich beteuere, dass alles wahr ist, zum Beispiel mit einem Beweis oder einem Zeugen."
+            source: /nach-muster-schreiben/luegengeschichte/#steckbrief
         solution: |
-          Eine Fabel nach dem Bauplan oben: Eine Elster saß mit einem glitzernden Ring auf dem Zaun. Da kam die Katze
-          und rief: „Wie schön du glänzt! Zeig mir doch deinen Schatz!“ Die Elster wollte angeben, öffnete den Schnabel,
-          und der Ring fiel ins Gras. Die Katze nahm ihn und trug ihn fort. Wer angeben will, verliert leicht, was er
-          hat.
-
-          Eine Lügengeschichte nach dem Bauplan oben: Gestern ging ich mit unserem Dackel Bruno in den Park. Plötzlich
-          sah er ein Eichhörnchen und zog so stark an der Leine, dass ich hinter ihm über die Wiese schlitterte. Am Teich
-          wurde er noch schneller, und ich sauste wie auf Skiern über das Wasser. Dann rannte Bruno so schnell, dass ich
-          abhob und hoch über der Stadt flog wie ein Drachen. Erst als das Eichhörnchen auf einem Baum saß, blieb Bruno
-          stehen, und ich landete sanft auf unserem Balkon, gerade rechtzeitig zum Abendessen. Wenn ihr mir nicht
-          glaubt, fragt doch Bruno!
+          Mein Wecker klingelte heute wie immer um halb sieben. Ich aß ein Brot mit Käse und ging los. An der Ecke
+          schnappte sich eine Gans mein Pausenbrot. Als ich sie verfolgte, standen plötzlich hundert Gänse auf der
+          Kreuzung und ließen niemanden durch. Dann hoben sie mich an der Jacke hoch und flogen mit mir dreimal um die
+          Erde. Erst über dem Schulhof ließen sie los, und ich landete genau im Fahrradständer, als es längst geklingelt
+          hatte. Wenn Sie mir nicht glauben: In meiner Jackentasche steckt noch eine Feder!
       - type: single-choice
         id: eg-pruefen
         text: "Lea hat eine Lügengeschichte geschrieben. Sie beginnt: „Gestern flog ich auf einem Drachen zum Mond.“ Welche Frage der Checkliste zeigt ihr, was sie verbessern sollte?"

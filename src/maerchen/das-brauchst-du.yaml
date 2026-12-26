@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
-description: "Kurz wiederholt: Wer handelt, wo und wann, was geschieht, wie endet es?"
+description: "Kurz wiederholt: Wer handelt, wann und wo spielt es, was geschieht, und wie endet es?"
 recap: deutsch/handlung-erschliessen
 scope: |
   Wiederholt wird „Handlung erschließen“: In einer Erzählung bestimmt man Ort, Zeit und Figuren und die
@@ -9,14 +9,18 @@ scope: |
 blocks:
   - type: text
     text: |
+      Deine kleine Cousine fragt: „Ist das ein Märchen?“ Um das zu beantworten, reicht ein Gefühl nicht. Du musst
+      genau sagen können, wer in der Geschichte vorkommt, wo sie spielt und was nacheinander geschieht.
+
       Kannst du das schon? **Handlung erschließen:** Ich kann in einer Erzählung Ort, Zeit, Figuren und die
-      Handlungsschritte bis zum Höhepunkt bestimmen.
+      Handlungsschritte bis zum Höhepunkt bestimmen. Der **Höhepunkt** ist die Stelle, an der die Spannung am größten
+      ist.
 
       Dabei helfen dir fünf Fragen: Wer handelt? Wann und wo spielt es? Was geschieht nacheinander? Wo ist es am
       spannendsten? Wie endet es? Diese Fragen brauchst du gleich wieder. Im Steckbrief des Märchens werden einige von
       ihnen zu Feldern.
   - type: self-test
-    question: "Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle sie zusammen an. Wo ist der Höhepunkt?"
+    question: "Lea findet am Samstag im Keller eine alte Kiste. Der Schlüssel passt nicht. Da hört sie hinter sich ein Knarren. Mit zitternden Händen dreht sie den Schlüssel noch einmal, und mit einem Ruck springt der Deckel auf. In der Kiste liegen Opas alte Fotos. Abends schauen alle die Fotos an. Wo ist der Höhepunkt?"
     options:
       - text: Lea findet im Keller eine alte Kiste.
         correct: false
@@ -29,3 +33,5 @@ blocks:
         info: Das ist der Schluss. Die Spannung ist schon vorbei. Der Höhepunkt ist nicht das Ende.
     right: Genau. Den Höhepunkt findest du schon sicher.
     wrong: Such die Stelle, an der sich entscheidet, wie es ausgeht. Danach wird es ruhiger.
+  - type: text
+    text: Das war die Wiederholung. Auf der nächsten Seite lernst du den Steckbrief des Märchens kennen.

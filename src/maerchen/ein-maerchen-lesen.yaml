@@ -12,6 +12,11 @@ scope: |
   Steigerung (die Küche, das Haus, das zweite Haus, die Straße) und der lustige Schluss. Ein Beleg ist eine Stelle im
   Text mit Zeilenangabe.
 blocks:
+  - type: text
+    text: |
+      Fünf Felder und drei Rollen kennst du. Ob sie dir helfen, zeigt sich an einem ganzen Text. Vielleicht behauptet
+      jemand: „Das ist doch kein Märchen, da kommt ja nicht einmal eine Hexe vor!“ Dann brauchst du Stellen aus dem Text,
+      die deine Antwort beweisen.
   - type: section
     id: einstieg
     title: Was erwartest du?
@@ -43,6 +48,9 @@ blocks:
           Diese Fassung ist fast 170 Jahre alt. Ein paar Wörter klingen deshalb alt: „fromm“ heißt „gut und gläubig“,
           „ledig sein“ heißt hier „los sein“, „auf eine Zeit“ heißt „einmal“, und „sich durchessen“ heißt, sich den Weg
           durch den Brei frei zu essen. Hirse ist ein Getreide, aus dem man Brei kocht.
+
+          Achte beim Lesen auch darauf, was fehlt. Nicht jedes Märchen erfüllt alle fünf Felder, und nicht jedes hat
+          alle drei Rollen. Ein Märchen bleibt es, wenn mehrere deutliche Merkmale da sind.
       - type: vue-component
         id: ml-lesen
         component: TextReader
@@ -63,7 +71,7 @@ blocks:
     title: Belege finden
     blocks:
       - type: text
-        text: Markiere die Stelle, nach der gefragt ist. Es zählt, dass du die Stelle triffst. Ein Wort mehr oder weniger am Rand ist nicht schlimm.
+        text: Markiere die Stelle, nach der gefragt ist. Ein **Beleg** ist eine Stelle im Text, die etwas zeigt. Es zählt, dass du die Stelle triffst. Ein Wort mehr oder weniger am Rand ist nicht schlimm.
       - type: vue-component
         id: ml-belege
         component: MarkingExercise
@@ -152,7 +160,7 @@ blocks:
           - text: Sie kennt das Wort nicht, mit dem es aufhört.
             correct: true
             info: "„aber sie weiß das Wort nicht“ steht im Text. Der Zauber gehorcht nur dem richtigen Wort."
-        explanation: An einem Zauberspruch hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem.
+        explanation: "An einem Zauberspruch oder Zauberwort hängt im Märchen oft alles. Wer das Wort nicht kennt, hat ein Problem."
       - type: true-false
         id: ml-gegenspieler
         text: "Im Märchen „Der süße Brei“ gibt es einen Gegenspieler."
@@ -160,22 +168,23 @@ blocks:
         explanation: "Niemand will dem Mädchen schaden. Das Problem ist der Topf, der nicht aufhört. Nicht jedes Märchen hat alle Merkmale des Steckbriefs, auch keine Märchenzahl wie die Drei. Es reicht, wenn die meisten Felder passen."
       - type: open-task
         id: ml-zeigen
-        task: "Zeige an drei Stellen, dass „Der süße Brei“ ein Märchen ist. Nenne für jede Stelle das Feld des Steckbriefs, die Zeile und ein Zitat."
+        task: "Jonas schreibt dir diese Nachricht (ausgedacht). Antworte ihm in vier bis fünf Sätzen. Nenne Stellen aus „Der süße Brei“ (Brüder Grimm, Ausgabe 1857) mit Zeile."
+        material:
+          - type: text
+            text: "**Jonas:** „Der süße Brei ist gar kein Märchen! Da kommt keine Hexe vor, niemand heiratet, und die Zahl Drei fehlt auch.“"
         points:
-          - {
-              text: "Drei verschiedene Felder des Steckbriefs, zum Beispiel Anfang, Wunderbares und Ort.",
-              source: /maerchen/steckbrief-maerchen/#steckbrief,
-            }
-          - { text: "Zu jedem Feld eine Stelle aus dem Text, mit Zeile.", source: /maerchen/ein-maerchen-lesen/#text }
-          - {
-              text: "Jede Stelle passt genau zur Frage ihres Feldes.",
-              source: /maerchen/steckbrief-maerchen/#steckbrief,
-            }
-          - { text: "Ganze Sätze, zum Beispiel: „In Z. 1 steht …, das zeigt …“", kind: form }
+          - text: "Jonas hat recht, dass Hexe, Hochzeit und Drei fehlen. Ein Märchen kann es trotzdem sein, denn nicht jedes hat alle Merkmale."
+            source: /maerchen/ein-maerchen-lesen/#text
+          - text: "Anfang: Der Text beginnt in Zeile 1 mit „Es war einmal“."
+            source: /maerchen/steckbrief-maerchen/#steckbrief
+          - text: "Wunderbares: Das Töpfchen kocht auf „Töpfchen, koche“ von selbst Brei und hört erst auf „Töpfchen, steh“ auf (ab Zeile 5)."
+            source: /maerchen/steckbrief-maerchen/#steckbrief
+          - text: "Ort: Das Mädchen geht „in den Wald“ (Zeile 3), später ist von „der Stadt“ die Rede. Beide haben keinen Namen."
+            source: /maerchen/steckbrief-maerchen/#steckbrief
         solution: |
-          1. Feld „Wie fängt es an, wie hört es auf?“: In Z. 1 steht „Es war einmal“. Das ist der typische Märchenanfang.
-          2. Feld „Was ist wunderbar?“: In Z. 5 und 6 kocht das Töpfchen auf ein Wort von selbst Brei. Das ist Zauber.
-          3. Feld „Wann und wo spielt es?“: In Z. 3 geht das Kind „in den Wald“. Der Wald hat keinen Namen, das
-             Märchen kann überall spielen.
+          „Du hast recht, Jonas: Eine Hexe, eine Hochzeit und die Drei gibt es nicht. Aber nicht jedes Märchen hat
+          alles. ‚Der süße Brei‘ fängt in Zeile 1 mit ‚Es war einmal‘ an. Ab Zeile 5 kommt Zauber: Das Töpfchen kocht
+          auf ‚Töpfchen, koche‘ von selbst und hört erst auf ‚Töpfchen, steh‘ auf. Und wo das passiert, erfahren wir
+          nicht, denn der Wald in Zeile 3 und die Stadt haben keinen Namen.“
       - type: text
         text: Mit „Neue Aufgabe“ suchst du Belege für die anderen Felder, bis du für jedes Feld des Steckbriefs einen hast. Im nächsten Kapitel lernst du eine Nachbarin des Märchens kennen, die Sage.

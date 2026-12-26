@@ -10,13 +10,17 @@ scope: |
   Stichworte auf die Kurve: jedes Stichwort bekommt einen Platz, genau eines kommt an den Höhepunkt, Einleitung und
   Schluss sind belegt.
 blocks:
+  - type: text
+    text: |
+      Selbst schreiben fällt leichter, wenn du nicht vor einem leeren Blatt sitzt. Darum leihst du dir eine Vorlage, etwa
+      wenn deine Klasse ein Fabelbuch für die Jüngeren sammelt: Die Lehre bleibt, die Tiere werden neu.
   - type: section
     id: einstieg
     title: Neue Tiere, alte Lehre
     blocks:
       - type: text
         text: |
-          In der Fabel vom Fuchs und vom Raben legt ein listiges Tier ein eitles mit Lob herein. Du willst dieselbe Lehre
+          In der Fabel „Der Fuchs und der Rabe“ legt ein listiges Tier ein eitles Tier mit Lob herein. Du willst dieselbe Lehre
           mit anderen Tieren erzählen: „Trau keinem, der dich nur lobt, weil er etwas von dir will.“
       - type: single-choice
         id: va-tiere
@@ -41,13 +45,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auch eine Fabel hat Einleitung, Spannungsaufbau, Höhepunkt und Schluss. Aber alles ist sehr kurz. Die Kurve
-          steigt steil an, und der Höhepunkt ist die **Pointe**: der überraschende Moment, in dem sich alles entscheidet.
-          Danach kommt nur noch ein kurzer Schluss, oft mit der Lehre.
-
-          Die Handlungstreppe aus dem Kapitel Fabel zeigt die Schritte, die Kurve zeigt die Spannung. Beide passen
-          zusammen: Die Ausgangslage ist die Einleitung, die Aktion baut die Spannung auf, die Reaktion ist der
-          Höhepunkt, das Ergebnis ist der Schluss. Der Rabe, der gern gelobt wird, ist übrigens eitel.
+          Neue Tiere reichen nicht: Auch der Bau der Fabel muss bleiben, sonst verpufft die Lehre. Bei Fuchs und Rabe
+          steigt die Spannung schnell. Der Rabe sitzt mit dem Käse da, das ist die Einleitung. Das Lob des Fuchses baut
+          die Spannung auf. Am Höhepunkt öffnet der eitle Rabe den Schnabel, und gleich darauf ist der Käse weg, das ist
+          der Schluss. Das sind die vier Stufen der Handlungstreppe. Die Kurve zeigt zusätzlich, wie steil es nach oben
+          geht.
       - type: definition
         term: Pointe
         explanation: Der überraschende Höhepunkt am Ende einer kurzen Geschichte, auf den alles hinausläuft.
@@ -176,20 +178,26 @@ blocks:
         explanation: Die Fabel ist kurz. Ihre Kurve steigt steil an, und die Pointe kommt schnell. Viele Steigerungen gehören eher zur Lügengeschichte.
       - type: open-task
         id: va-umbauen
-        task: "Erzähle die Fabel vom Fuchs und vom Raben mit zwei anderen Tieren neu. Die Lehre bleibt: „Trau keinem, der dich nur lobt, weil er etwas von dir will.“ Schreib fünf bis acht Sätze."
+        task: "Deine Klasse sammelt Fabeln für die Jüngeren. Erzähle die Vorlage neu: Eine Katze will den Fisch haben, den eine Möwe im Schnabel hält. Die Lehre bleibt. Schreib fünf bis acht Sätze für ein Kind, das die Vorlage nicht kennt."
+        material:
+          - type: text
+            text: |
+              **Vorlage:** Ein Rabe sitzt mit einem Stück Käse auf einem Ast. Ein Fuchs lobt seine schöne Stimme.
+              Geschmeichelt öffnet der Rabe den Schnabel, um zu singen. Der Käse fällt, und der Fuchs schnappt ihn.
+              Lehre: Trau keinem, der dich nur lobt, weil er etwas von dir will.
         points:
-          - text: Ein Tier ist listig und lobt, das andere ist eitel und fällt darauf herein.
+          - text: "Die Katze lobt an der Möwe etwas, worauf die Möwe stolz sein kann, etwa ihre Stimme, und zwar nur, weil sie den Fisch will."
             source: /nach-muster-schreiben/vorlage-aendern/#einstieg
-          - text: "Die vier Schritte sind da: Ausgangslage, Aktion (das Lob), Reaktion, Ergebnis."
-            source: /fabel/handlungstreppe/#treppe
-          - text: Die Lehre steht am Schluss und folgt aus der Handlung.
+          - text: "Die Möwe tut, was das Lob verlangt, und muss dafür den Schnabel öffnen."
+            source: /nach-muster-schreiben/vorlage-aendern/#kurve
+          - text: "Am Höhepunkt fällt der Fisch, und die Katze nimmt ihn."
+            source: /nach-muster-schreiben/vorlage-aendern/#kurve
+          - text: "Am Ende steht die Lehre: Trau keinem, der dich nur lobt, weil er etwas von dir will."
             source: /fabel/die-lehre/#text
-          - text: Die Tiere sprechen, mindestens einmal in wörtlicher Rede.
-            kind: form
         solution: |
-          Ein Pfau stand am Teich und trug eine bunte Feder im Schnabel. Da kam eine Katze und sagte: „Wie prächtig du
-          bist! Schlag doch dein Rad, damit ich alle deine Federn sehen kann.“ Der Pfau fühlte sich geschmeichelt, öffnete
-          den Schnabel und schlug ein Rad. Die bunte Feder fiel ins Gras, und die Katze trug sie davon. Trau keinem, der
-          dich nur lobt, weil er etwas von dir will.
+          Eine Möwe stand mit einem Fisch im Schnabel auf der Hafenmauer. Unten saß eine hungrige Katze. „Was für eine
+          herrliche Stimme du haben musst!“, rief die Katze. „Lass mich nur einen einzigen Ton hören.“ Die Möwe fühlte
+          sich geschmeichelt, riss den Schnabel auf und kreischte los. Da fiel der Fisch herunter, und die Katze
+          schnappte ihn. Trau keinem, der dich nur lobt, weil er etwas von dir will.
       - type: text
         text: Du kannst jetzt eine Vorlage umbauen und eine Geschichte planen. Auf der letzten Seite schreibst du deine eigene Fabel oder Lügengeschichte.
