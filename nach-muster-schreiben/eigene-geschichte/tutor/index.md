@@ -65,7 +65,7 @@ klein nach groß, so weißt du, was am Höhepunkt passiert.
 
 Interaktiv: **Lügengeschichte:** Wer erzählt? Ein Ich-Erzähler, der dabei gewesen sein will. Wie fängt es an? Glaubwürdig und alltäglich. Wie wird übertrieben? Die Übertreibungen steigern sich bis zu etwas ganz Unmöglichem. Will die Geschichte wahr sein? Ja, der Erzähler beteuert es.
 
-Zum Üben planst du erst einmal mit vorgegebenen Stichworten. Die App prüft, ob Einleitung, Höhepunkt und Schluss belegt sind und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan mit dem Beispielplan unter „Lösung“.
+Zum Üben planst du erst einmal mit vorgegebenen Stichworten. Die App prüft, ob jeder Teil der Kurve belegt ist, ob genau ein Stichwort am Höhepunkt liegt und ob die Geschichte vorwärts läuft. Vergleiche deinen Plan mit dem Beispielplan unter „Lösung“.
 
 - Aufgabe `va-planen` (unten)
 
@@ -130,7 +130,7 @@ Geschafft! Du kannst Märchen, Sage und Fabel an ihren Merkmalen erkennen und se
 
 - Was zu tun ist: Erzählkurve: Einleitung, Spannungsaufbau, Höhepunkt und Schluss liegen als Kurve da. Das Kind legt Abschnitte einer Geschichte (oder Stichworte für einen eigenen Plan) in die Zonen und ordnet den Spannungsaufbau mit „hoch“ und „runter“. Dann drückt es „Prüfen“.
 - Antwortformat: Je Abschnitt oder Stichwort die Zone, dazu die Reihenfolge im Spannungsaufbau.
-- Was als richtig zählt: Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung und Schluss belegt (ab vier Stichworten).
+- Was als richtig zählt: Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung, Spannungsaufbau und Schluss belegt (ab vier Stichworten).
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Ein Abschnitt, der die Spannung schon löst, in den Spannungsaufbau oder an den Höhepunkt gelegt.
   - F2: Die Steigerungen in falscher Reihenfolge: Die größte Übertreibung steht vor einer kleineren.

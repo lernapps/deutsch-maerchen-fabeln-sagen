@@ -92,7 +92,7 @@ Du kannst jetzt eine Vorlage umbauen. Auf der letzten Seite planst und schreibst
 
 - Was zu tun ist: Erzählkurve: Einleitung, Spannungsaufbau, Höhepunkt und Schluss liegen als Kurve da. Das Kind legt Abschnitte einer Geschichte (oder Stichworte für einen eigenen Plan) in die Zonen und ordnet den Spannungsaufbau mit „hoch“ und „runter“. Dann drückt es „Prüfen“.
 - Antwortformat: Je Abschnitt oder Stichwort die Zone, dazu die Reihenfolge im Spannungsaufbau.
-- Was als richtig zählt: Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung und Schluss belegt (ab vier Stichworten).
+- Was als richtig zählt: Abschnitte: jede Zone wie in der Geschichte, der Spannungsaufbau in einer erlaubten Reihenfolge. Plan: jedes Stichwort hat einen Platz, genau eines am Höhepunkt, Einleitung, Spannungsaufbau und Schluss belegt (ab vier Stichworten).
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Ein Abschnitt, der die Spannung schon löst, in den Spannungsaufbau oder an den Höhepunkt gelegt.
   - F2: Die Steigerungen in falscher Reihenfolge: Die größte Übertreibung steht vor einer kleineren.
