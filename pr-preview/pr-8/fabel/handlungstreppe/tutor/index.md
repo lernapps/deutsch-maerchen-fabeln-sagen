@@ -48,18 +48,18 @@ das nicht. Du musst sehen, wie ein Schritt aus dem anderen folgt, sonst kannst d
 
 ### Was kommt zuerst?
 
-Lies die vier Schritte einer Fabel. Sie sind durcheinandergeraten.
+Die vier Schritte sind durcheinandergeraten.
 
 - Aufgabe `ht-ordnen-wolf` (unten)
 
 ### Die Treppe
 
 Beim Wolf und beim Kranich hat jeder Schritt den nächsten ausgelöst: Weil der Knochen steckt, bittet der Wolf,
-und weil er bittet, hilft der Kranich. Deshalb kannst du eine Fabel als **Treppe** mit vier Stufen zeichnen.
+und weil er bittet, hilft der Kranich. Lohn gibt es nicht. Die Lehre: Wer einem Bösen
+hilft, darf nicht auf Dank hoffen. Deshalb kannst du eine Fabel als **Treppe** mit vier Stufen zeichnen.
 Unten steht die **Ausgangslage**: wer da ist und wie die Lage ist. Darüber kommt die **Aktion**, mit der ein
 Tier etwas tut, dann die **Reaktion**, mit der das andere antwortet, und oben das **Ergebnis**. Neben der
-obersten Stufe steht die **Lehre**. Sie muss zur ganzen Treppe passen. Ein Rat, der nur zu einer Einzelheit
-passt wie „Iss deinen Käse schnell“, ist nicht die Lehre. Hier siehst du die Treppe der Fabel „Der Fuchs und
+obersten Stufe steht die **Lehre**. Sie muss zur ganzen Treppe passen, nicht nur zu einer Einzelheit. Hier siehst du die Treppe der Fabel „Der Fuchs und
 der Rabe“. Lies sie von unten nach oben.
 
 Interaktiv: Die Treppe von unten nach oben: 1. Ausgangslage: Ein Rabe sitzt mit einem Stück Käse auf einem Ast, unten steht ein hungriger Fuchs. 2. Aktion: Der Fuchs lobt den Raben und seine schöne Stimme. 3. Reaktion: Der Rabe fühlt sich geschmeichelt und öffnet den Schnabel, um zu singen. 4. Ergebnis: Der Käse fällt herunter, und der Fuchs schnappt ihn. Lehre: Trau keinem, der dich nur lobt, weil er etwas von dir will.
@@ -165,12 +165,12 @@ Du kannst jetzt die Handlung einer Fabel ordnen und die passende Lehre wählen. 
 
 ### Aufgabe ht-reaktion
 
-- Aufgabe: Welcher Schritt ist in der Fabel vom Wolf und vom Kranich die Reaktion?
+- Aufgabe: Der Kranich zieht dem Wolf den Knochen aus dem Hals. Welche Stufe ist das, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Wolf bittet den Kranich, den Knochen herauszuziehen. – Hier handelt der Wolf zuerst. Das ist die Aktion, keine Antwort auf etwas.
-  - ✗ Der Wolf lacht und gibt dem Kranich keinen Lohn. – So geht die Fabel aus. Das ist das Ergebnis, die oberste Stufe.
-  - ✓ Der Kranich zieht dem Wolf den Knochen aus dem Hals. – Der Kranich antwortet auf die Bitte des Wolfs. Das ist die Reaktion.
-- Lösung: Der Kranich zieht dem Wolf den Knochen aus dem Hals.
-- Erklärung: Erst handelt das eine Tier, dann antwortet das andere. Die Reaktion folgt immer auf die Aktion, das Ergebnis kommt danach.
+  - ✗ Die Aktion, weil der Kranich hier als Erster etwas tut. – Zuerst hat der Wolf gebeten. Der Kranich ist nicht der Erste.
+  - ✓ Die Reaktion, weil er damit auf die Bitte des Wolfs antwortet. – Erst handelt das eine Tier, dann antwortet das andere.
+  - ✗ Das Ergebnis, weil die Not des Wolfs damit zu Ende ist. – Die Fabel geht weiter. Erst der verweigerte Lohn zeigt, wie es ausgeht.
+- Lösung: Die Reaktion, weil er damit auf die Bitte des Wolfs antwortet.
+- Erklärung: Die Reaktion folgt auf die Aktion, das Ergebnis kommt danach.
 - Link: [../?via=tutor#ht-reaktion](../?via=tutor#ht-reaktion)

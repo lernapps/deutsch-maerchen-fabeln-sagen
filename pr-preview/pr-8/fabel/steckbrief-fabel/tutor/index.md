@@ -51,8 +51,6 @@ Fabel.
 
 Lies diesen Satz: **„Da sprach die Schnecke zum Hasen: ‚Wer rennt, sieht die Erdbeeren nicht.‘“**
 
-Eine Schnecke, die spricht, und ein Rat, der auch für Menschen gilt.
-
 - Aufgabe `sf-schnecke` (unten)
 
 ### Der Steckbrief
@@ -62,8 +60,8 @@ was am Weg liegt. Das ist der Kern der **Fabel**. Sie ist kurz, braucht kaum Ort
 handeln wie Menschen. Jedes steht für eine Eigenschaft: der Fuchs für List, der Löwe für Stärke und Stolz, das
 Lamm für Unschuld. Bei anderen Tieren erschließt du die Eigenschaft aus dem, was sie tun, und nicht aus
 Aussehen oder Tempo. Wer einen anderen mit Lob hereinlegt, also täuscht, ist listig. Am Schluss steht,
-ausgesprochen oder nicht, eine **Lehre** für Menschen. Viele Fabeln stammen von dem Griechen Äsop, der vor
-etwa 2500 Jahren gelebt haben soll. Das Zeichen ● steht für die Fabel.
+ausgesprochen oder nicht, eine **Lehre** für Menschen. Viele Fabeln gehen auf den Griechen Äsop zurück, der
+vor etwa 2500 Jahren gelebt haben soll. Das Zeichen ● steht für die Fabel.
 
 - **Fabel**: Eine kurze Geschichte, in der Tiere wie Menschen sprechen und handeln. Aus ihr kann man eine Lehre ziehen.
 
@@ -73,7 +71,7 @@ Interaktiv: **Fabel** - Wer handelt? Tiere, die sprechen und handeln wie Mensche
 
 ### Übung
 
-Tippe eine Karte an und dann das Feld, zu dem sie passt. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
+Tippe eine Karte an und dann das Feld, zu dem sie passt. Ein Feld darf leer bleiben. Tippst du eine Karte an, die schon liegt, kommt sie zurück.
 
 - Aufgabe `sf-steckbrief` (unten)
 

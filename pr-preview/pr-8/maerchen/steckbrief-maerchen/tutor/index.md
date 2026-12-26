@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Woran du ein Märchen erkennst – fünf Fragen auf einer Karte, und Textstellen, die sie beantworten.
 
-Stell dir vor, du sollst im Kindergarten ein Märchen
+Wer handelt und was geschieht, kannst du sagen. Jetzt stell dir vor, du sollst im Kindergarten ein Märchen
 vorlesen und greifst nach einem Buch voller Geschichten. Welche davon ist ein Märchen? Der Titel verrät es nicht
 immer. Du musst es am Text erkennen.
 
@@ -176,10 +176,10 @@ Jetzt kennst du die fünf Felder des Märchens. Auf der nächsten Seite schaust 
 
 ### Aufgabe sm-echter-ort
 
-- Aufgabe: Lia sagt: „Bremen gibt es wirklich. Also sind die ‚Bremer Stadtmusikanten‘ eine Sage.“ Hat Lia recht?
+- Aufgabe: Die „Bremer Stadtmusikanten“ nennen eine echte Stadt. Also können sie kein Märchen sein.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Esel, Hund, Katze und Hahn sprechen wie Menschen, und die Geschichte will nicht wahr sein. Ein Merkmal allein entscheidet nicht.
+- Erklärung: Ein Märchen nennt meist keinen echten Ort, aber nicht immer. Esel, Hund, Katze und Hahn sprechen wie Menschen, und mehrere weitere Merkmale passen. Eines allein entscheidet nicht.
 - Link: [../?via=tutor#sm-echter-ort](../?via=tutor#sm-echter-ort)
 
 ### Aufgabe sm-zahlen

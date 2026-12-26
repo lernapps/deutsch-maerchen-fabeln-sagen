@@ -64,17 +64,17 @@ was sie mit der Hauptfigur macht, und nicht daran, wie sie aussieht oder zuerst 
 drei feste Rollen. Um den **Helden** oder die **Heldin** geht es: Diese Figur ist gut und hat ein Problem, oft
 als jüngstes oder ärmstes Kind, über das die anderen lachen. Wer ihr schaden will, ist **Gegenspieler** oder
 **Gegenspielerin**, etwa die Hexe bei Hänsel und Gretel. **Helfer** unterstützen sie, oft als Tier, Zwerg oder
-altes Männlein. Gut und Böse bleiben klar getrennt, und am Ende wird das Gute belohnt.
+altes Männlein. Am Ende wird das Gute belohnt.
 
 - **Held, Heldin**: Die Hauptfigur, um die es in der Geschichte geht. Im Märchen ist sie gut und löst am Ende ihre Aufgabe.
 
 - **Gegenspieler, Gegenspielerin**: Die Figur, die dem Helden oder der Heldin schaden will.
 
-Eine Figur kannst du auch genauer beschreiben, mit einer **Figurenkarte**. Sie hat vier Felder: **Aussehen**
+Weil die Hexe getäuscht hat, trennt eine **Figurenkarte**, was man an einer Figur sieht
+und hört, von dem, was man aus ihrem Handeln erschließt. Sie hat vier Felder: **Aussehen**
 (Was kann man sehen oder hören?), **Eigenschaften** (Wie ist die Figur?), **Wünsche** (Was will, hofft oder fürchtet sie?)
 und **Beziehungen** (Zu wem steht sie wie?). Wie eine Figur *ist*, steht selten im Text. Du
-erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig. Weißt du das, weißt
-du beim Vorlesen auch, wie die Figur klingen soll.
+erschließt es aus dem, was sie tut. Wer jeden Tag ohne Klagen arbeitet, ist fleißig und geduldig.
 
 ### Übung
 
@@ -106,7 +106,7 @@ Du kennst jetzt die Felder des Steckbriefs und die Rollen der Figuren. Auf der n
 
 - Aufgabe: Welche Rolle hat jede Figur in ihrem Märchen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt – Held oder Heldin; die alte Frau im Lebkuchenhaus, die Hänsel in einen Stall sperrt – Gegenspieler oder Gegenspielerin; der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt – Helfer oder Helferin
+- Lösung: Hänsel, der mit seiner Schwester allein im Wald zurückbleibt – Held oder Heldin; die alte Frau im Häuschen aus Brot, die Hänsel in einen Stall sperrt – Gegenspieler oder Gegenspielerin; der Fuchs, der dem jüngsten Königssohn den Weg zum goldenen Vogel zeigt – Helfer oder Helferin
 - Erklärung: Hänsel hat das Problem: Er findet nicht nach Hause. Die alte Frau will ihm schaden, der Fuchs zeigt dem Königssohn in „Der goldene Vogel“ den Weg. Die Rolle erkennst du am Handeln, nicht an einem Wort wie „böse“.
 - Link: [../?via=tutor#fm-rollen](../?via=tutor#fm-rollen)
 

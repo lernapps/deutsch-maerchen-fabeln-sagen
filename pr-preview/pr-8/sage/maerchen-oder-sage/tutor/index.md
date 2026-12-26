@@ -191,7 +191,7 @@ Jetzt kannst du Märchen und Sage auseinanderhalten. Auf der nächsten Seite pr�
 
 ### Aufgabe ms-fehler
 
-- Aufgabe: Mia sagt: „Im Märchen vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?
+- Aufgabe: Mia sagt: „In der Geschichte vom Froschkönig kommt Zauberei vor. Also ist es eine Sage.“ Was hat Mia übersehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Zauberei kommt nur in Sagen vor, nicht in Märchen. – Im Märchen ist Zauberei ganz normal, denk an den sprechenden Frosch.
